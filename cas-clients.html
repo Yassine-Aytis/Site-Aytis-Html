@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="cas-clients">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AYTIS — Des projets réels. Des complexités réelles. Études de transformation : structuration, pilotage, conception.">
+  <title>Cas Clients — AYTIS · Des transformations réellement menées</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/cas-clients">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Cas Clients — AYTIS · Des transformations réellement menées">
+  <meta property="og:description" content="AYTIS — Des projets réels. Des complexités réelles. Études de transformation : structuration, pilotage, conception.">
+  <meta property="og:url" content="https://www.aytis.fr/cas-clients">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg"><!-- À FOURNIR : image 1200x630px représentative d'AYTIS -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cas Clients — AYTIS · Des transformations réellement menées">
+  <meta name="twitter:description" content="AYTIS — Des projets réels. Des complexités réelles. Études de transformation : structuration, pilotage, conception.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   AYTIS — CAS-CLIENTS.HTML — Production
+   ═══════════════════════════════════════════════════════════ */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;background:#F7F4EF;color:#2C2925;-webkit-font-smoothing:antialiased;}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+:root{
+  --bg:#F7F4EF;--bg2:#EDE9E1;--dark:#0D0C0A;
+  --char:#2C2925;--steel:#4A5568;--faint:#9CA3AF;
+  --navy:#1B3A5C;--gold:#8C6D3F;--forest:#0F4C35;
+  --line:#D6D0C8;--forest-light:#E8F5EE;
+  --r:4px;
+  --f-d:"Tiempos Text","Palatino Linotype",Palatino,serif;
+  --f-m:"JetBrains Mono","Fira Code","Courier New",monospace;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+}
+
+.grain{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");opacity:.5}
+
+.skip-link{position:absolute;top:-100%;left:16px;padding:8px 16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;border-radius:var(--r);z-index:9999;transition:top .15s}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
+.overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:.01em;padding:11px 26px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:opacity .15s,transform .12s}
+@media(max-width:768px){.btn{min-height:44px}}
+.btn:hover{opacity:.86}
+.btn:active{transform:scale(.98)}
+.btn--p{background:var(--char);color:#fff}
+.btn--pd{background:#fff;color:var(--dark)}
+.btn--s{background:transparent;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);transition:border-color .15s,color .15s}
+.btn--s:hover{border-color:rgba(255,255,255,.48);color:rgba(255,255,255,.9);opacity:1}
+.btn--ghost{background:transparent;color:var(--char);border:1px solid var(--line);transition:border-color .15s}
+.btn--ghost:hover{border-color:var(--char);opacity:1}
+
+[data-r]{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+[data-r].on{opacity:1;transform:none}
+[data-r][data-d="1"]{transition-delay:.12s}
+[data-r][data-d="2"]{transition-delay:.24s}
+[data-r][data-d="3"]{transition-delay:.38s}
+[data-r][data-d="4"]{transition-delay:.52s}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════════════════════ */
+.nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
+.nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.nav__link:hover,.nav__link.current{color:var(--char)}
+.nav__link.current{font-weight:600}
+.nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
+.nav__progress{position:absolute;bottom:-1px;left:0;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease-out)}
+.nav__burger{display:none;flex-direction:column;gap:5.5px;width:24px;height:24px;cursor:pointer}
+.nav__bar{display:block;width:100%;height:1.5px;background:var(--char);transition:transform .2s,opacity .2s}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(2){opacity:0}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__mobile{position:fixed;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:var(--bg);z-index:200;display:flex;flex-direction:column;padding:48px 24px;gap:28px;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .25s var(--ease-out),visibility .25s}
+.nav__mobile:not([hidden]){transform:translateX(0);visibility:visible}
+.nav__mobile[hidden]{display:flex;visibility:hidden;pointer-events:none}
+.nav__mobile-link{font-family:var(--f-d);font-size:32px;font-weight:600;color:var(--char);letter-spacing:-.01em}
+@media(max-width:900px){.nav__links,.nav__cta,.nav__divider{display:none}.nav__burger{display:flex}.nav__inner{grid-template-columns:auto 1fr}}
+
+/* ═══════════════════════════════════════════════════════════
+   S1 — HERO
+   ═══════════════════════════════════════════════════════════ */
+.hero-cc{position:relative;min-height:64vh;background:var(--dark);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero-cc__orb{position:absolute;border-radius:50%;pointer-events:none}
+.hero-cc__orb--1{width:600px;height:600px;background:radial-gradient(circle,rgba(27,58,92,.3) 0%,transparent 68%);top:-18%;left:-8%;animation:orb1 14s linear infinite alternate}
+.hero-cc__orb--2{width:460px;height:460px;background:radial-gradient(circle,rgba(15,76,53,.2) 0%,transparent 68%);bottom:-14%;right:-4%;animation:orb2 18s linear infinite alternate}
+@keyframes orb1{from{transform:translate(0,0)}to{transform:translate(40px,-26px)}}
+@keyframes orb2{from{transform:translate(0,0)}to{transform:translate(-36px,30px)}}
+.hero-cc__rule{position:absolute;left:60px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.03);z-index:1}
+.hero-cc__rule::after{content:'';position:absolute;top:0;left:0;width:100%;height:28%;background:linear-gradient(to bottom,transparent,rgba(140,109,63,.3),transparent);animation:rule-glow 4.2s ease-in-out infinite}
+@keyframes rule-glow{0%,100%{top:-5%}50%{top:72%}}
+
+.hero-cc__body{position:relative;z-index:2;padding:96px 60px 64px}
+.hero-cc__badge{display:inline-flex;align-items:center;gap:9px;margin-bottom:32px;opacity:0;animation:fadeUp .6s .2s var(--ease-out) forwards}
+.hero-cc__badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px rgba(140,109,63,.8);animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{box-shadow:0 0 6px rgba(140,109,63,.8)}50%{box-shadow:0 0 16px rgba(140,109,63,1)}}
+.hero-cc__badge-text{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase}
+.hero-cc__overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:24px;opacity:0;animation:fadeUp .6s .35s var(--ease-out) forwards}
+.hero-cc__hl{font-family:var(--f-d);font-size:clamp(42px,5.2vw,72px);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:#fff;max-width:840px;margin-bottom:28px;opacity:0;animation:fadeUp .8s .5s var(--ease-out) forwards}
+.hero-cc__hl em{font-style:italic;font-weight:400;color:rgba(255,255,255,.6)}
+.hero-cc__sub{font-size:17px;line-height:1.72;color:rgba(255,255,255,.48);max-width:560px;opacity:0;animation:fadeUp .6s .8s var(--ease-out) forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* ═══════════════════════════════════════════════════════════
+   S2 — SOMMAIRE DES CAS (navigation rapide)
+   ═══════════════════════════════════════════════════════════ */
+.sommaire{padding:64px 0;background:var(--bg2);border-bottom:1px solid var(--line)}
+.sommaire__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+.sommaire__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.sommaire__item{background:var(--bg);padding:28px 28px;cursor:pointer;transition:background .2s;text-align:left}
+.sommaire__item:hover{background:#fff}
+.sommaire__item-num{font-family:var(--f-d);font-size:40px;font-weight:600;color:rgba(27,58,92,.14);line-height:1;margin-bottom:12px;transition:color .25s}
+.sommaire__item:nth-child(1):hover .sommaire__item-num{color:rgba(27,58,92,.28)}
+.sommaire__item:nth-child(2):hover .sommaire__item-num{color:rgba(140,109,63,.32)}
+.sommaire__item:nth-child(3):hover .sommaire__item-num{color:rgba(15,76,53,.28)}
+.sommaire__item-org{font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px}
+.sommaire__item-theme{font-family:var(--f-d);font-size:16px;font-weight:600;color:var(--char);line-height:1.3;letter-spacing:-.01em}
+
+/* ═══════════════════════════════════════════════════════════
+   S3 — CAS CLIENTS — TROIS ÉTUDES DE TRANSFORMATION
+   Chaque cas : narration verticale en 5 moments
+   Situation → Complexité → Intervention → Transformation → Résultat
+   ═══════════════════════════════════════════════════════════ */
+
+.cas{position:relative;padding:128px 0;overflow:hidden}
+.cas--1{background:var(--bg)}
+.cas--2{background:var(--dark)}
+.cas--3{background:var(--bg)}
+
+.cas__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+
+/* Chiffre filigrane géant */
+.cas__watermark{
+  position:absolute;top:40px;right:40px;
+  font-family:var(--f-d);font-size:clamp(160px,22vw,340px);
+  font-weight:600;line-height:1;letter-spacing:-.04em;
+  pointer-events:none;user-select:none;z-index:0;
+}
+.cas--1 .cas__watermark{color:rgba(27,58,92,.05)}
+.cas--2 .cas__watermark{color:rgba(255,255,255,.025)}
+.cas--3 .cas__watermark{color:rgba(15,76,53,.05)}
+
+/* Header du cas */
+.cas__header{margin-bottom:80px;max-width:760px}
+.cas__org-bar{display:flex;align-items:center;gap:10px;margin-bottom:24px}
+.cas__org-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.cas--1 .cas__org-dot{background:var(--navy)}
+.cas--2 .cas__org-dot{background:var(--gold)}
+.cas--3 .cas__org-dot{background:var(--forest)}
+.cas__org-name{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.cas--1 .cas__org-name{color:var(--navy)}
+.cas--2 .cas__org-name{color:rgba(140,109,63,.85)}
+.cas--3 .cas__org-name{color:var(--forest)}
+
+.cas__tension{
+  font-family:var(--f-d);font-size:clamp(22px,2.6vw,32px);
+  font-weight:600;line-height:1.32;letter-spacing:-.015em;
+}
+.cas--1 .cas__tension{color:var(--char)}
+.cas--2 .cas__tension{color:#fff}
+.cas--3 .cas__tension{color:var(--char)}
+
+/* Méta-informations 3 colonnes */
+.cas__meta{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+  border-top:1px solid;border-bottom:1px solid;margin-bottom:88px;
+  padding-top:32px;padding-bottom:32px;
+}
+.cas--1 .cas__meta{border-color:var(--line)}
+.cas--2 .cas__meta{border-color:rgba(255,255,255,.1)}
+.cas--3 .cas__meta{border-color:var(--line)}
+.cas__meta-col{padding:0 32px 0 0;border-right:1px solid}
+.cas--1 .cas__meta-col{border-color:var(--line)}
+.cas--2 .cas__meta-col{border-color:rgba(255,255,255,.1)}
+.cas--3 .cas__meta-col{border-color:var(--line)}
+.cas__meta-col:last-child{border-right:none;padding-right:0}
+.cas__meta-label{font-family:var(--f-m);font-size:9px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.cas--1 .cas__meta-label,.cas--3 .cas__meta-label{color:var(--faint)}
+.cas--2 .cas__meta-label{color:rgba(255,255,255,.3)}
+.cas__meta-value{font-size:14px;line-height:1.55;font-weight:500}
+.cas--1 .cas__meta-value,.cas--3 .cas__meta-value{color:var(--steel)}
+.cas--2 .cas__meta-value{color:rgba(255,255,255,.7)}
+.cas__meta-chiffre{font-family:var(--f-d);font-size:30px;font-weight:600;letter-spacing:-.02em}
+.cas--1 .cas__meta-chiffre{color:var(--navy)}
+.cas--2 .cas__meta-chiffre{color:var(--gold)}
+.cas--3 .cas__meta-chiffre{color:var(--forest)}
+.cas__meta-chiffre-label{font-size:13px;font-weight:400;margin-top:4px}
+.cas--1 .cas__meta-chiffre-label,.cas--3 .cas__meta-chiffre-label{color:var(--steel)}
+.cas--2 .cas__meta-chiffre-label{color:rgba(255,255,255,.55)}
+
+/* ── FRISE NARRATIVE — 5 MOMENTS ──────────────────────────── */
+.cas__frise{position:relative}
+.cas__frise-line{
+  position:absolute;left:23px;top:8px;bottom:8px;width:1px;
+}
+.cas--1 .cas__frise-line,.cas--3 .cas__frise-line{background:var(--line)}
+.cas--2 .cas__frise-line{background:rgba(255,255,255,.1)}
+
+.cas__moment{
+  position:relative;padding-left:64px;padding-bottom:56px;
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;
+}
+.cas__moment:last-child{padding-bottom:0}
+
+.cas__moment-marker{
+  position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  border:1.5px solid;flex-shrink:0;z-index:1;
+}
+.cas--1 .cas__moment-marker{background:var(--bg);border-color:rgba(27,58,92,.25)}
+.cas--2 .cas__moment-marker{background:var(--dark);border-color:rgba(255,255,255,.15)}
+.cas--3 .cas__moment-marker{background:var(--bg);border-color:rgba(15,76,53,.25)}
+.cas__moment-marker-icon{width:18px;height:18px}
+
+.cas__moment-content{}
+.cas__moment-label{font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:10px}
+.cas--1 .cas__moment-label{color:var(--navy)}
+.cas--2 .cas__moment-label{color:rgba(140,109,63,.85)}
+.cas--3 .cas__moment-label{color:var(--forest)}
+.cas__moment-title{font-family:var(--f-d);font-size:clamp(18px,1.8vw,23px);font-weight:600;line-height:1.3;letter-spacing:-.01em;margin-bottom:14px}
+.cas--1 .cas__moment-title,.cas--3 .cas__moment-title{color:var(--char)}
+.cas--2 .cas__moment-title{color:#fff}
+.cas__moment-body{font-size:15px;line-height:1.72}
+.cas--1 .cas__moment-body,.cas--3 .cas__moment-body{color:var(--steel)}
+.cas--2 .cas__moment-body{color:rgba(255,255,255,.55)}
+
+.cas__moment-visual{padding-top:4px}
+
+/* ── ARTEFACTS SVG dans frise ───────────────────────────────── */
+.cas__artifact{
+  border-radius:var(--r);overflow:hidden;position:relative;
+}
+.cas--1 .cas__artifact,.cas--3 .cas__artifact{border:1px solid var(--line);background:#fff}
+.cas--2 .cas__artifact{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)}
+.cas__artifact svg{display:block;width:100%}
+.cas__artifact-cap{
+  padding:10px 18px;border-top:1px solid;
+  font-family:var(--f-m);font-size:9px;letter-spacing:.06em;text-transform:uppercase;
+}
+.cas--1 .cas__artifact-cap,.cas--3 .cas__artifact-cap{border-color:var(--line);color:var(--faint)}
+.cas--2 .cas__artifact-cap{border-color:rgba(255,255,255,.08);color:rgba(255,255,255,.28)}
+
+/* ── RÉSULTAT (encart spécial fin de cas) ──────────────────── */
+.cas__resultat{
+  margin-top:88px;padding:40px 44px;border-left:3px solid;border-radius:var(--r);
+}
+.cas--1 .cas__resultat{border-color:var(--forest);background:var(--forest-light)}
+.cas--2 .cas__resultat{border-color:#6EE7B7;background:rgba(110,231,183,.06)}
+.cas--3 .cas__resultat{border-color:var(--forest);background:var(--forest-light)}
+.cas__resultat-label{font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px}
+.cas--1 .cas__resultat-label,.cas--3 .cas__resultat-label{color:var(--forest)}
+.cas--2 .cas__resultat-label{color:#6EE7B7}
+.cas__resultat-text{font-family:var(--f-d);font-size:clamp(17px,1.6vw,21px);font-style:italic;line-height:1.55;font-weight:500;max-width:760px}
+.cas--1 .cas__resultat-text,.cas--3 .cas__resultat-text{color:var(--char)}
+.cas--2 .cas__resultat-text{color:rgba(255,255,255,.88)}
+
+/* Fragment livrable (cas 1 uniquement — affiché comme document réel) */
+.cas__fragment{margin-top:32px}
+.cas__fragment-doc{
+  border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden;
+  box-shadow:0 2px 16px rgba(0,0,0,.05);
+}
+.cas__fragment-head{background:var(--dark);padding:14px 20px;display:flex;align-items:center;justify-content:between;gap:12px}
+.cas__fragment-id{font-family:var(--f-m);font-size:11px;color:#6EE7B7;letter-spacing:.06em}
+.cas__fragment-sub{font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.3);letter-spacing:.04em;margin-left:auto}
+.cas__fragment-body{padding:20px 24px}
+.cas__fragment-role{font-size:14px;line-height:1.6;color:var(--char);font-weight:500;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.cas__fragment-criterion{display:flex;align-items:flex-start;gap:10px;padding:8px 0;font-size:13px;line-height:1.55;color:var(--steel)}
+.cas__fragment-check{width:14px;height:14px;border-radius:2px;background:var(--forest-light);border:1.5px solid var(--forest);flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--forest);font-weight:700}
+
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}[data-r]{opacity:1;transform:none}}
+
+/* ═══════════════════════════════════════════════════════════
+   S4 — CE QUI RELIE CES TROIS CAS
+   ═══════════════════════════════════════════════════════════ */
+.synthese{padding:112px 0;background:var(--bg2)}
+.synthese__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+.synthese__header{text-align:center;margin-bottom:64px}
+.synthese__header h2{font-family:var(--f-d);font-size:clamp(26px,2.8vw,40px);font-weight:600;line-height:1.2;letter-spacing:-.02em;color:var(--char);max-width:680px;margin:0 auto 14px}
+.synthese__header h2 em{font-style:italic;color:var(--steel);font-weight:400}
+.synthese__header p{font-size:16px;color:var(--steel);line-height:1.65;max-width:520px;margin:0 auto}
+.synthese__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.synthese__col{background:var(--bg);padding:32px 28px}
+.synthese__col-label{font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px}
+.synthese__col-title{font-family:var(--f-d);font-size:17px;font-weight:600;color:var(--char);line-height:1.3;letter-spacing:-.01em;margin-bottom:10px}
+.synthese__col-text{font-size:14px;line-height:1.65;color:var(--steel)}
+
+/* ═══════════════════════════════════════════════════════════
+   S5 — CTA FINAL
+   ═══════════════════════════════════════════════════════════ */
+.cta-final{background:var(--dark);padding:120px 0;text-align:center;position:relative;overflow:hidden}
+.cta-final::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 80% at 50% 50%,rgba(27,58,92,.1) 0%,transparent 65%);pointer-events:none}
+.cta-final__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+.cta-final__overline{font-family:var(--f-m);font-size:11px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:24px}
+.cta-final__title{font-family:var(--f-d);font-size:clamp(28px,3.4vw,48px);font-weight:600;line-height:1.2;letter-spacing:-.02em;color:#fff;max-width:620px;margin:0 auto 16px}
+.cta-final__sub{font-size:17px;color:rgba(255,255,255,.42);margin-bottom:48px;max-width:460px;margin-left:auto;margin-right:auto}
+.cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:64px}
+.cta-final__sig{font-family:var(--f-d);font-size:13px;font-style:italic;color:rgba(255,255,255,.18);letter-spacing:.04em}
+.cta-final__sig-dot{color:var(--gold);margin:0 6px}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════════════
+   FOOTER — signature
+   ═══════════════════════════════════════════════════════════ */
+.footer{background:var(--dark);position:relative;overflow:hidden}
+
+.footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
+.footer__top-inner{display:flex;flex-direction:column;align-items:center;gap:14px}
+.footer__mantra-lg{font-family:var(--f-d);font-style:italic;font-size:clamp(20px,3.2vw,42px);font-weight:600;letter-spacing:-.01em;color:#fff;line-height:1.3;max-width:100%;overflow-wrap:break-word}
+.footer__dot{color:var(--gold);margin:0 6px;font-style:normal}
+.footer__tagline{font-size:15px;color:rgba(255,255,255,.45);letter-spacing:.01em}
+
+.footer__main{border-top:1px solid rgba(255,255,255,.08);padding:56px 0;position:relative;z-index:1}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
+.footer__col{display:flex;flex-direction:column;gap:13px}
+.footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__link:hover{color:#fff;padding-left:6px}
+.footer__link.current{color:var(--gold);font-weight:600}
+.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
+.footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer__siret{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.32);letter-spacing:.04em}
+.footer__top-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em;transition:color .15s}
+.footer__top-link:hover{color:var(--gold)}
+
+.footer__watermark{
+  position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);
+  font-family:var(--f-d);font-weight:600;font-size:clamp(120px,18vw,260px);
+  letter-spacing:-.02em;color:rgba(255,255,255,.025);line-height:1;
+  pointer-events:none;user-select:none;white-space:nowrap;z-index:0;
+}
+
+@media(max-width:1024px){
+  .footer__cols{grid-template-columns:1fr 1fr;gap:40px 32px}
+  .footer__col--brand{grid-column:1 / -1}
+}
+@media(max-width:640px){
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__top{padding:64px 0 40px}
+  .footer__main{padding:40px 0}
+  .footer__bottom-inner{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__watermark{font-size:90px;bottom:-30px}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════ */
+@media(max-width:1100px){
+  .cas__moment{grid-template-columns:1fr;gap:24px}
+  .cas__meta{grid-template-columns:1fr}
+  .cas__meta-col{border-right:none;border-bottom:1px solid;padding:20px 0}
+  .cas--1 .cas__meta-col,.cas--3 .cas__meta-col{border-color:var(--line)}
+  .cas--2 .cas__meta-col{border-color:rgba(255,255,255,.1)}
+  .cas__meta-col:last-child{border-bottom:none}
+  .sommaire__grid{grid-template-columns:1fr}
+  .synthese__grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .container,.hero-cc__body,.sommaire__inner,.cas__inner,.synthese__inner,.cta-final__inner,.footer__inner{padding:0 24px}
+  .nav__inner{padding:0 24px}
+  .hero-cc__rule{display:none}
+  .cas{padding:80px 0}
+  .cas__watermark{font-size:120px;top:20px;right:10px}
+  .cas__header{margin-bottom:56px}
+  .cas__meta{margin-bottom:56px}
+  .cas__moment{padding-left:48px;padding-bottom:40px}
+  .cas__moment-marker{width:38px;height:38px}
+  .cas__frise-line{left:18px}
+  .cas__resultat{padding:28px 24px;margin-top:56px}
+  .cta-final__actions{flex-direction:column}
+  .footer__inner{flex-direction:column;align-items:flex-start;gap:24px}
+}
+
+/* ── RYTHME VERTICAL MOBILE (fin de feuille : priorité maximale) ── */
+@media(max-width:768px){
+  .cas{padding:44px 0}
+  .synthese{padding:44px 0}
+  .cta-final{padding:56px 0}
+}
+
+/* ── TYPOGRAPHIE MOBILE — confort de lecture et qualité du bord droit ── */
+@media(max-width:768px){
+
+  /* Paragraphes et listes : césure française douce + fin de paragraphe équilibrée.
+     hyphenate-limit-chars évite de couper les mots courts (mot ≥ 8 lettres,
+     minimum 4 caractères avant et après le tiret). */
+  p, li, blockquote, dd{
+    -webkit-hyphens:auto; -ms-hyphens:auto; hyphens:auto;
+    hyphenate-limit-chars:8 4 4;
+    text-wrap:pretty;
+    overflow-wrap:break-word;
+  }
+
+  /* Titres : répartition équilibrée des lignes, jamais de césure.
+     Un titre sur 3 lignes se découpe harmonieusement au lieu de laisser
+     un mot seul sur la dernière ligne. */
+  h1, h2, h3, h4,
+  .hero__hl, .cas-dossier__titre, .fondateur-v2__obs-titre,
+  .exp-panel__title, .constat__title, .cas-header__title{
+    text-wrap:balance;
+    -webkit-hyphens:none; hyphens:none;
+  }
+
+  /* Libellés techniques en capitales : ni césure ni équilibrage */
+  .overline, [class*="__label"], [class*="__overline"],
+  [class*="__phase"], [class*="__tag"], [class*="-lbl"]{
+    -webkit-hyphens:none; hyphens:none; text-wrap:wrap;
+  }
+}
+
+/* ── INTERLIGNE MOBILE — confort de lecture ── */
+@media(max-width:768px){
+  .cas__resultat-text{line-height:1.66}
+  .sommaire__item-theme{line-height:1.42}
+  .cas__tension{line-height:1.42}
+  .cas__moment-title,.synthese__col-title{line-height:1.4}
+  .cta-final__title{line-height:1.28}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   COUCHE SIGNATURE — animations, 3D, réactivité au curseur
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. Barre de progression de lecture */
+.wow-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:9998;
+  background:linear-gradient(90deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:width .1s linear;pointer-events:none}
+
+/* 2. Cartes en relief : inclinaison 3D suivant le curseur */
+.wow-tilt{transform-style:preserve-3d;will-change:transform;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.wow-tilt-inner{transform:translateZ(28px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wow-tilt.is-tilting{transition:transform .08s linear}
+
+
+/* 4. Projecteur d'ambiance sur les sections sombres */
+.wow-spot::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--sx,50%) var(--sy,50%),
+    rgba(140,109,63,.10) 0%,transparent 62%);
+  opacity:0;transition:opacity .5s}
+.wow-spot:hover::before{opacity:1}
+
+/* 5. Apparition au défilement : flou + montée */
+[data-r]{opacity:0;filter:blur(10px);transform:translateY(30px);
+  transition:opacity .85s cubic-bezier(.2,.8,.2,1),filter .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+[data-r].on{opacity:1;filter:blur(0);transform:none}
+
+/* 6. Compteurs : léger effet de calage à l'arrivée */
+.wow-counted{animation:wowPop .5s cubic-bezier(.2,1.4,.3,1)}
+@keyframes wowPop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+/* 7. Fil conducteur du parcours qui se dessine au défilement */
+.wow-spine{position:absolute;left:0;top:0;width:2px;height:100%;
+  background:rgba(255,255,255,.06);z-index:1;pointer-events:none}
+.wow-spine__fill{position:absolute;top:0;left:0;width:100%;height:0;
+  background:linear-gradient(180deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:height .15s linear;box-shadow:0 0 10px rgba(140,109,63,.5)}
+
+/* 8. Boutons magnétiques */
+
+@media(prefers-reduced-motion:reduce){
+  .wow-progress,.wow-spine{display:none}
+  .wow-tilt,.wow-tilt-inner{transform:none!important;transition:none!important}
+  [data-r]{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  .wow-counted{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="nav" role="banner">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="approche.html"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="expertises.html"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="cas-clients.html" class="nav__link current" data-label="Prouver">Cas clients</a>
+      <a href="fondateur.html"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="contact.html"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="contact.html#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="approche.html"    class="nav__mobile-link">Approche</a>
+    <a href="expertises.html"  class="nav__mobile-link">Expertises</a>
+    <a href="cas-clients.html" class="nav__mobile-link">Cas clients</a>
+    <a href="fondateur.html"   class="nav__mobile-link">Fondateur</a>
+    <a href="contact.html"     class="nav__mobile-link">Contact</a>
+    <a href="contact.html#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ══════════════════════════════════════════════════════════
+     S1 — HERO
+════════════════════════════════════════════════════════════ -->
+<section class="hero-cc" aria-label="Page Cas Clients — Introduction">
+  <div class="hero-cc__orb hero-cc__orb--1" aria-hidden="true"></div>
+  <div class="hero-cc__orb hero-cc__orb--2" aria-hidden="true"></div>
+  <div class="hero-cc__rule" aria-hidden="true"></div>
+
+  <div class="hero-cc__body">
+    <div class="hero-cc__badge">
+      <span class="hero-cc__badge-dot"></span>
+      <span class="hero-cc__badge-text">Projets structurés · Livrables exploitables</span>
+    </div>
+    <span class="hero-cc__overline">Cas clients</span>
+    <h1 class="hero-cc__hl">Des projets réels.<br><em>Des complexités réelles.</em></h1>
+    <p class="hero-cc__sub">Ces cas ne décrivent pas des réussites. Ils documentent des complexités traversées — et ce qu'elles ont produit.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S2 — SOMMAIRE
+════════════════════════════════════════════════════════════ -->
+<section class="sommaire" aria-label="Sommaire des trois cas">
+  <div class="sommaire__inner">
+    <div class="sommaire__grid" role="list">
+      <a class="sommaire__item" role="listitem" href="#cas-1" data-jump="1">
+        <div class="sommaire__item-num">01</div>
+        <span class="sommaire__item-org">Ordre des Avocats de Paris (ODA / CARPA)</span>
+        <p class="sommaire__item-theme">Des règles métier dispersées, transformées en architecture partagée.</p>
+      </a>
+      <a class="sommaire__item" role="listitem" href="#cas-2" data-jump="2">
+        <div class="sommaire__item-num">02</div>
+        <span class="sommaire__item-org">CIBTP France · Programme national</span>
+        <p class="sommaire__item-theme">Une convergence SI multi-acteurs, sans interrompre les opérations.</p>
+      </a>
+      <a class="sommaire__item" role="listitem" href="#cas-3" data-jump="3">
+        <div class="sommaire__item-num">03</div>
+        <span class="sommaire__item-org">Bouygues Immobilier · Projets applicatifs</span>
+        <p class="sommaire__item-theme">L'autre côté du miroir — ce que deviennent les specs en delivery.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     CAS 1 — ORDRE DES AVOCATS DE PARIS (ODA / CARPA)
+════════════════════════════════════════════════════════════ -->
+<section class="cas cas--1" id="cas-1" aria-label="Cas client 1">
+  <div class="cas__watermark" aria-hidden="true">2</div>
+  <div class="cas__inner">
+
+    <div class="cas__header" data-r>
+      <div class="cas__org-bar">
+        <div class="cas__org-dot"></div>
+        <span class="cas__org-name">Ordre des Avocats de Paris (ODA / CARPA)</span>
+      </div>
+      <p class="cas__tension">
+        Une modernisation globale du système d'information, déployée sur deux fronts — un espace privé pour les avocats, un back-office pour les gestionnaires — avec un objectif central : dématérialiser et standardiser les processus pour un parcours fluide de bout en bout, en facilitant les échanges entre avocats et gestionnaires.
+      </p>
+    </div>
+
+    <div class="cas__meta" data-r data-d="1">
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Organisation</span>
+        <p class="cas__meta-value">Ordre des Avocats de Paris (ODA / CARPA) — espace avocat et back-office gestionnaire</p>
+      </div>
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Approche</span>
+        <p class="cas__meta-value">Ateliers métier · Story Mapping · Arbitrages fonctionnels · Conception détaillée · User Stories Enterprise Grade</p>
+      </div>
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Le chiffre</span>
+        <div class="cas__meta-chiffre">1</div>
+        <p class="cas__meta-chiffre-label">SI unique couvert de bout en bout — front avocat et back-office gestionnaire</p>
+      </div>
+    </div>
+
+    <!-- Frise narrative 5 moments -->
+    <div class="cas__frise">
+      <div class="cas__frise-line" aria-hidden="true"></div>
+
+      <!-- Moment 1 — Situation initiale -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6.5" stroke="#1B3A5C" stroke-width="1.4"/><path d="M9 6v3l2 2" stroke="#1B3A5C" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Situation initiale</span>
+          <h3 class="cas__moment-title">Une architecture existante, à moderniser de bout en bout.</h3>
+          <p class="cas__moment-body">Le système reposait sur une architecture fonctionnelle déjà en place, mais construite autour de dossiers papier et d'échanges manuels entre avocats et gestionnaires. La modernisation visée touchait l'ensemble du SI — dématérialiser les démarches, standardiser les processus, fluidifier un parcours qui restait encore largement administratif.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 180" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma de dispersion des règles métier">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">RÈGLES MÉTIER · DISPERSÉES</text>
+              <!-- 5 noeuds flottants représentant les détenteurs implicites -->
+              <circle cx="80" cy="68" r="22" fill="rgba(74,85,104,.06)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="80" y="64" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8.5" fill="#4A5568">Gestion-</text>
+              <text x="80" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8.5" fill="#4A5568">naire A</text>
+              <circle cx="170" cy="44" r="18" fill="rgba(74,85,104,.06)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="170" y="40" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" fill="#4A5568">Métier B</text>
+              <text x="170" y="50" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" fill="#4A5568">terrain</text>
+              <circle cx="244" cy="98" r="20" fill="rgba(74,85,104,.06)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="244" y="94" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" fill="#4A5568">Réfé-</text>
+              <text x="244" y="104" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" fill="#4A5568">rent C</text>
+              <circle cx="328" cy="50" r="16" fill="rgba(74,85,104,.06)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="328" y="53" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="7.5" fill="#4A5568">DSI</text>
+              <circle cx="380" cy="108" r="18" fill="rgba(74,85,104,.06)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="380" y="105" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" fill="#4A5568">Inter-</text>
+              <text x="380" y="115" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8" fill="#4A5568">venant D</text>
+              <!-- Lignes pointillées de non-connexion -->
+              <line x1="100" y1="68" x2="155" y2="50" stroke="#D6D0C8" stroke-width=".8" stroke-dasharray="2 3"/>
+              <line x1="184" y1="52" x2="226" y2="86" stroke="#D6D0C8" stroke-width=".8" stroke-dasharray="2 3"/>
+              <line x1="262" y1="88" x2="316" y2="58" stroke="#D6D0C8" stroke-width=".8" stroke-dasharray="2 3"/>
+              <!-- Aucun centre — message du chaos -->
+              <text x="230" y="150" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(192,57,43,.5)" font-weight="500">Aucun document ne réunit ces 5 perspectives</text>
+            </svg>
+            <div class="cas__artifact-cap">Vue avant intervention — démarches encore administratives, parcours à dématérialiser</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 2 — Complexité rencontrée -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M9 2.5l6.5 11.5H2.5z" stroke="#8C6D3F" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 7v3" stroke="#8C6D3F" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="12.5" r=".8" fill="#8C6D3F"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Contraintes et complexité rencontrée</span>
+          <h3 class="cas__moment-title">Standardiser des processus denses, sans perdre en fluidité.</h3>
+          <p class="cas__moment-body">Éligibilité, mise en relation, suivi de dossier, clôture — chaque domaine fonctionnel portait sa propre densité de processus, ses propres exceptions, ses interactions spécifiques entre avocats et gestionnaires. Le défi n'était pas de partir de rien, mais de standardiser un ensemble de parcours existants pour qu'ils deviennent fluides de bout en bout, sans perdre la richesse fonctionnelle déjà en place.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 180" xmlns="http://www.w3.org/2000/svg" aria-label="Arbre de complexité des parcours">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">ARBRE DE DÉCISION · NON DOCUMENTÉ</text>
+              <circle cx="40" cy="90" r="6" fill="#1B3A5C"/>
+              <line x1="46" y1="86" x2="100" y2="46" stroke="#D6D0C8" stroke-width="1"/>
+              <line x1="46" y1="90" x2="100" y2="90" stroke="#D6D0C8" stroke-width="1"/>
+              <line x1="46" y1="94" x2="100" y2="134" stroke="#D6D0C8" stroke-width="1"/>
+              <circle cx="100" cy="46" r="4" fill="#8C6D3F"/>
+              <circle cx="100" cy="90" r="4" fill="#8C6D3F"/>
+              <circle cx="100" cy="134" r="4" fill="#8C6D3F"/>
+              <line x1="104" y1="44" x2="160" y2="24" stroke="#D6D0C8" stroke-width=".8"/>
+              <line x1="104" y1="48" x2="160" y2="58" stroke="#D6D0C8" stroke-width=".8"/>
+              <line x1="104" y1="88" x2="160" y2="78" stroke="#D6D0C8" stroke-width=".8"/>
+              <line x1="104" y1="92" x2="160" y2="102" stroke="#D6D0C8" stroke-width=".8"/>
+              <line x1="104" y1="132" x2="160" y2="120" stroke="#D6D0C8" stroke-width=".8"/>
+              <line x1="104" y1="136" x2="160" y2="150" stroke="#D6D0C8" stroke-width=".8"/>
+              <circle cx="160" cy="24" r="3" fill="#D6D0C8"/><circle cx="160" cy="58" r="3" fill="#D6D0C8"/>
+              <circle cx="160" cy="78" r="3" fill="#D6D0C8"/><circle cx="160" cy="102" r="3" fill="#D6D0C8"/>
+              <circle cx="160" cy="120" r="3" fill="#D6D0C8"/><circle cx="160" cy="150" r="3" fill="#D6D0C8"/>
+              <!-- Ramifications supplémentaires suggérant l'explosion combinatoire -->
+              <g opacity=".5">
+                <line x1="164" y1="22" x2="210" y2="14" stroke="#D6D0C8" stroke-width=".6"/>
+                <line x1="164" y1="26" x2="210" y2="32" stroke="#D6D0C8" stroke-width=".6"/>
+                <line x1="164" y1="56" x2="210" y2="48" stroke="#D6D0C8" stroke-width=".6"/>
+                <line x1="164" y1="60" x2="210" y2="68" stroke="#D6D0C8" stroke-width=".6"/>
+                <circle cx="210" cy="14" r="2" fill="#D6D0C8"/><circle cx="210" cy="32" r="2" fill="#D6D0C8"/>
+                <circle cx="210" cy="48" r="2" fill="#D6D0C8"/><circle cx="210" cy="68" r="2" fill="#D6D0C8"/>
+              </g>
+              <text x="290" y="60" font-family="-apple-system,sans-serif" font-size="22" fill="rgba(192,57,43,.35)" font-weight="600">?</text>
+              <text x="290" y="90" font-family="-apple-system,sans-serif" font-size="22" fill="rgba(192,57,43,.35)" font-weight="600">?</text>
+              <text x="290" y="120" font-family="-apple-system,sans-serif" font-size="22" fill="rgba(192,57,43,.35)" font-weight="600">?</text>
+              <text x="330" y="90" text-anchor="start" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">Des centaines de</text>
+              <text x="330" y="104" text-anchor="start" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">combinaisons. Zéro</text>
+              <text x="330" y="118" text-anchor="start" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">document de référence.</text>
+            </svg>
+            <div class="cas__artifact-cap">Densité de processus à standardiser, domaine par domaine</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 3 — Intervention -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><rect x="3" y="3" width="12" height="12" rx="2" stroke="#1B3A5C" stroke-width="1.4"/><path d="M6.5 9h5M9 6.5v5" stroke="#1B3A5C" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Intervention AYTIS</span>
+          <h3 class="cas__moment-title">Structurer et formaliser, domaine par domaine.</h3>
+          <p class="cas__moment-body">Série d'ateliers métier, domaine par domaine, pour préciser chaque processus à dématérialiser et arbitrer les points de friction entre avocats et gestionnaires. Story Mapping pour organiser les parcours en architecture lisible. Conception détaillée de l'ensemble des User Stories Enterprise Grade, avec critères d'acceptation vérifiables — un référentiel directement exploitable par les équipes de développement.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg" aria-label="Story Map de structuration">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">STORY MAP · STRUCTURATION EN COURS</text>
+              <rect x="18" y="34" width="120" height="28" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+              <text x="78" y="52" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#1B3A5C" font-weight="600">Éligibilité</text>
+              <rect x="146" y="34" width="120" height="28" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+              <text x="206" y="52" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#1B3A5C" font-weight="600">Mise en relation</text>
+              <rect x="274" y="34" width="168" height="28" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+              <text x="358" y="52" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#1B3A5C" font-weight="600">Suivi &amp; clôture</text>
+
+              <rect x="18" y="74" width="56" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+              <text x="46" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#4A5568">#RM-01</text>
+              <rect x="80" y="74" width="56" height="24" rx="4" fill="#F7F4EF" stroke="#8C6D3F" stroke-width="2"/>
+              <text x="108" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#8C6D3F" font-weight="600">#RM-04</text>
+              <rect x="146" y="74" width="56" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+              <text x="174" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#4A5568">#RM-09</text>
+              <rect x="208" y="74" width="58" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+              <text x="237" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#4A5568">#RM-13</text>
+              <rect x="274" y="74" width="56" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+              <text x="302" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#4A5568">#RM-22</text>
+              <rect x="336" y="74" width="56" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+              <text x="364" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#4A5568">#RM-31</text>
+              <rect x="398" y="74" width="44" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="420" y="90" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF">+12</text>
+
+              <rect x="18" y="116" width="424" height="64" rx="4" fill="rgba(140,109,63,.05)" stroke="rgba(140,109,63,.2)" stroke-width="1"/>
+              <text x="32" y="136" font-family="'JetBrains Mono',monospace" font-size="8" fill="#8C6D3F" letter-spacing="1">EN COURS DE FORMALISATION</text>
+              <text x="32" y="156" font-family="-apple-system,sans-serif" font-size="11.5" fill="#2C2925" font-weight="500">L'ensemble des parcours métier extraits des ateliers, structurés en architecture</text>
+              <text x="32" y="172" font-family="-apple-system,sans-serif" font-size="10.5" fill="#4A5568">unique — chaque règle tracée jusqu'à son origine et son détenteur initial</text>
+            </svg>
+            <div class="cas__artifact-cap">Story Map en cours de construction — l'ensemble du périmètre en formalisation</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 4 — Transformation -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M2.5 9h13M10 5l4.5 4-4.5 4" stroke="#0F4C35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Transformation</span>
+          <h3 class="cas__moment-title">D'un parcours administratif à une expérience fluide de bout en bout.</h3>
+          <p class="cas__moment-body">Les démarches qui passaient par des échanges manuels et des dossiers papier sont devenues des parcours numériques standardisés. Les User Stories Enterprise Grade, avec leurs critères d'acceptation vérifiables, ont donné aux équipes de développement un référentiel unique, directement exploitable.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 170" xmlns="http://www.w3.org/2000/svg" aria-label="Avant après transformation">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">AVANT / APRÈS</text>
+              <text x="18" y="42" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(192,57,43,.5)" letter-spacing=".5">AVANT</text>
+              <rect x="20" y="56" width="170" height="80" rx="4" fill="rgba(74,85,104,.05)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="2 2"/>
+              <text x="105" y="86" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#4A5568" font-weight="500">Dossier papier</text>
+              <text x="105" y="103" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#4A5568" font-weight="500">et échanges manuels</text>
+              <text x="105" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF">avocat ↔ gestionnaire</text>
+
+              <line x1="208" y1="80" x2="252" y2="80" stroke="#8C6D3F" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <polygon points="252,75 262,80 252,85" fill="#8C6D3F"/>
+              <text x="230" y="68" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#8C6D3F">AYTIS</text>
+
+              <text x="278" y="42" font-family="'JetBrains Mono',monospace" font-size="8" fill="#0F4C35" letter-spacing=".5">APRÈS</text>
+              <rect x="278" y="56" width="164" height="80" rx="4" fill="rgba(15,76,53,.06)" stroke="#0F4C35" stroke-width="1.5"/>
+              <text x="360" y="84" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="13" fill="#0F4C35" font-weight="600">Parcours</text>
+              <text x="360" y="100" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="13" fill="#0F4C35" font-weight="600">dématérialisé</text>
+              <text x="360" y="118" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9.5" fill="rgba(15,76,53,.65)">de bout en bout</text>
+            </svg>
+            <div class="cas__artifact-cap">De l'échange manuel au parcours numérique standardisé</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 5 — Résultat (encart spécial) -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M3.5 9.5l3.5 3.5L15 5" stroke="#0F4C35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="cas__moment-content" style="grid-column:1/-1">
+          <span class="cas__moment-label">Résultat</span>
+          <h3 class="cas__moment-title">Un parcours dématérialisé, standardisé, et un produit prêt à construire.</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Résultat encart -->
+    <div class="cas__resultat" data-r>
+      <span class="cas__resultat-label">Ce que les équipes ont reçu</span>
+      <p class="cas__resultat-text">L'ensemble du périmètre fonctionnel — espace avocat et back-office gestionnaire — formalisé en User Stories Enterprise Grade, directement exploitables pour le développement.</p>
+
+      <!-- Fragment livrable réel -->
+      <div class="cas__fragment">
+        <div class="cas__fragment-doc">
+          <div class="cas__fragment-head">
+            <span class="cas__fragment-id">#US-032</span>
+            <span class="cas__fragment-sub">Inscription au volontariat — espace avocat</span>
+          </div>
+          <div class="cas__fragment-body">
+            <p class="cas__fragment-role">En tant qu'avocat, je souhaite pouvoir m'inscrire au volontariat directement depuis mon espace privé, afin de ne plus avoir à constituer un dossier papier comme c'est le cas actuellement.</p>
+            <div class="cas__fragment-criterion">
+              <div class="cas__fragment-check">✓</div>
+              Critère 1 : La demande d'inscription est soumise et accusée de réception sans aucun document papier à transmettre.
+            </div>
+            <div class="cas__fragment-criterion">
+              <div class="cas__fragment-check">✓</div>
+              Critère 2 : Le gestionnaire est notifié de la nouvelle demande directement dans son back-office.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     CAS 2 — CIBTP FRANCE
+════════════════════════════════════════════════════════════ -->
+<section class="cas cas--2" id="cas-2" aria-label="Cas client 2">
+  <div class="cas__watermark" aria-hidden="true">24</div>
+  <div class="cas__inner">
+
+    <div class="cas__header" data-r>
+      <div class="cas__org-bar">
+        <div class="cas__org-dot"></div>
+        <span class="cas__org-name">CIBTP France · Programme national</span>
+      </div>
+      <p class="cas__tension">
+        Un programme de migration et d'unification du système d'information pour l'ensemble des caisses historiquement décentralisées — mené en parallèle d'un projet réglementaire à échéance imposée, la DSN, sans interrompre les opérations en cours.
+      </p>
+    </div>
+
+    <div class="cas__meta" data-r data-d="1">
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Organisation</span>
+        <p class="cas__meta-value">CIBTP France · Réseau national de caisses</p>
+      </div>
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Approche</span>
+        <p class="cas__meta-value">Structuration besoins · Pilotage transverse · Gouvernance · Sécurisation de la trajectoire de migration</p>
+      </div>
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Le chiffre</span>
+        <div class="cas__meta-chiffre">24</div>
+        <p class="cas__meta-chiffre-label">mois pour ce programme de migration — l'un des chantiers menés durant un engagement de plusieurs années auprès du réseau</p>
+      </div>
+    </div>
+
+    <div class="cas__frise">
+      <div class="cas__frise-line" aria-hidden="true"></div>
+
+      <!-- Moment 1 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6.5" stroke="rgba(140,109,63,.85)" stroke-width="1.4"/><path d="M9 6v3l2 2" stroke="rgba(140,109,63,.85)" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Situation initiale</span>
+          <h3 class="cas__moment-title">Un réseau national de caisses, chacune avec son histoire propre.</h3>
+          <p class="cas__moment-body">CIBTP France fonctionnait comme un réseau de caisses organisées de façon décentralisée, chacune ayant développé ses pratiques et ses systèmes sur plusieurs décennies. Cette organisation avait du sens historiquement — mais elle devenait un obstacle face à une transformation qui devait désormais converger vers un système d'information unique.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 180" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma des entités divergentes">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)" letter-spacing="1">RÉSEAU DE CAISSES · ORGANISATION DÉCENTRALISÉE</text>
+              <rect x="18" y="46" width="120" height="90" rx="4" fill="rgba(140,109,63,.06)" stroke="rgba(140,109,63,.3)" stroke-width="1"/>
+              <text x="78" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="rgba(255,255,255,.7)" font-weight="600">Caisse 1</text>
+              <text x="78" y="92" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">Référentiel A</text>
+              <text x="78" y="106" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">Processus historique</text>
+
+              <rect x="170" y="46" width="120" height="90" rx="4" fill="rgba(140,109,63,.06)" stroke="rgba(140,109,63,.3)" stroke-width="1"/>
+              <text x="230" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="rgba(255,255,255,.7)" font-weight="600">Caisse 2</text>
+              <text x="230" y="92" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">Référentiel B</text>
+              <text x="230" y="106" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">Système propre</text>
+
+              <rect x="322" y="46" width="120" height="90" rx="4" fill="rgba(140,109,63,.06)" stroke="rgba(140,109,63,.3)" stroke-width="1"/>
+              <text x="382" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="rgba(255,255,255,.7)" font-weight="600">Caisse 3</text>
+              <text x="382" y="92" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">Référentiel C</text>
+              <text x="382" y="106" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">Règles locales</text>
+
+              <text x="230" y="160" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(192,57,43,.55)" font-weight="500">Un réseau national à faire converger sans interrompre l'activité</text>
+            </svg>
+            <div class="cas__artifact-cap">État initial — réseau décentralisé, aucun système d'information unique</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 2 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M9 2.5l6.5 11.5H2.5z" stroke="rgba(140,109,63,.85)" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 7v3" stroke="rgba(140,109,63,.85)" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="12.5" r=".8" fill="rgba(140,109,63,.85)"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Contraintes et complexité rencontrée</span>
+          <h3 class="cas__moment-title">Deux trajectoires à mener de front, sans qu'elles se percutent.</h3>
+          <p class="cas__moment-body">Le programme de migration et d'unification du SI suivait sa propre logique, sur son propre calendrier. En parallèle, le projet DSN imposait une échéance réglementaire externe, avec son impact propre sur les processus métier de chaque caisse. Ce type de programme ne se pilote pas avec des spécifications uniquement — il fallait que les deux trajectoires avancent sans se neutraliser, ni se télescoper sur les ressources ou le calendrier.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 170" xmlns="http://www.w3.org/2000/svg" aria-label="Décisions non tracées">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)" letter-spacing="1">DEUX TRAJECTOIRES · MIGRATION ET DSN</text>
+              <line x1="20" y1="100" x2="440" y2="100" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+              <circle cx="60" cy="100" r="5" fill="rgba(140,109,63,.6)"/>
+              <text x="60" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="rgba(255,255,255,.3)">M1</text>
+              <circle cx="160" cy="100" r="5" fill="rgba(192,57,43,.5)"/>
+              <text x="160" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="rgba(255,255,255,.3)">M3</text>
+              <text x="160" y="55" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="rgba(192,57,43,.6)">DSN, échéance</text>
+              <text x="160" y="68" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="rgba(192,57,43,.6)">fixée par décret</text>
+              <circle cx="280" cy="100" r="5" fill="rgba(140,109,63,.6)"/>
+              <text x="280" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="rgba(255,255,255,.3)">M6</text>
+              <text x="280" y="55" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="rgba(255,255,255,.5)">Migration SI,</text>
+              <text x="280" y="68" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="rgba(255,255,255,.5)">calendrier propre</text>
+              <line x1="160" y1="92" x2="160" y2="75" stroke="rgba(192,57,43,.4)" stroke-width="1" stroke-dasharray="2 2"/>
+              <line x1="280" y1="92" x2="280" y2="75" stroke="rgba(255,255,255,.2)" stroke-width="1" stroke-dasharray="2 2"/>
+              <line x1="160" y1="100" x2="280" y2="100" stroke="rgba(192,57,43,.3)" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <circle cx="400" cy="100" r="5" fill="rgba(255,255,255,.2)"/>
+              <text x="400" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="rgba(255,255,255,.3)">M24</text>
+              <text x="230" y="148" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(255,255,255,.45)">Deux calendriers à tenir simultanément, sans les opposer</text>
+            </svg>
+            <div class="cas__artifact-cap">Migration SI et projet DSN — deux trajectoires menées en parallèle</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 3 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><rect x="3" y="3" width="12" height="12" rx="2" stroke="rgba(140,109,63,.85)" stroke-width="1.4"/><path d="M6.5 9h5M9 6.5v5" stroke="rgba(140,109,63,.85)" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Intervention</span>
+          <h3 class="cas__moment-title">Sécuriser les deux trajectoires, sans sacrifier l'une à l'autre.</h3>
+          <p class="cas__moment-body">Structuration des besoins de chaque caisse pour le programme de migration, coordination transverse entre des acteurs aux pratiques historiquement différentes, mise en place d'une gouvernance avec pilotage dédié — capable d'absorber en parallèle l'échéance réglementaire DSN sans qu'elle ne vienne percuter le calendrier de migration. Chaque arbitrage documenté au moment où il est pris — l'alignement des acteurs n'était pas un objectif secondaire, c'était la condition pour tenir les deux calendriers.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg" aria-label="Journal de gouvernance">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)" letter-spacing="1">JOURNAL DES DÉCISIONS · TRAÇABILITÉ</text>
+              <rect x="18" y="34" width="424" height="46" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+              <text x="30" y="52" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">DEC-014 · Mois 3</text>
+              <rect x="380" y="40" width="50" height="16" rx="2" fill="rgba(110,231,183,.1)" stroke="rgba(110,231,183,.3)"/>
+              <text x="405" y="51" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7" fill="#6EE7B7">VALIDÉE</text>
+              <text x="30" y="68" font-family="-apple-system,sans-serif" font-size="10.5" fill="rgba(255,255,255,.75)" font-weight="500">Harmoniser les référentiels migration avant le sprint 4 — caisses 1 et 2.</text>
+
+              <rect x="18" y="88" width="424" height="46" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+              <text x="30" y="106" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">DEC-019 · Mois 5</text>
+              <rect x="380" y="94" width="50" height="16" rx="2" fill="rgba(27,58,92,.15)" stroke="rgba(27,58,92,.4)"/>
+              <text x="405" y="105" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7" fill="rgba(150,180,220,.8)">EN COURS</text>
+              <text x="30" y="122" font-family="-apple-system,sans-serif" font-size="10.5" fill="rgba(255,255,255,.75)" font-weight="500">Arbitrage migration progressive caisse 3 — pas de coupure opérationnelle.</text>
+
+              <rect x="18" y="144" width="424" height="36" rx="4" fill="rgba(140,109,63,.07)" stroke="rgba(140,109,63,.25)" stroke-width="1"/>
+              <text x="30" y="162" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(255,255,255,.55)">Chaque décision rattachée à son origine — retrouvable à tout moment</text>
+              <text x="30" y="174" font-family="-apple-system,sans-serif" font-size="9" fill="rgba(255,255,255,.3)">par n'importe quel membre du programme, même 6 mois après.</text>
+            </svg>
+            <div class="cas__artifact-cap">Journal des décisions — gouvernance en cours sur le programme</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 4 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M2.5 9h13M10 5l4.5 4-4.5 4" stroke="rgba(110,231,183,.8)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Transformation</span>
+          <h3 class="cas__moment-title">Deux programmes tenus de front, sans perte de cohérence sur aucun des deux.</h3>
+          <p class="cas__moment-body">Le programme de migration a avancé sur 24 mois sans que le projet DSN, mené en parallèle, ne crée de rupture sur l'un ou l'autre calendrier. Chaque acteur du réseau savait pourquoi telle décision avait été prise, même s'il n'était pas dans la salle au moment où elle l'a été — la traçabilité avait remplacé la dépendance à la mémoire individuelle.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 150" xmlns="http://www.w3.org/2000/svg" aria-label="Trajectoire du programme sur 24 mois">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)" letter-spacing="1">TRAJECTOIRE · MIGRATION ET DSN · 24 MOIS</text>
+              <line x1="20" y1="90" x2="440" y2="90" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+              <path d="M20 90 Q 130 86 230 84 T 440 80" fill="none" stroke="#6EE7B7" stroke-width="2"/>
+              <circle cx="20" cy="90" r="4" fill="#6EE7B7"/>
+              <circle cx="150" cy="85" r="4" fill="#6EE7B7"/>
+              <circle cx="280" cy="82" r="4" fill="#6EE7B7"/>
+              <circle cx="440" cy="80" r="4" fill="#6EE7B7"/>
+              <text x="20" y="112" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">M1</text>
+              <text x="150" y="112" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">M8</text>
+              <text x="280" y="112" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">M16</text>
+              <text x="420" y="112" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(255,255,255,.3)">M24</text>
+              <text x="230" y="134" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10.5" fill="rgba(255,255,255,.6)">Trajectoire stable — aucune rupture de cohérence sur 24 mois</text>
+            </svg>
+            <div class="cas__artifact-cap">Programme tenu sur 24 mois sans dérive de cohérence</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 5 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M3.5 9.5l3.5 3.5L15 5" stroke="#6EE7B7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="cas__moment-content" style="grid-column:1/-1">
+          <span class="cas__moment-label">Résultat</span>
+          <h3 class="cas__moment-title">Une transformation nationale menée sans perte de cohérence.</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="cas__resultat" data-r>
+      <span class="cas__resultat-label">Contribution au programme</span>
+      <p class="cas__resultat-text">Le programme de migration mené à son terme, l'échéance réglementaire DSN tenue en parallèle, l'alignement maintenu sur la durée entre toutes les caisses du réseau — chaque arbitrage documenté et tracé jusqu'à son origine dans les besoins initiaux.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     CAS 3 — BOUYGUES IMMOBILIER
+════════════════════════════════════════════════════════════ -->
+<section class="cas cas--3" id="cas-3" aria-label="Cas client 3">
+  <div class="cas__watermark" aria-hidden="true">3</div>
+  <div class="cas__inner">
+
+    <div class="cas__header" data-r>
+      <div class="cas__org-bar">
+        <div class="cas__org-dot"></div>
+        <span class="cas__org-name">Bouygues Immobilier · Projets applicatifs</span>
+      </div>
+      <p class="cas__tension">
+        Concevoir une spécification est un exercice. Savoir ce qu'elle devient une fois entre les mains des équipes de développement en est un autre — c'est sur cet écart qu'AYTIS a construit sa valeur.
+      </p>
+    </div>
+
+    <div class="cas__meta" data-r data-d="1">
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Organisation</span>
+        <p class="cas__meta-value">Bouygues Immobilier · Projets applicatifs</p>
+      </div>
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Valeur unique</span>
+        <p class="cas__meta-value">Connaissance précise de l'autre côté du miroir — la réalité du delivery</p>
+      </div>
+      <div class="cas__meta-col">
+        <span class="cas__meta-label">Le chiffre</span>
+        <div class="cas__meta-chiffre">3</div>
+        <p class="cas__meta-chiffre-label">phases couvertes — conception, delivery, retour d'expérience</p>
+      </div>
+    </div>
+
+    <div class="cas__frise">
+      <div class="cas__frise-line" aria-hidden="true"></div>
+
+      <!-- Moment 1 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6.5" stroke="#0F4C35" stroke-width="1.4"/><path d="M9 6v3l2 2" stroke="#0F4C35" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Situation initiale</span>
+          <h3 class="cas__moment-title">Des spécifications qui se lisaient bien — et se comprenaient mal.</h3>
+          <p class="cas__moment-body">L'environnement projet était structuré, les acteurs nombreux. Mais l'écart entre ce qui était écrit dans les spécifications et ce que les équipes de développement en comprenaient restait invisible à la rédaction — ce sont les contraintes concrètes du delivery, pas la qualité apparente du document, qui révélaient l'imprécision.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 160" xmlns="http://www.w3.org/2000/svg" aria-label="Écart entre rédaction et compréhension">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">L'ÉCART INVISIBLE À LA RÉDACTION</text>
+              <rect x="20" y="40" width="160" height="70" rx="4" fill="rgba(15,76,53,.05)" stroke="#D6D0C8" stroke-width="1"/>
+              <text x="100" y="62" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">Spécification</text>
+              <text x="100" y="78" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">rédigée</text>
+              <text x="100" y="96" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF">claire, complète</text>
+              <line x1="190" y1="75" x2="270" y2="75" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="3 3"/>
+              <text x="230" y="65" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="16" fill="rgba(192,57,43,.4)">≠</text>
+              <rect x="280" y="40" width="160" height="70" rx="4" fill="rgba(192,57,43,.04)" stroke="rgba(192,57,43,.2)" stroke-width="1"/>
+              <text x="360" y="62" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">Compréhension</text>
+              <text x="360" y="78" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10.5" fill="#2C2925" font-weight="500">en delivery</text>
+              <text x="360" y="96" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="rgba(192,57,43,.5)">interprétée, incomplète</text>
+              <text x="230" y="140" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#4A5568">Ce sont les équipes techniques qui absorbent l'imprécision</text>
+            </svg>
+            <div class="cas__artifact-cap">L'écart entre intention rédactionnelle et lecture technique</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 2 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M9 2.5l6.5 11.5H2.5z" stroke="#0F4C35" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 7v3" stroke="#0F4C35" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="12.5" r=".8" fill="#0F4C35"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Contraintes et complexité rencontrée</span>
+          <h3 class="cas__moment-title">L'autre côté du miroir — la réalité du delivery au quotidien.</h3>
+          <p class="cas__moment-body">L'intervention a couvert trois phases distinctes : conception, delivery, retour d'expérience. Cette continuité a permis d'observer directement les contraintes concrètes des équipes de développement — leurs délais, leurs arbitrages techniques, ce qui les force à interpréter une spécification plutôt que de la suivre. Une observation que peu de consultants en structuration mènent jusqu'au bout.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 140" xmlns="http://www.w3.org/2000/svg" aria-label="Les 3 phases couvertes">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">3 PHASES · UNE SEULE CONTINUITÉ D'OBSERVATION</text>
+              <rect x="18" y="38" width="130" height="74" rx="4" fill="rgba(15,76,53,.06)" stroke="#0F4C35" stroke-width="1.5"/>
+              <text x="83" y="68" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#0F4C35" letter-spacing=".5">PHASE 1</text>
+              <text x="83" y="88" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11.5" fill="#2C2925" font-weight="600">Conception</text>
+              <line x1="148" y1="75" x2="172" y2="75" stroke="#D6D0C8" stroke-width="1"/>
+              <polygon points="172,71 180,75 172,79" fill="#D6D0C8"/>
+              <rect x="186" y="38" width="130" height="74" rx="4" fill="rgba(15,76,53,.06)" stroke="#0F4C35" stroke-width="1.5"/>
+              <text x="251" y="68" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#0F4C35" letter-spacing=".5">PHASE 2</text>
+              <text x="251" y="88" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11.5" fill="#2C2925" font-weight="600">Delivery</text>
+              <line x1="316" y1="75" x2="340" y2="75" stroke="#D6D0C8" stroke-width="1"/>
+              <polygon points="340,71 348,75 340,79" fill="#D6D0C8"/>
+              <rect x="354" y="38" width="86" height="74" rx="4" fill="rgba(15,76,53,.06)" stroke="#0F4C35" stroke-width="1.5"/>
+              <text x="397" y="68" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#0F4C35" letter-spacing=".5">PHASE 3</text>
+              <text x="397" y="84" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#2C2925" font-weight="600">Retour</text>
+              <text x="397" y="98" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#2C2925" font-weight="600">d'expérience</text>
+            </svg>
+            <div class="cas__artifact-cap">Suivi continu des spécifications de leur rédaction à leur usage réel</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 3 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><rect x="3" y="3" width="12" height="12" rx="2" stroke="#0F4C35" stroke-width="1.4"/><path d="M6.5 9h5M9 6.5v5" stroke="#0F4C35" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="cas__moment-content">
+          <span class="cas__moment-label">Ce que cette intervention a donné à AYTIS</span>
+          <h3 class="cas__moment-title">La connaissance précise de l'autre côté du miroir.</h3>
+          <p class="cas__moment-body">Cette intervention a donné à AYTIS quelque chose que peu de consultants en structuration possèdent : savoir exactement ce que deviennent les spécifications entre les mains des équipes qui construisent, et quelles contraintes les forcent à interpréter plutôt qu'à exécuter. Cette connaissance se traduit directement dans la conception : des spécifications pensées pour être suivies, pas seulement lues — et cela change durablement la façon de concevoir chaque livrable, sur chaque mission suivante.</p>
+        </div>
+        <div class="cas__moment-visual">
+          <div class="cas__artifact">
+            <svg viewBox="0 0 460 140" xmlns="http://www.w3.org/2000/svg" aria-label="Le miroir conception delivery">
+              <text x="18" y="22" font-family="'JetBrains Mono',monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">CONNAISSANCE DES DEUX CÔTÉS</text>
+              <line x1="230" y1="36" x2="230" y2="116" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="3 3"/>
+              <rect x="30" y="40" width="180" height="70" rx="4" fill="rgba(27,58,92,.05)" stroke="rgba(27,58,92,.25)" stroke-width="1"/>
+              <text x="120" y="64" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Côté conception</text>
+              <text x="120" y="82" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="rgba(27,58,92,.6)">Ce qui est écrit</text>
+              <text x="120" y="96" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="rgba(27,58,92,.6)">et son intention</text>
+
+              <rect x="250" y="40" width="180" height="70" rx="4" fill="rgba(15,76,53,.05)" stroke="rgba(15,76,53,.25)" stroke-width="1"/>
+              <text x="340" y="64" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#0F4C35" font-weight="600">Côté delivery</text>
+              <text x="340" y="82" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="rgba(15,76,53,.6)">Ce qui est lu</text>
+              <text x="340" y="96" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="rgba(15,76,53,.6)">et construit</text>
+
+              <text x="230" y="128" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#4A5568" font-style="italic">AYTIS a observé les deux faces simultanément</text>
+            </svg>
+            <div class="cas__artifact-cap">Le miroir entre intention rédactionnelle et réalité de construction</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Moment 4 -->
+      <div class="cas__moment" data-r>
+        <div class="cas__moment-marker">
+          <svg class="cas__moment-marker-icon" viewBox="0 0 18 18" fill="none"><path d="M3.5 9.5l3.5 3.5L15 5" stroke="#0F4C35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="cas__moment-content" style="grid-column:1/-1">
+          <span class="cas__moment-label">Résultat</span>
+          <h3 class="cas__moment-title">Des spécifications qui restent valables une fois confiées à l'équipe de développement.</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="cas__resultat" data-r>
+      <span class="cas__resultat-label">Ce que cette intervention a donné à AYTIS</span>
+      <p class="cas__resultat-text">La capacité à concevoir des spécifications qui restent exploitables une fois confiées aux équipes de développement — en connaissant les deux faces du processus, celle de la rédaction et celle de la construction.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S4 — SYNTHÈSE
+════════════════════════════════════════════════════════════ -->
+<section class="synthese" aria-label="Ce qui relie ces trois cas">
+  <div class="synthese__inner">
+    <div class="synthese__header" data-r>
+      <h2>Trois contextes différents.<br><em>Une même conviction.</em></h2>
+      <p>Comprendre avant de structurer. Structurer avant de concevoir. Documenter chaque décision pour qu'elle reste retrouvable.</p>
+    </div>
+    <div class="synthese__grid" data-r data-d="1">
+      <div class="synthese__col">
+        <span class="synthese__col-label">Constante 01</span>
+        <h3 class="synthese__col-title">La complexité était réelle, pas théorique</h3>
+        <p class="synthese__col-text">Acteurs multiples, règles non-documentées, opérations à ne pas interrompre. Aucun de ces trois projets ne pouvait se résoudre par un template.</p>
+      </div>
+      <div class="synthese__col">
+        <span class="synthese__col-label">Constante 02</span>
+        <h3 class="synthese__col-title">La structuration a précédé l'exécution</h3>
+        <p class="synthese__col-text">Dans les trois cas, le temps passé à comprendre et structurer en amont a évité des révisions coûteuses en aval.</p>
+      </div>
+      <div class="synthese__col">
+        <span class="synthese__col-label">Constante 03</span>
+        <h3 class="synthese__col-title">Chaque livrable restait exploitable</h3>
+        <p class="synthese__col-text">Règles métier, décisions de gouvernance, spécifications — conçus pour être utilisés directement, pas seulement pour être lus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S5 — CTA FINAL
+════════════════════════════════════════════════════════════ -->
+<section class="cta-final" aria-label="Contact AYTIS">
+  <div class="cta-final__inner">
+    <span class="cta-final__overline" data-r>Votre projet, sa propre complexité</span>
+    <h2 class="cta-final__title" data-r data-d="1">Votre projet a ses propres complexités.<br>Parlons-en.</h2>
+    <p class="cta-final__sub" data-r data-d="2">Prenons le temps de comprendre votre contexte avant d'envisager quoi que ce soit.</p>
+    <div class="cta-final__actions" data-r data-d="3">
+      <a href="contact.html" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="approche.html" class="btn btn--s">Découvrir notre approche</a>
+    </div>
+    <p class="cta-final__sig" data-r data-d="4">
+      Comprendre<span class="cta-final__sig-dot">·</span>Structurer<span class="cta-final__sig-dot">·</span>Concevoir
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="approche.html" class="footer__link">Approche</a>
+        <a href="expertises.html" class="footer__link">Expertises</a>
+        <a href="cas-clients.html" class="footer__link current">Cas clients</a>
+        <a href="fondateur.html" class="footer__link">Fondateur</a>
+        <a href="contact.html" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Paris · interventions selon vos besoins</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="mentions-legales.html" class="footer__link">Mentions légales</a>
+        <a href="politique-confidentialite.html" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+
+<script>
+(function(A){
+  'use strict';
+
+  A.reveal = function(){
+    var els = document.querySelectorAll('[data-r]');
+    if(!els.length) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }
+      });
+    },{threshold:0.06,rootMargin:'0px 0px -20px 0px'});
+    els.forEach(function(el){ obs.observe(el); });
+  };
+
+  A.nav = function(){
+    var burger = document.querySelector('.nav__burger');
+    var menu   = document.querySelector('.nav__mobile');
+    var prog   = document.querySelector('.nav__progress');
+    var open   = false;
+    if(burger && menu){
+      burger.addEventListener('click', function(){
+        open = !open;
+        burger.setAttribute('aria-expanded', String(open));burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+        if(open){ menu.hidden = false; document.body.style.overflow = 'hidden'; }
+        else    { menu.hidden = true;  document.body.style.overflow = ''; }
+      });
+      document.addEventListener('keydown', function(e){
+        if(e.key === 'Escape' && open){ open = false; menu.hidden = true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow = ''; }
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){ open = false; menu.hidden = true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow = ''; });
+      });
+    }
+    if(prog){
+      var ORDER = ['index','approche','expertises','cas-clients','fondateur','contact'];
+      var v = [];
+      try{ v = JSON.parse(sessionStorage.getItem('aytis_v') || '[]'); } catch(e){}
+      if(v.indexOf('cas-clients') === -1) v.push('cas-clients');
+      try{ sessionStorage.setItem('aytis_v', JSON.stringify(v)); } catch(e){}
+      var mx = -1;
+      v.forEach(function(k){ var i = ORDER.indexOf(k); if(i > mx) mx = i; });
+      if(mx >= 0) prog.style.width = ((mx + 1) / ORDER.length * 100) + '%';
+    }
+  };
+
+  /* Smooth jump from sommaire to each cas */
+  A.jump = function(){
+    document.querySelectorAll('[data-jump]').forEach(function(link){
+      link.addEventListener('click', function(e){
+        e.preventDefault();
+        var target = document.querySelector(link.getAttribute('href'));
+        if(target){
+          var top = target.getBoundingClientRect().top + window.scrollY - 76;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }
+      });
+    });
+  };
+
+  document.addEventListener('DOMContentLoaded', function(){
+    A.reveal();
+    A.nav();
+    A.jump();
+  });
+
+})(window.AYTIS = window.AYTIS || {});
+</script>
+<script>
+(function(){
+  var linksWrap = document.querySelector('.nav__links');
+  if(!linksWrap) return;
+  var highlight = linksWrap.querySelector('.nav__highlight');
+  var links = Array.prototype.slice.call(linksWrap.querySelectorAll('.nav__link'));
+  var current = linksWrap.querySelector('.nav__link.current');
+
+  function moveTo(el){
+    if(!el || !highlight) return;
+    highlight.style.left = el.offsetLeft + 'px';
+    highlight.style.width = el.offsetWidth + 'px';
+  }
+  function showCurrentOrHide(){
+    if(current){ moveTo(current); linksWrap.classList.add('is-ready'); }
+    else { linksWrap.classList.remove('is-ready'); }
+  }
+
+  if(links.length){
+    showCurrentOrHide();
+    links.forEach(function(link){
+      link.addEventListener('mouseenter', function(){
+        moveTo(link);
+        linksWrap.classList.add('is-ready');
+      });
+    });
+    linksWrap.addEventListener('mouseleave', showCurrentOrHide);
+    window.addEventListener('resize', showCurrentOrHide);
+  }
+
+})();
+</script>
+<script>
+(function(){
+  var navEl = document.querySelector('.nav');
+  if(!navEl) return;
+  var lastY = window.scrollY, ticking = false;
+  function isMenuOpen(){ return document.body.style.overflow === 'hidden'; }
+  var root = document.documentElement;
+  function onScroll(){
+    var y = window.scrollY;
+    var scrolled = y > 40;
+    navEl.classList.toggle('nav--scrolled', scrolled);
+    root.classList.toggle('is-nav-scrolled', scrolled);
+    if(!isMenuOpen()){
+      var hidden = (y > lastY && y > 140);
+      navEl.classList.toggle('nav--hidden', hidden);
+      /* La barre d'onglets sticky s'appuie sur cet état pour recaler sa position */
+      root.classList.toggle('is-nav-hidden', hidden);
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+})();
+</script>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
+        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+
+<style>
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9999;
+  background:var(--dark,#0D0C0A);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:16px 0;
+  animation:cb-slide .35s cubic-bezier(.4,0,.2,1);
+}
+@keyframes cb-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.cookie-banner[hidden]{display:none}
+.cookie-banner__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+}
+.cookie-banner__content{flex:1;min-width:0}
+.cookie-banner__text{
+  font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.55);margin:0;
+}
+.cookie-banner__link{
+  color:var(--gold,#8C6D3F);text-decoration:underline;text-underline-offset:2px;
+  white-space:nowrap;margin-left:6px;
+}
+.cookie-banner__close{
+  flex-shrink:0;
+  background:transparent;color:rgba(255,255,255,.7);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:4px;padding:8px 20px;
+  font-size:12px;font-family:inherit;font-weight:500;letter-spacing:.04em;
+  cursor:pointer;white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.cookie-banner__close:hover{border-color:var(--gold,#8C6D3F);color:#fff}
+@media(max-width:768px){
+  .cookie-banner__inner{padding:0 24px;gap:16px}
+  .cookie-banner__text{font-size:12px}
+}
+</style>
+
+<script>
+(function(){
+  var KEY = 'aytis_cookie_info';
+  var banner = document.getElementById('cookie-banner');
+  var closeBtn = document.getElementById('cookie-close');
+  if(!banner) return;
+  try {
+    if(localStorage.getItem(KEY) === '1') return;
+  } catch(e) {}
+  banner.removeAttribute('hidden');
+  if(closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      banner.setAttribute('hidden','');
+      try { localStorage.setItem(KEY, '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
+
+  /* ── 1. Barre de progression de lecture ─────────────────── */
+  if(!reduce){
+    var bar = document.createElement('div');
+    bar.className = 'wow-progress';
+    document.body.appendChild(bar);
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* ── 2. Compteurs animés ────────────────────────────────── */
+  var COUNTER_SEL = ['.hero__mn','.diff-stat__num','.cas__meta-chiffre',
+                     '.mission-actuelle__stat-num','.hero-ex__mn'];
+  function animateCounter(el){
+    if(el.dataset.wowDone) return;
+    /* on ne touche qu'au premier nœud texte : les suffixes (%, +, ×) restent intacts */
+    var node = null;
+    for(var i=0;i<el.childNodes.length;i++){
+      if(el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim() !== ''){ node = el.childNodes[i]; break; }
+    }
+    if(!node) return;
+    var raw = node.nodeValue.trim();
+    var m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if(!m) return;
+    el.dataset.wowDone = '1';
+    var pre = m[1], target = parseInt(m[2],10), post = m[3];
+    if(reduce){ return; }
+    var dur = 1400, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      node.nodeValue = pre + Math.round(target * eased) + post;
+      if(p < 1){ window.requestAnimationFrame(step); }
+      else { node.nodeValue = pre + target + post; el.classList.add('wow-counted'); }
+    }
+    node.nodeValue = pre + '0' + post;
+    window.requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll(COUNTER_SEL.join(','));
+  if(counters.length && 'IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  /* ── 3. Cartes en relief 3D + halo au curseur ───────────── */
+  var CARD_SEL = ['.cas-dossier','.exp-panel__visual','.engagement-card',
+                  '.modes__card','.clarity-card','.sommaire__item','.autorite-v2__item',
+                  '.synthese__col','.diagnostic__card'];
+  var cards = document.querySelectorAll(CARD_SEL.join(','));
+  cards.forEach(function(card){
+    if(reduce || coarse) return;
+    card.classList.add('wow-tilt');
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.classList.add('is-tilting');
+      var rx = (0.5 - py) * 7;   /* inclinaison volontairement contenue */
+      var ry = (px - 0.5) * 7;
+      card.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(6px)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.classList.remove('is-tilting');
+      card.style.transform = 'perspective(1100px) rotateX(0) rotateY(0) translateZ(0)';
+    });
+  });
+
+  /* ── 4. Projecteur sur les sections sombres ─────────────── */
+  var SPOT_SEL = ['.mv-section','.demarche','.cta-final','.mission-actuelle','.sm05','.hero-f'];
+  document.querySelectorAll(SPOT_SEL.join(',')).forEach(function(sec){
+    if(reduce || coarse) return;
+    sec.classList.add('wow-spot');
+    if(getComputedStyle(sec).position === 'static'){ sec.style.position = 'relative'; }
+    sec.addEventListener('mousemove', function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty('--sx', (e.clientX - r.left)+'px');
+      sec.style.setProperty('--sy', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* ── 5. Fil conducteur du parcours (page Fondateur) ─────── */
+  var jalons = document.querySelectorAll('.jalon');
+  if(jalons.length > 1 && !reduce){
+    var host = jalons[0].parentNode;
+    if(getComputedStyle(host).position === 'static'){ host.style.position = 'relative'; }
+    var spine = document.createElement('div');
+    spine.className = 'wow-spine';
+    var fill = document.createElement('div');
+    fill.className = 'wow-spine__fill';
+    spine.appendChild(fill);
+    host.appendChild(spine);
+    var st = false;
+    window.addEventListener('scroll', function(){
+      if(st) return; st = true;
+      window.requestAnimationFrame(function(){
+        var r = host.getBoundingClientRect();
+        var total = r.height - window.innerHeight*0.4;
+        var done = Math.min(Math.max(-r.top + window.innerHeight*0.6, 0), total);
+        fill.style.height = (total > 0 ? (done/total)*100 : 0) + '%';
+        st = false;
+      });
+    }, {passive:true});
+  }
+
+
+  /* ── 7. Apparition en cascade des éléments révélés ──────── */
+  if('IntersectionObserver' in window){
+    var groups = new WeakMap();
+    var ro = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target;
+        var parent = el.parentNode;
+        var idx = groups.get(el);
+        if(idx === undefined){
+          var sibs = Array.prototype.filter.call(parent.children, function(s){ return s.hasAttribute && s.hasAttribute('data-r'); });
+          idx = sibs.indexOf(el); if(idx < 0) idx = 0;
+          groups.set(el, idx);
+        }
+        setTimeout(function(){ el.classList.add('on'); }, Math.min(idx,6) * 90);
+        ro.unobserve(el);
+      });
+    }, {threshold:0.06, rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-r]').forEach(function(el){ ro.observe(el); });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+</html>

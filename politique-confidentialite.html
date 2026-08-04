@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="politique-confidentialite">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AYTIS — Politique de confidentialité. Comment les données personnelles sont collectées, utilisées et protégées.">
+  <title>Politique de confidentialité — AYTIS</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/politique-confidentialite">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Politique de confidentialité — AYTIS">
+  <meta property="og:description" content="AYTIS — Politique de confidentialité. Comment les données personnelles sont collectées, utilisées et protégées.">
+  <meta property="og:url" content="https://www.aytis.fr/politique-confidentialite">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg"><!-- À FOURNIR : image 1200x630px représentative d'AYTIS -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Politique de confidentialité — AYTIS">
+  <meta name="twitter:description" content="AYTIS — Politique de confidentialité. Comment les données personnelles sont collectées, utilisées et protégées.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   AYTIS — POLITIQUE-CONFIDENTIALITE.HTML — Production
+   ═══════════════════════════════════════════════════════════ */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:#F7F4EF;color:#2C2925;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* ── TOKENS ─────────────────────────────────────────────── */
+:root{
+  --bg:#F7F4EF;--bg2:#EDE9E1;--dark:#0D0C0A;
+  --char:#2C2925;--steel:#4A5568;--faint:#9CA3AF;
+  --navy:#1B3A5C;--gold:#8C6D3F;--forest:#0F4C35;
+  --line:#D6D0C8;--forest-light:#E8F5EE;
+  --r:4px;
+  --f-d:"Tiempos Text","Palatino Linotype",Palatino,serif;
+  --f-s:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --f-m:"JetBrains Mono","Fira Code","Courier New",monospace;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+}
+
+/* ── GRAIN ──────────────────────────────────────────────── */
+.grain{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+  opacity:.5;
+}
+
+/* ── FOCUS / SKIP ───────────────────────────────────────── */
+.skip-link{position:absolute;top:-100%;left:16px;padding:8px 16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;border-radius:var(--r);z-index:9999;transition:top .15s}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+
+/* ── UTILITAIRES ────────────────────────────────────────── */
+.overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+
+/* ── BOUTONS ────────────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:.01em;padding:11px 26px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:opacity .15s,transform .12s}
+@media(max-width:768px){.btn{min-height:44px}}
+.btn:hover{opacity:.86}
+.btn:active{transform:scale(.98)}
+.btn--p{background:var(--char);color:#fff}
+.btn--ghost{background:transparent;color:var(--char);border:1px solid var(--line);transition:border-color .15s,color .15s}
+.btn--ghost:hover{border-color:var(--char);opacity:1}
+
+/* ── REVEALS ────────────────────────────────────────────── */
+[data-r]{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+[data-r].on{opacity:1;transform:none}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════════════════════ */
+.nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
+.nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.nav__link:hover{color:var(--char)}
+.nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
+.nav__burger{display:none;flex-direction:column;gap:5.5px;width:24px;height:24px;cursor:pointer}
+.nav__bar{display:block;width:100%;height:1.5px;background:var(--char);transition:transform .2s,opacity .2s}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(2){opacity:0}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__mobile{position:fixed;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:var(--bg);z-index:200;display:flex;flex-direction:column;padding:48px 24px;gap:28px;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .25s var(--ease-out),visibility .25s}
+.nav__mobile:not([hidden]){transform:translateX(0);visibility:visible}
+.nav__mobile[hidden]{display:flex;visibility:hidden;pointer-events:none}
+.nav__mobile-link{font-family:var(--f-d);font-size:32px;font-weight:600;color:var(--char);letter-spacing:-.01em}
+@media(max-width:900px){.nav__links,.nav__cta,.nav__divider{display:none}.nav__burger{display:flex}.nav__inner{grid-template-columns:auto 1fr}}
+
+/* ═══════════════════════════════════════════════════════════
+   HERO — compact, sobre
+   ═══════════════════════════════════════════════════════════ */
+.legal-hero{background:var(--dark);padding:96px 0 64px;position:relative;overflow:hidden}
+.legal-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 80% 20%,rgba(15,76,53,.22) 0%,transparent 65%);pointer-events:none}
+.legal-hero__inner{max-width:880px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+.legal-hero__title{font-family:var(--f-d);font-size:clamp(32px,3.6vw,46px);font-weight:600;letter-spacing:-.02em;color:#fff;margin-bottom:16px;line-height:1.15}
+.legal-hero__sub{font-size:16px;line-height:1.65;color:rgba(255,255,255,.55);max-width:520px}
+.legal-hero__meta{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.3);letter-spacing:.04em;margin-top:24px}
+
+/* ═══════════════════════════════════════════════════════════
+   SOMMAIRE
+   ═══════════════════════════════════════════════════════════ */
+.legal-toc{background:var(--bg2);border-bottom:1px solid var(--line)}
+.legal-toc__inner{max-width:880px;margin:0 auto;padding:18px 60px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.legal-toc__label{font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.08em;text-transform:uppercase;flex-shrink:0}
+.legal-toc__link{font-size:13px;color:var(--steel);transition:color .15s}
+.legal-toc__link:hover{color:var(--char)}
+
+/* ═══════════════════════════════════════════════════════════
+   CONTENU
+   ═══════════════════════════════════════════════════════════ */
+.legal-content{max-width:880px;margin:0 auto;padding:80px 60px 100px}
+.legal-section{padding-bottom:64px;margin-bottom:64px;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.legal-section:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
+.legal-section__title{font-family:var(--f-d);font-size:clamp(21px,2.2vw,26px);font-weight:600;letter-spacing:-.01em;color:var(--char);margin-bottom:22px}
+.legal-section__body p{font-size:15.5px;line-height:1.75;color:var(--steel);margin-bottom:14px}
+.legal-section__body p:last-child{margin-bottom:0}
+
+.legal-list{margin:18px 0;padding-left:0;list-style:none}
+.legal-list li{position:relative;padding-left:20px;margin-bottom:10px;color:var(--char);font-size:15px;line-height:1.6}
+.legal-list li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+
+/* ── tags (données collectées) ───────────────────────────── */
+.legal-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.legal-tag{font-family:var(--f-m);font-size:11px;font-weight:500;color:var(--steel);background:var(--bg2);border:1px solid var(--line);border-radius:2px;padding:7px 14px;letter-spacing:.02em}
+
+/* ── liste de droits ──────────────────────────────────────── */
+.legal-rights{margin-top:8px}
+.legal-right{display:flex;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.legal-right:last-child{border-bottom:none}
+.legal-right:first-child{padding-top:0}
+.legal-right__name{font-family:var(--f-d);font-style:italic;font-size:15.5px;font-weight:600;color:var(--char);width:140px;flex-shrink:0}
+.legal-right__desc{font-size:14.5px;line-height:1.6;color:var(--steel)}
+
+/* ── callout (mise en avant) ─────────────────────────────── */
+.legal-highlight{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--bg2);padding:20px 26px;margin-top:18px}
+.legal-highlight p{font-family:var(--f-d);font-style:italic;font-size:15.5px;color:var(--char);font-weight:500;line-height:1.55}
+
+/* ── bloc clôture contact ─────────────────────────────────── */
+.legal-closing{border:1px solid var(--line);border-radius:var(--r);padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--bg2)}
+.legal-closing__text{font-size:15.5px;color:var(--steel)}
+.legal-closing__text strong{color:var(--char);font-weight:600}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════════════
+   FOOTER — signature
+   ═══════════════════════════════════════════════════════════ */
+.footer{background:var(--dark);position:relative;overflow:hidden}
+
+.footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
+.footer__top-inner{display:flex;flex-direction:column;align-items:center;gap:14px}
+.footer__mantra-lg{font-family:var(--f-d);font-style:italic;font-size:clamp(20px,3.2vw,42px);font-weight:600;letter-spacing:-.01em;color:#fff;line-height:1.3;max-width:100%;overflow-wrap:break-word}
+.footer__dot{color:var(--gold);margin:0 6px;font-style:normal}
+.footer__tagline{font-size:15px;color:rgba(255,255,255,.45);letter-spacing:.01em}
+
+.footer__main{border-top:1px solid rgba(255,255,255,.08);padding:56px 0;position:relative;z-index:1}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
+.footer__col{display:flex;flex-direction:column;gap:13px}
+.footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__link:hover{color:#fff;padding-left:6px}
+.footer__link.current{color:var(--gold);font-weight:600}
+.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
+.footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer__siret{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.32);letter-spacing:.04em}
+.footer__top-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em;transition:color .15s}
+.footer__top-link:hover{color:var(--gold)}
+
+.footer__watermark{
+  position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);
+  font-family:var(--f-d);font-weight:600;font-size:clamp(120px,18vw,260px);
+  letter-spacing:-.02em;color:rgba(255,255,255,.025);line-height:1;
+  pointer-events:none;user-select:none;white-space:nowrap;z-index:0;
+}
+
+@media(max-width:1024px){
+  .footer__cols{grid-template-columns:1fr 1fr;gap:40px 32px}
+  .footer__col--brand{grid-column:1 / -1}
+}
+@media(max-width:640px){
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__top{padding:64px 0 40px}
+  .footer__main{padding:40px 0}
+  .footer__bottom-inner{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__watermark{font-size:90px;bottom:-30px}
+}
+
+
+
+@media(max-width:768px){.footer__inner{flex-direction:column;align-items:flex-start;gap:24px}}
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════ */
+@media(max-width:1024px){
+  .nav__inner,.footer__inner{padding:0 40px}
+  .legal-hero__inner,.legal-toc__inner,.legal-content{padding-left:40px;padding-right:40px}
+}
+@media(max-width:768px){
+  .legal-hero{padding:80px 0 48px}
+  .legal-hero__inner,.legal-toc__inner,.legal-content{padding-left:24px;padding-right:24px}
+  .legal-toc__inner{gap:16px}
+  .legal-content{padding-top:56px;padding-bottom:64px}
+  .legal-section{padding-bottom:40px;margin-bottom:40px}
+  .legal-right{flex-direction:column;gap:4px}
+  .legal-right__name{width:auto}
+  .legal-closing{flex-direction:column;align-items:flex-start}
+  .footer__inner{padding:0 24px}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   REDUCED MOTION
+   ═══════════════════════════════════════════════════════════ */
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  [data-r]{opacity:1;transform:none}
+}
+
+/* ── TYPOGRAPHIE MOBILE — confort de lecture et qualité du bord droit ── */
+@media(max-width:768px){
+
+  /* Paragraphes et listes : césure française douce + fin de paragraphe équilibrée.
+     hyphenate-limit-chars évite de couper les mots courts (mot ≥ 8 lettres,
+     minimum 4 caractères avant et après le tiret). */
+  p, li, blockquote, dd{
+    -webkit-hyphens:auto; -ms-hyphens:auto; hyphens:auto;
+    hyphenate-limit-chars:8 4 4;
+    text-wrap:pretty;
+    overflow-wrap:break-word;
+  }
+
+  /* Titres : répartition équilibrée des lignes, jamais de césure.
+     Un titre sur 3 lignes se découpe harmonieusement au lieu de laisser
+     un mot seul sur la dernière ligne. */
+  h1, h2, h3, h4,
+  .hero__hl, .cas-dossier__titre, .fondateur-v2__obs-titre,
+  .exp-panel__title, .constat__title, .cas-header__title{
+    text-wrap:balance;
+    -webkit-hyphens:none; hyphens:none;
+  }
+
+  /* Libellés techniques en capitales : ni césure ni équilibrage */
+  .overline, [class*="__label"], [class*="__overline"],
+  [class*="__phase"], [class*="__tag"], [class*="-lbl"]{
+    -webkit-hyphens:none; hyphens:none; text-wrap:wrap;
+  }
+}
+
+/* ── INTERLIGNE MOBILE — confort de lecture ── */
+@media(max-width:768px){
+  .legal-hero__title{line-height:1.22}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   COUCHE SIGNATURE — animations, 3D, réactivité au curseur
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. Barre de progression de lecture */
+.wow-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:9998;
+  background:linear-gradient(90deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:width .1s linear;pointer-events:none}
+
+/* 2. Cartes en relief : inclinaison 3D suivant le curseur */
+.wow-tilt{transform-style:preserve-3d;will-change:transform;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.wow-tilt-inner{transform:translateZ(28px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wow-tilt.is-tilting{transition:transform .08s linear}
+
+
+/* 4. Projecteur d'ambiance sur les sections sombres */
+.wow-spot::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--sx,50%) var(--sy,50%),
+    rgba(140,109,63,.10) 0%,transparent 62%);
+  opacity:0;transition:opacity .5s}
+.wow-spot:hover::before{opacity:1}
+
+/* 5. Apparition au défilement : flou + montée */
+[data-r]{opacity:0;filter:blur(10px);transform:translateY(30px);
+  transition:opacity .85s cubic-bezier(.2,.8,.2,1),filter .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+[data-r].on{opacity:1;filter:blur(0);transform:none}
+
+/* 6. Compteurs : léger effet de calage à l'arrivée */
+.wow-counted{animation:wowPop .5s cubic-bezier(.2,1.4,.3,1)}
+@keyframes wowPop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+/* 7. Fil conducteur du parcours qui se dessine au défilement */
+.wow-spine{position:absolute;left:0;top:0;width:2px;height:100%;
+  background:rgba(255,255,255,.06);z-index:1;pointer-events:none}
+.wow-spine__fill{position:absolute;top:0;left:0;width:100%;height:0;
+  background:linear-gradient(180deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:height .15s linear;box-shadow:0 0 10px rgba(140,109,63,.5)}
+
+/* 8. Boutons magnétiques */
+
+@media(prefers-reduced-motion:reduce){
+  .wow-progress,.wow-spine{display:none}
+  .wow-tilt,.wow-tilt-inner{transform:none!important;transition:none!important}
+  [data-r]{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  .wow-counted{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="nav" role="banner">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="approche.html"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="expertises.html"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="cas-clients.html" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="fondateur.html"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="contact.html"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="contact.html#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="approche.html"    class="nav__mobile-link">Approche</a>
+    <a href="expertises.html"  class="nav__mobile-link">Expertises</a>
+    <a href="cas-clients.html" class="nav__mobile-link">Cas clients</a>
+    <a href="fondateur.html"   class="nav__mobile-link">Fondateur</a>
+    <a href="contact.html"     class="nav__mobile-link">Contact</a>
+    <a href="contact.html#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ══════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════════ -->
+<section class="legal-hero" aria-label="Politique de confidentialité">
+  <div class="legal-hero__inner">
+    <h1 class="legal-hero__title">Politique de confidentialité</h1>
+    <p class="legal-hero__sub">Comment les données personnelles sont utilisées et protégées.</p>
+    <p class="legal-hero__meta">Dernière mise à jour : 20 juin 2026</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SOMMAIRE
+════════════════════════════════════════════════════════════ -->
+<nav class="legal-toc" aria-label="Sommaire de la page">
+  <div class="legal-toc__inner">
+    <span class="legal-toc__label">Sommaire</span>
+    <a class="legal-toc__link" href="#principes">Principes</a>
+    <a class="legal-toc__link" href="#donnees">Données collectées</a>
+    <a class="legal-toc__link" href="#finalite">Finalité</a>
+    <a class="legal-toc__link" href="#conservation">Conservation</a>
+    <a class="legal-toc__link" href="#securite">Sécurité</a>
+    <a class="legal-toc__link" href="#droits">Vos droits</a>
+    <a class="legal-toc__link" href="#cookies">Cookies</a>
+    <a class="legal-toc__link" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════
+     CONTENU
+════════════════════════════════════════════════════════════ -->
+<div class="legal-content">
+
+  <section class="legal-section" id="principes" data-r>
+    <span class="overline">01 — Cadre général</span>
+    <h2 class="legal-section__title">Principes généraux</h2>
+    <div class="legal-section__body">
+      <p>AYTIS accorde une attention particulière à la protection des données personnelles des visiteurs de ce site. Cette page explique simplement :</p>
+    </div>
+    <ul class="legal-list">
+      <li>quelles données peuvent être collectées</li>
+      <li>pourquoi elles sont collectées</li>
+      <li>comment elles sont utilisées</li>
+    </ul>
+  </section>
+
+  <section class="legal-section" id="donnees" data-r>
+    <span class="overline">02 — Collecte</span>
+    <h2 class="legal-section__title">Données collectées</h2>
+    <div class="legal-section__body">
+      <p>Le site collecte des données personnelles uniquement lorsqu'un visiteur remplit volontairement le formulaire de contact. Aucune donnée n'est collectée par ailleurs.</p>
+      <p>Les informations transmises via ce formulaire sont les suivantes :</p>
+    </div>
+    <div class="legal-tags">
+      <span class="legal-tag">Nom</span>
+      <span class="legal-tag">Prénom</span>
+      <span class="legal-tag">Email professionnel</span>
+      <span class="legal-tag">Fonction</span>
+      <span class="legal-tag">Entreprise</span>
+      <span class="legal-tag">Sujet</span>
+      <span class="legal-tag">Message</span>
+    </div>
+  </section>
+
+  <section class="legal-section" id="finalite" data-r>
+    <span class="overline">03 — Finalité</span>
+    <h2 class="legal-section__title">Finalité de la collecte</h2>
+    <div class="legal-section__body">
+      <p>Les données transmises via le formulaire de contact sont utilisées uniquement pour :</p>
+    </div>
+    <ul class="legal-list">
+      <li>répondre aux demandes adressées</li>
+      <li>échanger avec les prospects</li>
+      <li>assurer le suivi des échanges</li>
+    </ul>
+    <div class="legal-highlight">
+      <p>Aucune donnée n'est vendue ou cédée à des tiers.</p>
+    </div>
+  </section>
+
+  <section class="legal-section" id="conservation" data-r>
+    <span class="overline">04 — Conservation</span>
+    <h2 class="legal-section__title">Durée de conservation</h2>
+    <div class="legal-section__body">
+      <p>Les données transmises via le formulaire de contact sont conservées pendant une durée maximale de 3 ans à compter du dernier échange, sauf obligation légale contraire ou demande de suppression anticipée de votre part.</p>
+    </div>
+  </section>
+
+  <section class="legal-section" id="securite" data-r>
+    <span class="overline">05 — Sécurité</span>
+    <h2 class="legal-section__title">Sécurité</h2>
+    <div class="legal-section__body">
+      <p>Des mesures raisonnables, techniques et organisationnelles, sont mises en œuvre pour protéger les données personnelles contre tout accès non autorisé, toute perte ou toute divulgation.</p>
+    </div>
+  </section>
+
+  <section class="legal-section" id="droits" data-r>
+    <span class="overline">06 — Vos droits</span>
+    <h2 class="legal-section__title">Droits des utilisateurs</h2>
+    <div class="legal-section__body">
+      <p>Conformément au Règlement Général sur la Protection des Données (RGPD — Règlement UE 2016/679), vous disposez des droits suivants sur vos données personnelles :</p>
+    </div>
+    <div class="legal-rights">
+      <div class="legal-right">
+        <span class="legal-right__name">Accès</span>
+        <span class="legal-right__desc">Obtenir la confirmation que vos données sont traitées et en obtenir une copie.</span>
+      </div>
+      <div class="legal-right">
+        <span class="legal-right__name">Rectification</span>
+        <span class="legal-right__desc">Faire corriger des données inexactes ou incomplètes.</span>
+      </div>
+      <div class="legal-right">
+        <span class="legal-right__name">Suppression</span>
+        <span class="legal-right__desc">Demander la suppression de vos données lorsque leur conservation n'est plus nécessaire (droit à l'oubli).</span>
+      </div>
+      <div class="legal-right">
+        <span class="legal-right__name">Limitation</span>
+        <span class="legal-right__desc">Demander la limitation du traitement de vos données dans certains cas prévus par le RGPD.</span>
+      </div>
+      <div class="legal-right">
+        <span class="legal-right__name">Opposition</span>
+        <span class="legal-right__desc">Vous opposer, pour motif légitime, au traitement de vos données personnelles.</span>
+      </div>
+      <div class="legal-right">
+        <span class="legal-right__name">Portabilité</span>
+        <span class="legal-right__desc">Recevoir vos données dans un format structuré et lisible par machine, et les transmettre à un autre responsable de traitement.</span>
+      </div>
+    </div>
+    <div class="legal-section__body" style="margin-top:24px">
+      <p>Pour exercer l'un de ces droits, adressez votre demande à <a href="mailto:contact@aytis.fr" style="color:var(--char);text-decoration:underline;text-decoration-color:var(--line)">contact@aytis.fr</a> en précisant clairement votre identité. Une réponse vous sera apportée <strong>dans un délai maximum de 30 jours</strong> à compter de la réception de votre demande, conformément à l'article 12 du RGPD.</p>
+      <p style="margin-top:14px">Si vous estimez que le traitement de vos données n'est pas conforme à la réglementation, vous pouvez introduire une réclamation auprès de la <strong>Commission Nationale de l'Informatique et des Libertés (CNIL)</strong> — <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer" style="color:var(--char);text-decoration:underline;text-decoration-color:var(--line)">www.cnil.fr</a> — sans préjudice de tout autre recours juridictionnel.</p>
+    </div>
+  </section>
+
+  <section class="legal-section" id="cookies" data-r>
+    <span class="overline">07 — Cookies et stockage</span>
+    <h2 class="legal-section__title">Cookies et données de session</h2>
+    <div class="legal-section__body">
+      <p>Ce site n'intègre aucun outil de mesure d'audience, aucun cookie publicitaire, aucun traceur marketing et aucun script tiers (Google Analytics, Meta Pixel, etc.).</p>
+      <p><strong>Données de session (sessionStorage)</strong> — le site utilise le stockage de session du navigateur (<code>sessionStorage</code>) pour mémoriser les pages visitées au cours d'une même navigation. Ces données ne quittent jamais votre appareil, ne sont accessible par aucun tiers, et sont automatiquement effacées dès la fermeture de l'onglet ou du navigateur. Aucun consentement n'est requis pour ce type de stockage, qui ne constitue pas un cookie au sens de la directive ePrivacy.</p>
+      <p>Aucun cookie de fonctionnement essentiel ou de session persistante n'est déposé sur votre appareil par ce site. Si cela évoluait, cette page serait mise à jour et votre consentement vous serait demandé conformément à la réglementation en vigueur.</p>
+    </div>
+  </section>
+
+  <section class="legal-section" id="contact" data-r>
+    <span class="overline">08 — Contact RGPD</span>
+    <div class="legal-closing">
+      <p class="legal-closing__text">Pour toute question relative à vos données personnelles : <strong>contact@aytis.fr</strong></p>
+      <a href="mailto:contact@aytis.fr" class="btn btn--ghost">Écrire un email</a>
+    </div>
+  </section>
+
+</div>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="approche.html" class="footer__link">Approche</a>
+        <a href="expertises.html" class="footer__link">Expertises</a>
+        <a href="cas-clients.html" class="footer__link">Cas clients</a>
+        <a href="fondateur.html" class="footer__link">Fondateur</a>
+        <a href="contact.html" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Paris · interventions selon vos besoins</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="mentions-legales.html" class="footer__link">Mentions légales</a>
+        <a href="politique-confidentialite.html" class="footer__link current">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var els = document.querySelectorAll('[data-r]');
+  if(!els.length) return;
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }
+    });
+  },{threshold:0.06,rootMargin:'0px 0px -24px 0px'});
+  els.forEach(function(el){ obs.observe(el); });
+
+  var burger = document.querySelector('.nav__burger');
+  var menu   = document.querySelector('.nav__mobile');
+  var open   = false;
+  if(burger && menu){
+    burger.addEventListener('click',function(){
+      open = !open;
+      burger.setAttribute('aria-expanded', String(open));burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+      if(open){ menu.hidden = false; document.body.style.overflow = 'hidden'; }
+      else    { menu.hidden = true;  document.body.style.overflow = ''; }
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){ open=false; menu.hidden=true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow=''; });
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var linksWrap = document.querySelector('.nav__links');
+  if(!linksWrap) return;
+  var highlight = linksWrap.querySelector('.nav__highlight');
+  var links = Array.prototype.slice.call(linksWrap.querySelectorAll('.nav__link'));
+  var current = linksWrap.querySelector('.nav__link.current');
+
+  function moveTo(el){
+    if(!el || !highlight) return;
+    highlight.style.left = el.offsetLeft + 'px';
+    highlight.style.width = el.offsetWidth + 'px';
+  }
+  function showCurrentOrHide(){
+    if(current){ moveTo(current); linksWrap.classList.add('is-ready'); }
+    else { linksWrap.classList.remove('is-ready'); }
+  }
+
+  if(links.length){
+    showCurrentOrHide();
+    links.forEach(function(link){
+      link.addEventListener('mouseenter', function(){
+        moveTo(link);
+        linksWrap.classList.add('is-ready');
+      });
+    });
+    linksWrap.addEventListener('mouseleave', showCurrentOrHide);
+    window.addEventListener('resize', showCurrentOrHide);
+  }
+
+})();
+</script>
+<script>
+(function(){
+  var navEl = document.querySelector('.nav');
+  if(!navEl) return;
+  var lastY = window.scrollY, ticking = false;
+  function isMenuOpen(){ return document.body.style.overflow === 'hidden'; }
+  var root = document.documentElement;
+  function onScroll(){
+    var y = window.scrollY;
+    var scrolled = y > 40;
+    navEl.classList.toggle('nav--scrolled', scrolled);
+    root.classList.toggle('is-nav-scrolled', scrolled);
+    if(!isMenuOpen()){
+      var hidden = (y > lastY && y > 140);
+      navEl.classList.toggle('nav--hidden', hidden);
+      /* La barre d'onglets sticky s'appuie sur cet état pour recaler sa position */
+      root.classList.toggle('is-nav-hidden', hidden);
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+})();
+</script>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
+        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+
+<style>
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9999;
+  background:var(--dark,#0D0C0A);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:16px 0;
+  animation:cb-slide .35s cubic-bezier(.4,0,.2,1);
+}
+@keyframes cb-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.cookie-banner[hidden]{display:none}
+.cookie-banner__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+}
+.cookie-banner__content{flex:1;min-width:0}
+.cookie-banner__text{
+  font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.55);margin:0;
+}
+.cookie-banner__link{
+  color:var(--gold,#8C6D3F);text-decoration:underline;text-underline-offset:2px;
+  white-space:nowrap;margin-left:6px;
+}
+.cookie-banner__close{
+  flex-shrink:0;
+  background:transparent;color:rgba(255,255,255,.7);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:4px;padding:8px 20px;
+  font-size:12px;font-family:inherit;font-weight:500;letter-spacing:.04em;
+  cursor:pointer;white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.cookie-banner__close:hover{border-color:var(--gold,#8C6D3F);color:#fff}
+@media(max-width:768px){
+  .cookie-banner__inner{padding:0 24px;gap:16px}
+  .cookie-banner__text{font-size:12px}
+}
+</style>
+
+<script>
+(function(){
+  var KEY = 'aytis_cookie_info';
+  var banner = document.getElementById('cookie-banner');
+  var closeBtn = document.getElementById('cookie-close');
+  if(!banner) return;
+  try {
+    if(localStorage.getItem(KEY) === '1') return;
+  } catch(e) {}
+  banner.removeAttribute('hidden');
+  if(closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      banner.setAttribute('hidden','');
+      try { localStorage.setItem(KEY, '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
+
+  /* ── 1. Barre de progression de lecture ─────────────────── */
+  if(!reduce){
+    var bar = document.createElement('div');
+    bar.className = 'wow-progress';
+    document.body.appendChild(bar);
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* ── 2. Compteurs animés ────────────────────────────────── */
+  var COUNTER_SEL = ['.hero__mn','.diff-stat__num','.cas__meta-chiffre',
+                     '.mission-actuelle__stat-num','.hero-ex__mn'];
+  function animateCounter(el){
+    if(el.dataset.wowDone) return;
+    /* on ne touche qu'au premier nœud texte : les suffixes (%, +, ×) restent intacts */
+    var node = null;
+    for(var i=0;i<el.childNodes.length;i++){
+      if(el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim() !== ''){ node = el.childNodes[i]; break; }
+    }
+    if(!node) return;
+    var raw = node.nodeValue.trim();
+    var m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if(!m) return;
+    el.dataset.wowDone = '1';
+    var pre = m[1], target = parseInt(m[2],10), post = m[3];
+    if(reduce){ return; }
+    var dur = 1400, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      node.nodeValue = pre + Math.round(target * eased) + post;
+      if(p < 1){ window.requestAnimationFrame(step); }
+      else { node.nodeValue = pre + target + post; el.classList.add('wow-counted'); }
+    }
+    node.nodeValue = pre + '0' + post;
+    window.requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll(COUNTER_SEL.join(','));
+  if(counters.length && 'IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  /* ── 3. Cartes en relief 3D + halo au curseur ───────────── */
+  var CARD_SEL = ['.cas-dossier','.exp-panel__visual','.engagement-card',
+                  '.modes__card','.clarity-card','.sommaire__item','.autorite-v2__item',
+                  '.synthese__col','.diagnostic__card'];
+  var cards = document.querySelectorAll(CARD_SEL.join(','));
+  cards.forEach(function(card){
+    if(reduce || coarse) return;
+    card.classList.add('wow-tilt');
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.classList.add('is-tilting');
+      var rx = (0.5 - py) * 7;   /* inclinaison volontairement contenue */
+      var ry = (px - 0.5) * 7;
+      card.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(6px)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.classList.remove('is-tilting');
+      card.style.transform = 'perspective(1100px) rotateX(0) rotateY(0) translateZ(0)';
+    });
+  });
+
+  /* ── 4. Projecteur sur les sections sombres ─────────────── */
+  var SPOT_SEL = ['.mv-section','.demarche','.cta-final','.mission-actuelle','.sm05','.hero-f'];
+  document.querySelectorAll(SPOT_SEL.join(',')).forEach(function(sec){
+    if(reduce || coarse) return;
+    sec.classList.add('wow-spot');
+    if(getComputedStyle(sec).position === 'static'){ sec.style.position = 'relative'; }
+    sec.addEventListener('mousemove', function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty('--sx', (e.clientX - r.left)+'px');
+      sec.style.setProperty('--sy', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* ── 5. Fil conducteur du parcours (page Fondateur) ─────── */
+  var jalons = document.querySelectorAll('.jalon');
+  if(jalons.length > 1 && !reduce){
+    var host = jalons[0].parentNode;
+    if(getComputedStyle(host).position === 'static'){ host.style.position = 'relative'; }
+    var spine = document.createElement('div');
+    spine.className = 'wow-spine';
+    var fill = document.createElement('div');
+    fill.className = 'wow-spine__fill';
+    spine.appendChild(fill);
+    host.appendChild(spine);
+    var st = false;
+    window.addEventListener('scroll', function(){
+      if(st) return; st = true;
+      window.requestAnimationFrame(function(){
+        var r = host.getBoundingClientRect();
+        var total = r.height - window.innerHeight*0.4;
+        var done = Math.min(Math.max(-r.top + window.innerHeight*0.6, 0), total);
+        fill.style.height = (total > 0 ? (done/total)*100 : 0) + '%';
+        st = false;
+      });
+    }, {passive:true});
+  }
+
+
+  /* ── 7. Apparition en cascade des éléments révélés ──────── */
+  if('IntersectionObserver' in window){
+    var groups = new WeakMap();
+    var ro = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target;
+        var parent = el.parentNode;
+        var idx = groups.get(el);
+        if(idx === undefined){
+          var sibs = Array.prototype.filter.call(parent.children, function(s){ return s.hasAttribute && s.hasAttribute('data-r'); });
+          idx = sibs.indexOf(el); if(idx < 0) idx = 0;
+          groups.set(el, idx);
+        }
+        setTimeout(function(){ el.classList.add('on'); }, Math.min(idx,6) * 90);
+        ro.unobserve(el);
+      });
+    }, {threshold:0.06, rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-r]').forEach(function(el){ ro.observe(el); });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+</html>

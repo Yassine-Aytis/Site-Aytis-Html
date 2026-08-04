@@ -1,0 +1,3191 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AYTIS aide les organisations à comprendre, structurer et concevoir des solutions IT réellement exploitables. Conseil en structuration de projets — Yassine BOURRI.">
+  <title>AYTIS — Comprendre, Structurer, Concevoir</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="AYTIS — Comprendre, Structurer, Concevoir">
+  <meta property="og:description" content="AYTIS aide les organisations à comprendre, structurer et concevoir des solutions IT réellement exploitables. Conseil en structuration de projets — Yassine BOURRI.">
+  <meta property="og:url" content="https://www.aytis.fr/">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg"><!-- À FOURNIR : image 1200x630px représentative d'AYTIS -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AYTIS — Comprendre, Structurer, Concevoir">
+  <meta name="twitter:description" content="AYTIS aide les organisations à comprendre, structurer et concevoir des solutions IT réellement exploitables. Conseil en structuration de projets — Yassine BOURRI.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "AYTIS",
+    "alternateName": "AYTIS SASU",
+    "description": "AYTIS aide les organisations à comprendre, structurer et concevoir des solutions IT réellement exploitables. Conseil en structuration de projets — Yassine BOURRI.",
+    "url": "https://www.aytis.fr/",
+    "logo": "https://www.aytis.fr/assets/logo.png",
+    "image": "https://www.aytis.fr/assets/og-image.jpg",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "SIREN",
+      "value": "999311244"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3 rue de Marostica",
+      "postalCode": "78180",
+      "addressLocality": "Montigny-le-Bretonneux",
+      "addressCountry": "FR"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Yassine Bourri"
+    },
+    "telephone": "",
+    "sameAs": []
+  }
+  </script>
+  <!-- À COMPLÉTER avant mise en ligne : telephone (numéro de contact AYTIS) et sameAs (URL LinkedIn entreprise et/ou personnelle) dans le JSON-LD ci-dessus -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AYTIS",
+    "url": "https://www.aytis.fr/"
+  }
+  </script>
+<style>
+/* ═══════════════════════════════════════════════════════════
+   AYTIS — SPRINT 1.6 — SIGNATURE MOMENT ENGINEERING
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── RESET ────────────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:#F7F4EF;color:#2C2925;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* ── TOKENS ───────────────────────────────────────────────── */
+:root{
+  --bg:#F7F4EF; --bg2:#EDE9E1; --dark:#0D0C0A;
+  --char:#2C2925; --steel:#4A5568; --faint:#9CA3AF;
+  --navy:#1B3A5C; --gold:#8C6D3F; --forest:#0F4C35;
+  --line:#D6D0C8;
+  --r:4px;
+  --f-d:"Tiempos Text","Palatino Linotype",Palatino,serif;
+  --f-s:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --f-m:"JetBrains Mono","Fira Code","Courier New",monospace;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+}
+
+/* ── GRAIN ────────────────────────────────────────────────── */
+.grain{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+  opacity:.5;
+}
+
+/* ── SKIP / FOCUS ─────────────────────────────────────────── */
+.skip-link{position:absolute;top:-100%;left:16px;padding:8px 16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;border-radius:var(--r);z-index:9999;transition:top .15s}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+
+/* ── UTILITAIRES ──────────────────────────────────────────── */
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
+.overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+
+/* ── BOUTONS ──────────────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:.01em;padding:11px 26px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:opacity .15s,transform .12s}
+@media(max-width:768px){.btn{min-height:44px}}
+.btn:hover{opacity:.86}
+.btn:active{transform:scale(.98)}
+.btn--p{background:var(--char);color:#fff}
+.btn--pd{background:#fff;color:var(--dark)}
+.btn--s{background:transparent;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);transition:border-color .15s,color .15s}
+.btn--s:hover{border-color:rgba(255,255,255,.48);color:rgba(255,255,255,.9);opacity:1}
+
+/* ── REVEALS ──────────────────────────────────────────────── */
+[data-r]{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+[data-r].on{opacity:1;transform:none}
+[data-r][data-d="1"]{transition-delay:.1s}
+[data-r][data-d="2"]{transition-delay:.22s}
+[data-r][data-d="3"]{transition-delay:.36s}
+[data-r][data-d="4"]{transition-delay:.5s}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════════════════════ */
+.nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
+.nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.nav__link:hover{color:var(--char)}
+.nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
+.nav__progress{position:absolute;bottom:-1px;left:0;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease-out)}
+.nav__burger{display:none;flex-direction:column;gap:5.5px;width:24px;height:24px;cursor:pointer}
+.nav__bar{display:block;width:100%;height:1.5px;background:var(--char);transition:transform .2s,opacity .2s}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(2){opacity:0}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__mobile{position:fixed;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:var(--bg);z-index:200;display:flex;flex-direction:column;padding:48px 24px;gap:28px;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .25s var(--ease-out),visibility .25s}
+.nav__mobile:not([hidden]){transform:translateX(0);visibility:visible}
+.nav__mobile[hidden]{display:flex;visibility:hidden;pointer-events:none}
+.nav__mobile-link{font-family:var(--f-d);font-size:32px;font-weight:600;color:var(--char);letter-spacing:-.01em}
+@media(max-width:900px){.nav__links,.nav__cta,.nav__divider{display:none}.nav__burger{display:flex}.nav__inner{grid-template-columns:auto 1fr}}
+
+/* ═══════════════════════════════════════════════════════════
+   S1 — HERO
+   Décision conservée : 2 lignes, pivot rhétorique court > impact
+   Nouvelles additions : badge, métriques bas, ligne verticale
+   ═══════════════════════════════════════════════════════════ */
+.hero{
+  position:relative;min-height:100vh;background:var(--dark);
+  display:flex;flex-direction:column;justify-content:space-between;
+  overflow:hidden;
+}
+.hero__orb{position:absolute;border-radius:50%;pointer-events:none;will-change:transform}
+.hero__orb--1{width:700px;height:700px;background:radial-gradient(circle,rgba(27,58,92,.38) 0%,transparent 68%);top:-15%;left:-8%;animation:orb1 13s linear infinite alternate}
+.hero__orb--2{width:520px;height:520px;background:radial-gradient(circle,rgba(15,76,53,.26) 0%,transparent 68%);bottom:-12%;right:-4%;animation:orb2 17s linear infinite alternate}
+.hero__orb--3{width:360px;height:360px;background:radial-gradient(circle,rgba(140,109,63,.13) 0%,transparent 68%);top:30%;right:22%;animation:orb3 11s linear infinite alternate}
+@keyframes orb1{from{transform:translate(0,0)}to{transform:translate(38px,-24px)}}
+@keyframes orb2{from{transform:translate(0,0)}to{transform:translate(-34px,28px)}}
+@keyframes orb3{from{transform:translate(0,0)}to{transform:translate(20px,34px)}}
+
+.hero__rule{position:absolute;left:60px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.04);z-index:1}
+.hero__rule::after{content:'';position:absolute;top:0;left:0;width:100%;height:32%;background:linear-gradient(to bottom,transparent,rgba(140,109,63,.38),transparent);animation:rule-glow 4.5s ease-in-out infinite}
+@keyframes rule-glow{0%,100%{top:-5%}50%{top:68%}}
+
+.hero__body{position:relative;z-index:2;padding:112px 60px 80px 96px;max-width:860px;flex:1;display:flex;flex-direction:column;justify-content:center}
+
+/* Badge d'ouverture */
+.hero__badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:1px solid rgba(255,255,255,.1);border-radius:100px;background:rgba(255,255,255,.04);margin-bottom:48px;width:fit-content;animation:fade-up .6s var(--ease-out) .2s both}
+.hero__badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px rgba(140,109,63,.8);animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{box-shadow:0 0 6px rgba(140,109,63,.8)}50%{box-shadow:0 0 16px rgba(140,109,63,1)}}
+.hero__badge-text{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.38);letter-spacing:.1em;text-transform:uppercase}
+
+/* Titre — 2 lignes, pivot rhétorique */
+.hero__hl{font-family:var(--f-d);font-size:clamp(44px,5.6vw,90px);font-weight:600;line-height:1.05;letter-spacing:-.025em;margin-bottom:40px}
+.hero__l1{display:block;color:rgba(255,255,255,.5);animation:fade-up .7s var(--ease-out) .5s both}
+.hero__l2{display:block;color:#fff;font-style:italic;animation:fade-up .7s var(--ease-out) .78s both}
+.hero__cursor{display:inline-block;width:3px;height:.8em;background:var(--gold);vertical-align:middle;margin-left:6px;border-radius:1px;box-shadow:0 0 10px rgba(140,109,63,.7);animation:blink .8s step-end infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes fade-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.hero__sub{font-size:18px;line-height:1.72;color:rgba(255,255,255,.45);max-width:520px;margin-bottom:44px;animation:fade-up .6s var(--ease-out) 1.2s both}
+.hero__ctas{display:flex;align-items:center;gap:14px;flex-wrap:wrap;animation:fade-up .6s var(--ease-out) 1.5s both}
+
+/* Métriques bas de Hero */
+.hero__metrics{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.07);display:grid;grid-template-columns:repeat(3,1fr)}
+.hero__metric{padding:28px 40px;border-right:1px solid rgba(255,255,255,.07);animation:fade-up .6s var(--ease-out) 1.8s both}
+.hero__metric:first-child{padding-left:60px}
+.hero__metric:last-child{border-right:none}
+.hero__mn{font-family:var(--f-d);font-size:38px;font-weight:600;color:#fff;letter-spacing:-.02em;line-height:1;margin-bottom:6px}
+.hero__mn span{color:var(--gold)}
+.hero__ml{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);letter-spacing:.08em;text-transform:uppercase}
+
+.hero__scroll{position:absolute;bottom:108px;right:60px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.17);letter-spacing:.1em;text-transform:uppercase;animation:fade-up .6s var(--ease-out) 2s both}
+.hero__scroll-line{width:1px;height:48px;background:linear-gradient(to bottom,rgba(255,255,255,.14),transparent);animation:scroll-pulse 2.5s ease-in-out infinite}
+@keyframes scroll-pulse{0%,100%{opacity:.3;transform:scaleY(.8)}50%{opacity:.8;transform:scaleY(1)}}
+
+/* ═══════════════════════════════════════════════════════════
+   S2 — CONTEXTES
+   ═══════════════════════════════════════════════════════════ */
+.ctx-section{padding:112px 0;background:var(--bg)}
+.ctx-layout{display:grid;grid-template-columns:300px 1fr;gap:88px;align-items:start}
+.ctx-left{position:sticky;top:100px}
+.ctx-title{font-family:var(--f-d);font-size:clamp(24px,2.4vw,34px);font-weight:600;line-height:1.25;letter-spacing:-.015em;color:var(--char);margin-top:14px;margin-bottom:20px}
+.ctx-sub{font-size:14px;color:var(--steel);line-height:1.65;max-width:240px}.ctx-sub__mobile{display:none}@media(max-width:768px){.ctx-sub__desktop{display:none}.ctx-sub__mobile{display:inline}.ctx-sub{max-width:none}}
+.ctx-wrap{display:flex;flex-direction:column}
+.ctx-item{font-size:18px;line-height:1.65;color:var(--char);padding:18px 0;border-bottom:1px solid var(--line);cursor:default;letter-spacing:.005em;display:flex;align-items:flex-start;gap:14px;transition:opacity .15s,color .12s,padding-left .15s}
+.ctx-item:last-child{border-bottom:none}
+.ctx-tick{width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:10px;opacity:0;transition:opacity .15s}
+.ctx-wrap:hover .ctx-item{opacity:.33}
+.ctx-wrap:hover .ctx-item:hover{opacity:1;color:var(--navy);padding-left:4px}
+.ctx-wrap:hover .ctx-item:hover .ctx-tick{opacity:1}
+
+/* ═══════════════════════════════════════════════════════════
+   S3 — CONSTAT
+   ═══════════════════════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════════════
+   S3 — CONSTAT v1.8 POLISH
+   Fond #0D0C0A (NS_BLACK chaud) — territoire du problème
+   Séparateur bas lumineux Navy → signal de transition vers la solution
+   ═══════════════════════════════════════════════════════════ */
+.constat{
+  padding:0;background:#EDE9E1;
+  position:relative;overflow:hidden;
+}
+.constat::before{
+  content:'';display:block;height:1px;
+  background:linear-gradient(to right,transparent,var(--gold),transparent);
+  opacity:.5;
+}
+/* Séparateur bas — signal "fin du problème / entrée solution" */
+.constat::after{
+  content:'';display:block;height:3px;
+  background:linear-gradient(to right,transparent,rgba(27,58,92,.6),rgba(27,58,92,.6),transparent);
+}
+.constat__inner{padding:96px 0 104px}
+.constat__top{
+  text-align:center;margin-bottom:80px;
+}
+.constat__overtitle{
+  font-family:var(--f-m);font-size:11px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--gold);
+  display:block;margin-bottom:18px;
+}
+.constat__title{
+  font-family:var(--f-d);font-size:clamp(26px,2.8vw,44px);font-weight:600;
+  line-height:1.15;letter-spacing:-.022em;color:var(--char);
+  max-width:680px;margin:0 auto;
+}
+.constat__title em{font-style:italic;color:var(--steel);font-weight:400}
+
+.constat__blocks{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(0,0,0,.1);
+}
+.constat__block{
+  padding:48px 36px;
+  border-right:1px solid rgba(0,0,0,.09);
+  display:flex;flex-direction:column;gap:18px;
+  position:relative;overflow:hidden;
+  transition:background .35s;
+}
+.constat__block:last-child{border-right:none}
+.constat__block::before{
+  content:'';
+  position:absolute;top:0;left:0;right:0;height:2px;
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .5s var(--ease-out);
+}
+.constat__block:nth-child(1)::before{background:var(--navy)}
+.constat__block:nth-child(2)::before{background:var(--gold)}
+.constat__block:nth-child(3)::before{background:rgba(140,109,63,.5)}
+.constat__block:nth-child(4)::before{background:var(--forest)}
+.constat__block:hover::before{transform:scaleX(1)}
+.constat__block:hover{background:rgba(255,255,255,.6)}
+
+.constat__stat{
+  font-family:var(--f-d);
+  font-size:clamp(52px,4.5vw,76px);
+  font-weight:600;line-height:1;
+  letter-spacing:-.03em;
+  color:rgba(27,58,92,.12);
+  margin-bottom:-6px;
+  user-select:none;
+  transition:color .35s;
+}
+.constat__block:hover .constat__stat{color:rgba(27,58,92,.22)}
+.constat__q{
+  font-family:var(--f-d);
+  font-size:clamp(15px,1.35vw,18px);font-weight:600;
+  line-height:1.3;letter-spacing:-.01em;color:var(--char);
+}
+.constat__consequence{
+  font-size:14px;line-height:1.72;color:var(--steel);
+}
+.constat__tag{
+  margin-top:auto;padding-top:16px;
+  border-top:1px solid rgba(0,0,0,.08);
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--gold);letter-spacing:.1em;text-transform:uppercase;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S4 — MACHINE VISIBLE v1.8 POLISH
+   Fond #0A0E1A — noir bleuté profond "territoire de la solution"
+   Rupture perceptuelle nette avec le Constat noir chaud
+   Nuage de mots grand et lisible — chaos visible en 1 seconde
+   Livrables traitement premium — récompense visuelle
+   ═══════════════════════════════════════════════════════════ */
+.mv-section{
+  padding:140px 0 120px;
+  background:#080C18;
+  position:relative;overflow:hidden;
+}
+/* Ligne dorée d'entrée — signal de rupture section */
+.mv-section::before{
+  content:'';display:block;height:2px;
+  background:linear-gradient(to right,transparent,rgba(27,58,92,.9),rgba(27,58,92,.9),transparent);
+  position:absolute;top:0;left:0;right:0;
+  z-index:2;
+}
+/* Halo Navy au centre — profondeur atmosphérique */
+.mv-section::after{
+  content:'';position:absolute;
+  top:30%;left:50%;transform:translate(-50%,-50%);
+  width:1000px;height:600px;
+  background:radial-gradient(ellipse,rgba(27,58,92,.14) 0%,transparent 60%);
+  pointer-events:none;z-index:0;
+}
+
+/* En-tête centré */
+.mv-header{text-align:center;margin-bottom:80px;position:relative;z-index:1}
+.mv-header__over{
+  font-family:var(--f-m);font-size:11px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--gold);
+  display:block;margin-bottom:18px;
+}
+.mv-header__title{
+  font-family:var(--f-d);font-size:clamp(32px,4vw,58px);
+  font-weight:600;line-height:1.06;letter-spacing:-.028em;color:#fff;margin-bottom:16px;
+}
+.mv-header__sub{
+  font-size:18px;color:rgba(255,255,255,.55);
+  line-height:1.65;max-width:520px;margin:0 auto;
+}
+
+/* ── SCÈNE : Nuage | Flèche | Étapes | Flèche | Livrables ── */
+.mv-scene{
+  display:grid;
+  grid-template-columns:280px 72px 1fr 72px 340px;
+  align-items:stretch;
+  gap:0;
+  position:relative;z-index:1;
+  min-height:520px;
+}
+
+/* ── NUAGE DE MOTS ────────────────────────────────────────── */
+.mv-cloud{
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+  padding:20px 12px;
+  border:1px solid rgba(255,255,255,.08);
+  border-right:none;
+  border-radius:var(--r) 0 0 var(--r);
+  background:rgba(255,255,255,.02);
+  overflow:visible; /* Les mots dépassent légèrement — voulu */
+}
+.mv-cloud__ring{
+  position:absolute;
+  width:180px;height:180px;
+  border:1.5px dashed rgba(255,255,255,.12);
+  border-radius:50%;
+  animation:ring-pulse 4.5s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes ring-pulse{
+  0%,100%{transform:scale(1);border-color:rgba(255,255,255,.12)}
+  50%{transform:scale(1.07);border-color:rgba(140,109,63,.35)}
+}
+.mv-cloud__ring-outer{
+  position:absolute;
+  width:218px;height:218px;
+  border:1px dashed rgba(255,255,255,.05);
+  border-radius:50%;
+  animation:ring-pulse 4.5s ease-in-out 1s infinite reverse;
+  pointer-events:none;
+}
+
+/* Conteneur des mots — overflow:visible, taille généreuse */
+.mv-cloud__words{
+  position:relative;
+  width:244px;
+  height:300px;
+  overflow:visible;
+}
+
+/* Style de base de tous les mots */
+.mv-word{
+  position:absolute;
+  white-space:nowrap;
+  cursor:default;
+  line-height:1;
+  /* Transition lente — le chaos reste visible ~1s avant de s'atténuer */
+  transition:opacity 2.8s var(--ease-out),
+             transform 2.8s var(--ease-out);
+}
+
+/* 
+  Positionnement repensé :
+  - Mots longs (cahier des charges, règles métier, mais le besoin)
+    → centrés horizontalement, proches du milieu vertical
+  - Mots courts (délai, DSI, budget, tickets)
+    → aux coins, plus petits, en retrait
+  - Police : Tiempos (serif) pour variation visuelle sans dépendre de JetBrains Mono
+  - Tailles 15–26px avec opacités 0.65–0.92
+*/
+
+/* Mots primaires — grands, centraux, très visibles */
+.mv-word--1{
+  top:4%; left:50%; transform:translateX(-50%) rotate(-4deg);
+  font-family:var(--f-m);font-size:13px;
+  color:rgba(255,255,255,.65);font-weight:400;
+}
+.mv-word--2{
+  top:50%;left:50%;transform:translate(-50%,-50%) rotate(0deg);
+  font-family:var(--f-d);font-size:11px;font-style:italic;
+  color:rgba(255,255,255,.35);font-weight:400;
+  white-space:nowrap;
+}
+.mv-word--3{
+  top:14%; left:4%; transform:rotate(-5deg);
+  font-family:var(--f-d);font-size:22px;
+  color:rgba(255,255,255,.88);font-weight:600;letter-spacing:-.01em;
+}
+.mv-word--4{
+  top:10%; right:2%;transform:rotate(6deg);
+  font-family:var(--f-m);font-size:14px;
+  color:rgba(255,255,255,.7);
+}
+.mv-word--5{
+  top:35%; left:2%; transform:rotate(-3deg);
+  font-family:var(--f-d);font-size:20px;
+  color:rgba(255,255,255,.8);font-weight:600;
+}
+.mv-word--6{
+  top:32%; right:0;transform:rotate(-8deg);
+  font-family:var(--f-m);font-size:12px;
+  color:rgba(255,255,255,.55);
+}
+.mv-word--7{
+  top:54%; left:3%; transform:rotate(3deg);
+  font-family:var(--f-m);font-size:15px;
+  color:rgba(255,255,255,.72);
+}
+.mv-word--8{
+  top:52%; right:1%;transform:rotate(5deg);
+  font-family:var(--f-d);font-size:18px;
+  color:rgba(255,255,255,.82);font-weight:600;
+}
+.mv-word--9{
+  top:72%; left:6%; transform:rotate(-6deg);
+  font-family:var(--f-m);font-size:13px;
+  color:rgba(255,255,255,.62);
+}
+.mv-word--10{
+  top:70%; right:2%;transform:rotate(7deg);
+  font-family:var(--f-m);font-size:14px;
+  color:rgba(255,255,255,.68);
+}
+.mv-word--11{
+  top:84%; left:2%; transform:rotate(-4deg);
+  font-family:var(--f-d);font-size:24px;
+  color:rgba(255,255,255,.9);font-weight:600;
+}
+.mv-word--12{
+  top:88%; right:3%;transform:rotate(8deg);
+  font-family:var(--f-m);font-size:12px;
+  color:rgba(255,255,255,.52);
+}
+
+/* État actif — chaque mot s'estompe avec son propre délai */
+/* ── ANIMATION MOTS — 2 phases ──────────────────────────────
+   Phase 1 (is-active) : mots s'atténuent lentement vers 30–45%
+   Ils restent visibles en arrière-plan — chaos résiduel
+   Les mots disparaissent UNIQUEMENT pendant la transformation
+   puis reviennent doucement via animation-loop (comme les cercles)
+──────────────────────────────────────────────────────────── */
+
+/* Keyframe de pulsation lente — même philosophie que ring-pulse */
+@keyframes word-breathe {
+  0%,100%{ opacity:var(--w-opacity-rest); transform:var(--w-transform-rest) }
+  50%    { opacity:calc(var(--w-opacity-rest) * 0.55); transform:var(--w-transform-rest) scale(0.96) }
+}
+
+/* État activé : atténuation douce, mots restent lisibles */
+.mv-scene.is-active .mv-word {
+  transition: opacity 3s var(--ease-out), transform 3s var(--ease-out);
+}
+/* Chaque mot atteint sa propre opacité de repos puis respire en boucle */
+.mv-scene.is-active .mv-word--1  { --w-opacity-rest:.38; --w-transform-rest:translateX(-50%) rotate(-4deg) scale(.96); opacity:.38; transform:translateX(-50%) rotate(-4deg) scale(.96); transition-delay:.08s; animation:word-breathe 5.5s ease-in-out 3.1s infinite }
+.mv-scene.is-active .mv-word--2  { --w-opacity-rest:.18; --w-transform-rest:translate(-50%,-50%) scale(.94); opacity:.18; transform:translate(-50%,-50%) scale(.94); transition-delay:.22s; animation:word-breathe 6s   ease-in-out 3.2s infinite }
+.mv-scene.is-active .mv-word--3  { --w-opacity-rest:.42; --w-transform-rest:rotate(-5deg) scale(.96); opacity:.42; transform:rotate(-5deg) scale(.96); transition-delay:.04s; animation:word-breathe 4.8s ease-in-out 3.0s infinite }
+.mv-scene.is-active .mv-word--4  { --w-opacity-rest:.32; --w-transform-rest:rotate(6deg)  scale(.96); opacity:.32; transform:rotate(6deg)  scale(.96); transition-delay:.28s; animation:word-breathe 5.2s ease-in-out 3.3s infinite }
+.mv-scene.is-active .mv-word--5  { --w-opacity-rest:.40; --w-transform-rest:rotate(-3deg) scale(.96); opacity:.40; transform:rotate(-3deg) scale(.96); transition-delay:.14s; animation:word-breathe 6.2s ease-in-out 3.1s infinite }
+.mv-scene.is-active .mv-word--6  { --w-opacity-rest:.24; --w-transform-rest:rotate(-8deg) scale(.96); opacity:.24; transform:rotate(-8deg) scale(.96); transition-delay:.36s; animation:word-breathe 5s   ease-in-out 3.4s infinite }
+.mv-scene.is-active .mv-word--7  { --w-opacity-rest:.34; --w-transform-rest:rotate(3deg)  scale(.96); opacity:.34; transform:rotate(3deg)  scale(.96); transition-delay:.20s; animation:word-breathe 5.8s ease-in-out 3.2s infinite }
+.mv-scene.is-active .mv-word--8  { --w-opacity-rest:.40; --w-transform-rest:rotate(5deg)  scale(.96); opacity:.40; transform:rotate(5deg)  scale(.96); transition-delay:.06s; animation:word-breathe 4.6s ease-in-out 3.0s infinite }
+.mv-scene.is-active .mv-word--9  { --w-opacity-rest:.28; --w-transform-rest:rotate(-6deg) scale(.96); opacity:.28; transform:rotate(-6deg) scale(.96); transition-delay:.30s; animation:word-breathe 5.4s ease-in-out 3.3s infinite }
+.mv-scene.is-active .mv-word--10 { --w-opacity-rest:.32; --w-transform-rest:rotate(7deg)  scale(.96); opacity:.32; transform:rotate(7deg)  scale(.96); transition-delay:.18s; animation:word-breathe 5.6s ease-in-out 3.2s infinite }
+.mv-scene.is-active .mv-word--11 { --w-opacity-rest:.44; --w-transform-rest:rotate(-4deg) scale(.96); opacity:.44; transform:rotate(-4deg) scale(.96); transition-delay:.02s; animation:word-breathe 6.4s ease-in-out 3.0s infinite }
+.mv-scene.is-active .mv-word--12 { --w-opacity-rest:.20; --w-transform-rest:rotate(8deg)  scale(.96); opacity:.20; transform:rotate(8deg)  scale(.96); transition-delay:.42s; animation:word-breathe 5s   ease-in-out 3.4s infinite }
+
+.mv-cloud__label{
+  position:absolute;bottom:16px;left:50%;transform:translateX(-50%);
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:rgba(255,255,255,.38);letter-spacing:.1em;text-transform:uppercase;
+  white-space:nowrap;
+}
+
+/* ── CONNECTEURS ──────────────────────────────────────────── */
+.mv-connector{
+  display:flex;align-items:center;justify-content:center;
+  position:relative;z-index:1;
+}
+.mv-connector svg{width:100%;height:2px;overflow:visible}
+.mv-connector__track{stroke:rgba(255,255,255,.07);stroke-width:1.5;fill:none}
+.mv-connector__beam{
+  stroke:var(--gold);stroke-width:1.5;fill:none;
+  stroke-dasharray:72;stroke-dashoffset:72;opacity:0;
+}
+.mv-connector:nth-of-type(2) .mv-connector__beam{animation:beam-h 3.5s ease-in-out .5s infinite}
+.mv-connector:nth-of-type(4) .mv-connector__beam{animation:beam-h 3.5s ease-in-out 2.2s infinite}
+@keyframes beam-h{
+  0%  {stroke-dashoffset:72;opacity:0}
+  10% {opacity:.9}
+  90% {opacity:.9}
+  100%{stroke-dashoffset:-72;opacity:0}
+}
+
+/* ── ÉTAPES AYTIS ─────────────────────────────────────────── */
+.mv-steps{
+  display:flex;flex-direction:column;gap:0;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:var(--r);overflow:hidden;
+  position:relative;z-index:1;
+}
+.mv-step{
+  flex:1;padding:26px 28px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+  position:relative;overflow:hidden;
+  transition:background .35s;cursor:default;
+}
+.mv-step:last-child{border-bottom:none}
+/* Barre colorée gauche */
+.mv-step::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:2px;
+  transform:scaleY(0);transform-origin:top;
+  transition:transform .45s var(--ease-out);
+}
+.mv-step--comp::before{background:var(--navy)}
+.mv-step--stru::before{background:var(--gold)}
+.mv-step--conc::before{background:var(--forest)}
+/* Fond fill séquentiel au scroll */
+.mv-step--fill{position:absolute;bottom:0;left:0;right:0;height:0;
+  transition:height 1.2s var(--ease-out);z-index:0;pointer-events:none}
+.mv-step--comp .mv-step--fill{background:rgba(27,58,92,.22);transition-delay:.7s}
+.mv-step--stru .mv-step--fill{background:rgba(122,92,48,.22);transition-delay:1.3s}
+.mv-step--conc .mv-step--fill{background:rgba(15,76,53,.22);transition-delay:1.9s}
+.mv-scene.is-active .mv-step--fill{height:100%}
+/* Active via contexte ou hover */
+.mv-step--active::before{transform:scaleY(1)}
+.mv-step--active{background:rgba(255,255,255,.03)}
+.mv-step--lit{background:rgba(255,255,255,.02)}
+.mv-step--comp.mv-step--lit::before{transform:scaleY(1)}
+.mv-step--stru.mv-step--lit::before{transform:scaleY(1)}
+.mv-step--conc.mv-step--lit::before{transform:scaleY(1)}
+.mv-step__seq{
+  font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.3);
+  letter-spacing:.1em;margin-bottom:10px;display:block;
+  position:relative;z-index:1;
+}
+.mv-step__name{
+  font-family:var(--f-d);font-size:clamp(18px,1.7vw,23px);font-weight:600;
+  color:#fff;letter-spacing:-.01em;line-height:1.1;margin-bottom:6px;
+  position:relative;z-index:1;
+}
+.mv-step__acts{
+  font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.52);
+  letter-spacing:.05em;text-transform:uppercase;
+  position:relative;z-index:1;
+}
+.mv-step__memory{
+  font-family:var(--f-m);font-size:9px;color:var(--gold);
+  letter-spacing:.07em;text-transform:uppercase;
+  opacity:0;transition:opacity .3s;margin-top:8px;
+  position:relative;z-index:1;
+}
+.mv-step--active .mv-step__memory{opacity:1}
+
+/* ── LIVRABLES — RÉCOMPENSE VISUELLE ─────────────────────── */
+.mv-outputs-wrap{
+  display:flex;flex-direction:column;
+  position:relative;z-index:1;
+}
+.mv-outputs{
+  flex:1;
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:var(--r) var(--r) 0 0;overflow:hidden;
+  background:rgba(255,255,255,.02);
+}
+/* Chaque livrable — traitement premium */
+.mv-output{
+  padding:22px 24px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+  display:flex;flex-direction:column;gap:10px;
+  opacity:0;transform:translateY(-6px) translateX(10px);
+  transition:opacity .65s var(--ease-out),
+             transform .65s var(--ease-out);
+  position:relative;
+}
+.mv-output:last-child{border-bottom:none}
+/* Barre colorée gauche sur les livrables */
+.mv-output::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:3px;
+  border-radius:0;
+}
+.mv-output--comp::before{background:var(--navy)}
+.mv-output--stru::before{background:var(--gold)}
+.mv-output--conc::before{background:var(--forest)}
+
+/* Apparition séquentielle avec élévation */
+.mv-scene.is-active .mv-output:nth-child(1){opacity:1;transform:none;transition-delay:.9s}
+.mv-scene.is-active .mv-output:nth-child(2){opacity:1;transform:none;transition-delay:1.6s}
+.mv-scene.is-active .mv-output:nth-child(3){opacity:1;transform:none;transition-delay:2.3s}
+
+.mv-output__tag{
+  display:flex;align-items:center;gap:8px;
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:rgba(255,255,255,.48);letter-spacing:.1em;text-transform:uppercase;
+}
+.mv-output__dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.mv-output--comp .mv-output__dot{background:var(--navy)}
+.mv-output--stru .mv-output__dot{background:var(--gold)}
+.mv-output--conc .mv-output__dot{background:var(--forest)}
+
+/* Titre livrable en Tiempos — plus de présence */
+.mv-output__title{
+  font-family:var(--f-d);font-size:15px;font-weight:600;
+  color:rgba(255,255,255,.88);line-height:1.25;
+}
+.mv-output__items{display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.mv-output__item{
+  display:flex;align-items:flex-start;gap:8px;
+  font-size:13px;color:rgba(255,255,255,.65);line-height:1.45;
+}
+.mv-output__check{
+  width:12px;height:12px;border-radius:2px;
+  border:1px solid rgba(255,255,255,.16);
+  flex-shrink:0;margin-top:1px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(15,76,53,.15);
+}
+.mv-output__check svg{
+  opacity:0;transition:opacity .4s;
+  color:var(--forest);
+}
+.mv-scene.is-active .mv-output:nth-child(1) .mv-output__check svg{opacity:1;transition-delay:1.7s}
+.mv-scene.is-active .mv-output:nth-child(2) .mv-output__check svg{opacity:1;transition-delay:2.4s}
+.mv-scene.is-active .mv-output:nth-child(3) .mv-output__check svg{opacity:1;transition-delay:3.1s}
+
+/* Badge final — récompense premium */
+.mv-badge{
+  padding:14px 20px;
+  background:rgba(15,76,53,.14);
+  border:1px solid rgba(15,76,53,.3);
+  border-top:none;
+  border-radius:0 0 var(--r) var(--r);
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:rgba(110,231,183,.75);letter-spacing:.08em;text-align:center;
+  opacity:0;transition:opacity .7s;
+}
+.mv-scene.is-active .mv-badge{opacity:1;transition-delay:3.0s}
+.mv-outputs__label{
+  text-align:center;margin-top:10px;
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:rgba(15,76,53,.55);letter-spacing:.1em;text-transform:uppercase;
+}
+
+/* Bouton replay */
+.mv-replay{
+  display:none;
+}
+
+/* Bandeau IA */
+.mv-ia{
+  margin-top:36px;text-align:center;
+  font-family:var(--f-m);font-size:11px;line-height:1.7;
+  color:rgba(160,190,255,.88);letter-spacing:.04em;
+  padding:12px 28px;
+  background:rgba(37,99,235,.04);border:1px solid rgba(37,99,235,.09);
+  border-radius:var(--r);max-width:640px;margin-left:auto;margin-right:auto;
+  position:relative;z-index:1;
+}
+
+/* ── RESPONSIVE v1.8 ── */
+@media(max-width:1280px){
+  .mv-scene{grid-template-columns:240px 64px 1fr 64px 300px;min-height:500px}
+}
+@media(max-width:1024px){
+  .mv-scene{grid-template-columns:200px 52px 1fr 52px 260px;min-height:460px}
+  .mv-step__name{font-size:19px}
+  .constat__blocks{grid-template-columns:repeat(2,1fr)}
+  .constat__block:nth-child(2){border-right:none}
+  .constat__block:nth-child(3){border-top:1px solid rgba(255,255,255,.07)}
+}
+@media(max-width:768px){
+  .mv-section{padding:100px 0 80px}
+  .mv-scene{
+    display:flex;flex-direction:column;gap:16px;min-height:auto;
+  }
+  .mv-cloud{min-height:220px;border:1px solid rgba(255,255,255,.07);border-radius:var(--r)}
+  .mv-connector{height:32px;align-items:center;justify-content:center}
+  .mv-connector svg{width:2px;height:32px;transform:rotate(90deg)}
+  .mv-steps,.mv-outputs-wrap{width:100%}
+  .mv-output{opacity:1;transform:none}
+  .mv-badge{opacity:1}
+  .mv-step--fill{height:100%!important}
+  .constat__blocks{grid-template-columns:1fr}
+  .constat__block{border-right:none;border-bottom:1px solid rgba(0,0,0,.08)}
+  .constat__block:last-child{border-bottom:none}
+  .constat__block:nth-child(3){border-top:none}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S5 — CE QUI REND L'APPROCHE DIFFÉRENTE
+   Intro éditoriale + tableau comparaison 2 colonnes réelles
+   ═══════════════════════════════════════════════════════════ */
+.diff-section{
+  padding:120px 0;background:var(--bg);
+  position:relative;overflow:hidden;
+}
+.diff-intro{
+  max-width:600px;margin-bottom:72px;
+}
+.diff-intro__claim{
+  font-family:var(--f-d);
+  font-size:clamp(28px,3vw,44px);
+  font-weight:600;line-height:1.12;
+  letter-spacing:-.025em;color:var(--char);
+  margin-top:14px;margin-bottom:20px;
+}
+.diff-intro__claim em{
+  font-style:italic;font-weight:400;color:var(--steel);
+}
+.diff-intro__body{
+  font-size:17px;line-height:1.7;
+  color:var(--steel);max-width:480px;
+}
+
+/* Tableau 2 colonnes — structure correcte */
+.diff-table{
+  width:100%;
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  overflow:hidden;
+  border-collapse:collapse;
+}
+
+/* En-têtes des 2 colonnes */
+.diff-table__head{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+.diff-col-head{
+  padding:16px 28px;
+  display:flex;align-items:center;gap:10px;
+}
+.diff-col-head--sans{
+  background:#FEF2F2;
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.diff-col-head--avec{
+  background:rgba(15,76,53,.05);
+  border-bottom:1px solid var(--line);
+}
+.diff-col-dot{
+  width:8px;height:8px;border-radius:50%;flex-shrink:0;
+}
+.diff-col-dot--sans{background:#EF4444}
+.diff-col-dot--avec{background:var(--forest)}
+.diff-col-lbl{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  letter-spacing:.1em;text-transform:uppercase;
+}
+.diff-col-lbl--sans{color:#B91C1C}
+.diff-col-lbl--avec{color:var(--forest)}
+
+/* Lignes de comparaison */
+.diff-table__body{display:flex;flex-direction:column}
+.diff-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-bottom:1px solid var(--line);
+}
+.diff-row:last-child{border-bottom:none}
+
+.diff-cell{
+  padding:28px 28px;
+  position:relative;
+}
+.diff-cell--sans{
+  border-right:1px solid var(--line);
+  background:var(--bg);
+}
+.diff-cell--avec{
+  background:rgba(15,76,53,.018);
+}
+.diff-cell__phase{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  letter-spacing:.1em;text-transform:uppercase;
+  color:var(--faint);margin-bottom:10px;display:block;
+}
+.diff-cell__text{
+  font-size:15px;line-height:1.68;color:var(--char);
+}
+/* Marqueurs de problème / solution */
+.diff-cell__text em{
+  font-style:normal;font-weight:600;
+  padding:0 3px;border-radius:2px;
+}
+.diff-cell--sans .diff-cell__text em{
+  color:#B91C1C;background:rgba(239,68,68,.07);
+}
+.diff-cell--avec .diff-cell__text em{
+  color:var(--forest);background:rgba(15,76,53,.08);
+}
+.diff-cell__badge{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:12px;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  padding:5px 12px;border-radius:100px;letter-spacing:.04em;
+}
+.diff-cell__badge--bad{
+  background:rgba(239,68,68,.07);color:#B91C1C;
+  border:1px solid rgba(239,68,68,.18);
+}
+.diff-cell__badge--good{
+  background:rgba(15,76,53,.07);color:var(--forest);
+  border:1px solid rgba(15,76,53,.2);
+}
+
+/* Stat en bas */
+.diff-stat{
+  margin-top:40px;
+  padding:24px 32px;
+  background:var(--bg2);
+  border-radius:var(--r);
+  border-left:3px solid var(--navy);
+  display:flex;align-items:baseline;gap:16px;
+}
+.diff-stat__num{
+  font-family:var(--f-d);font-size:48px;font-weight:600;
+  color:var(--navy);letter-spacing:-.02em;line-height:1;flex-shrink:0;
+}
+.diff-stat__label{font-size:15px;line-height:1.6;color:var(--steel)}
+
+@media(max-width:768px){
+  .diff-table__head,.diff-row{grid-template-columns:1fr}
+  .diff-col-head--sans,.diff-cell--sans{border-right:none;border-bottom:1px solid var(--line)}
+  .diff-col-head--avec{border-bottom:none}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S6 — CAS CLIENTS
+   Fond NS_WARM — 3 cas en format "situation + enjeu + résultat"
+   Narration par la complexité, pas par les métriques
+   ═══════════════════════════════════════════════════════════ */
+.cas-section{
+  padding:120px 0;
+  background:var(--bg);
+  position:relative;
+}
+.cas-section::before{
+  content:'';height:1px;display:block;
+  background:linear-gradient(to right,transparent,var(--line),transparent);
+  position:absolute;top:0;left:0;right:0;
+}
+.cas-header{
+  margin-bottom:72px;
+}
+.cas-header__title{
+  font-family:var(--f-d);
+  font-size:clamp(28px,3vw,44px);font-weight:600;
+  line-height:1.12;letter-spacing:-.025em;color:var(--char);
+  margin-top:14px;margin-bottom:14px;max-width:640px;
+}
+.cas-header__sub{
+  font-size:17px;color:var(--steel);
+  line-height:1.65;max-width:580px;
+}
+.cas-header__link{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:13px;color:var(--steel);
+  margin-top:16px;transition:color .15s,gap .15s;
+}
+.cas-header__link:hover{color:var(--char);gap:10px}
+
+/* Grille 3 cas */
+.cas-dossiers{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+/* Chaque dossier */
+.cas-dossier{
+  border:1px solid var(--line);border-radius:var(--r);
+  background:var(--bg);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:box-shadow .25s,transform .25s;
+}
+.cas-dossier:hover{
+  box-shadow:0 6px 28px rgba(0,0,0,.08);
+  transform:translateY(-2px);
+}
+
+/* Bandeau organisation */
+.cas-dossier__org-bar{
+  padding:14px 24px;
+  background:var(--bg2);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:10px;
+}
+.cas-dossier__org-dot{
+  width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0;
+}
+.cas-dossier__org-name{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--steel);letter-spacing:.08em;text-transform:uppercase;
+}
+
+/* Corps */
+.cas-dossier__body{padding:28px 24px;flex:1;display:flex;flex-direction:column;gap:22px}
+
+/* Situation — ce qui était en jeu */
+.cas-dossier__situation{
+  font-family:var(--f-d);
+  font-size:clamp(16px,1.5vw,19px);
+  font-weight:600;line-height:1.3;
+  letter-spacing:-.01em;color:var(--char);
+}
+
+/* Séparateur */
+.cas-dossier__sep{height:1px;background:var(--line);margin:0}
+
+/* Difficulté — la complexité réelle */
+.cas-dossier__diff{
+  display:flex;flex-direction:column;gap:7px;
+}
+.cas-dossier__diff-label{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:var(--faint);letter-spacing:.1em;text-transform:uppercase;
+}
+.cas-dossier__diff-text{
+  font-size:14px;line-height:1.65;color:var(--steel);
+}
+
+/* Ce qu'AYTIS a produit */
+.cas-dossier__livrable{
+  margin-top:auto;
+  padding:16px;
+  background:rgba(15,76,53,.05);
+  border:1px solid rgba(15,76,53,.15);
+  border-radius:3px;
+  display:flex;flex-direction:column;gap:5px;
+}
+.cas-dossier__livrable-label{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:var(--forest);letter-spacing:.1em;text-transform:uppercase;
+}
+.cas-dossier__livrable-text{
+  font-size:13px;line-height:1.55;color:var(--char);font-weight:500;
+}
+
+@media(max-width:1024px){
+  .cas-dossiers{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .cas-section{padding:80px 0}
+  .cas-dossiers{grid-template-columns:1fr}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S7 — AUTORITÉ
+   Bloc "Ce qui est souvent demandé / Ce dont les projets ont réellement besoin"
+   Fond NS_CREAM · Typographie éditoriale · Tension conceptuelle
+   ═══════════════════════════════════════════════════════════ */
+.autorite{
+  padding:120px 0;background:var(--bg2);
+  position:relative;overflow:hidden;
+}
+/* Grande accroche typographique en fond */
+.autorite::before{
+  content:'"';
+  position:absolute;top:-80px;left:-20px;
+  font-family:var(--f-d);font-size:400px;font-weight:600;
+  color:rgba(27,58,92,.03);line-height:1;
+  pointer-events:none;user-select:none;
+}
+
+/* Header centré */
+.autorite__header{
+  text-align:center;margin-bottom:72px;
+}
+.autorite__title{
+  font-family:var(--f-d);
+  font-size:clamp(26px,2.8vw,40px);font-weight:600;
+  line-height:1.18;letter-spacing:-.022em;color:var(--char);
+  margin-top:14px;margin-bottom:16px;
+}
+.autorite__sub{
+  font-size:17px;color:var(--steel);line-height:1.65;
+  max-width:520px;margin:0 auto;
+}
+
+/* Layout 2 colonnes — tension visuelle */
+.autorite__cols{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;
+}
+
+.autorite__col{
+  padding:0;
+  display:flex;flex-direction:column;
+}
+.autorite__col--pensez{background:var(--bg)}
+.autorite__col--besoin{background:rgba(27,58,92,.025)}
+
+.autorite__col-head{
+  padding:18px 32px;
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:12px;
+}
+.autorite__col--pensez .autorite__col-head{background:var(--bg2)}
+.autorite__col--besoin .autorite__col-head{background:rgba(27,58,92,.05)}
+.autorite__col-head-dot{
+  width:8px;height:8px;border-radius:50%;flex-shrink:0;
+}
+.autorite__col--pensez .autorite__col-head-dot{background:var(--faint)}
+.autorite__col--besoin .autorite__col-head-dot{background:var(--navy)}
+.autorite__col-head-lbl{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  letter-spacing:.1em;text-transform:uppercase;
+}
+.autorite__col--pensez .autorite__col-head-lbl{color:var(--steel)}
+.autorite__col--besoin .autorite__col-head-lbl{color:var(--navy)}
+
+.autorite__items{
+  display:flex;flex-direction:column;flex:1;
+}
+.autorite__item{
+  padding:22px 32px;
+  border-bottom:1px solid var(--line);
+  display:flex;flex-direction:column;gap:6px;
+  transition:background .2s;
+}
+.autorite__item:last-child{border-bottom:none}
+.autorite__col--pensez .autorite__item:hover{background:rgba(0,0,0,.02)}
+.autorite__col--besoin .autorite__item:hover{background:rgba(27,58,92,.04)}
+
+.autorite__item-label{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:var(--faint);letter-spacing:.1em;text-transform:uppercase;
+}
+.autorite__col--besoin .autorite__item-label{color:rgba(27,58,92,.5)}
+
+.autorite__item-text{
+  font-family:var(--f-d);font-size:clamp(15px,1.4vw,18px);
+  font-weight:600;line-height:1.25;letter-spacing:-.01em;color:var(--char);
+}
+.autorite__item-detail{
+  font-size:13px;color:var(--steel);line-height:1.6;margin-top:2px;
+}
+.autorite__col--besoin .autorite__item-text{
+  color:var(--navy);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S8 — FONDATEUR REDESIGNÉ
+   "Regard de terrain" — 3 observations qui prouvent l'expertise
+   Fond NS_WARM · Layout asymétrique · Citation + observations
+   ═══════════════════════════════════════════════════════════ */
+.fondateur{
+  padding:120px 0;background:var(--bg);
+  position:relative;overflow:hidden;
+}
+
+/* Layout : colonne intro (sticky) + colonne observations */
+.fondateur__layout{
+  display:grid;grid-template-columns:360px 1fr;
+  gap:80px;align-items:start;
+}
+.fondateur__left{position:sticky;top:100px}
+
+/* Identité */
+.fondateur__role{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--gold);letter-spacing:.12em;text-transform:uppercase;
+  display:block;margin-bottom:20px;
+}
+.fondateur__name{
+  font-family:var(--f-d);font-size:clamp(28px,2.8vw,40px);
+  font-weight:600;line-height:1.1;letter-spacing:-.025em;
+  color:var(--char);margin-bottom:24px;
+}
+.fondateur__conviction{
+  font-family:var(--f-d);
+  font-size:clamp(18px,1.8vw,22px);
+  font-style:italic;font-weight:400;
+  line-height:1.45;color:var(--steel);
+  margin-bottom:32px;
+  border-left:3px solid var(--gold);
+  padding-left:20px;
+}
+
+/* Domaines d'expertise — tags */
+.fondateur__domains{
+  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px;
+}
+.fondateur__domain{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--steel);background:var(--bg2);
+  border:1px solid var(--line);border-radius:100px;
+  padding:5px 12px;letter-spacing:.04em;
+}
+
+.fondateur__cta{
+  font-size:13px;color:var(--steel);
+  display:inline-flex;align-items:center;gap:8px;
+  transition:color .15s,gap .15s;
+}
+.fondateur__cta:hover{color:var(--char);gap:12px}
+
+/* Colonne droite — 3 observations de terrain */
+.fondateur__observations{
+  display:flex;flex-direction:column;gap:0;
+}
+.fondateur__obs{
+  padding:40px 0;
+  border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:64px 1fr;
+  gap:24px;align-items:start;
+  position:relative;
+}
+.fondateur__obs:first-child{border-top:1px solid var(--line)}
+.fondateur__obs:last-child{}
+
+/* Numéro observation */
+.fondateur__obs-num{
+  font-family:var(--f-m);font-size:11px;font-weight:500;
+  color:var(--gold);letter-spacing:.1em;
+  padding-top:4px;
+}
+.fondateur__obs-body{display:flex;flex-direction:column;gap:12px}
+
+/* Ce que j'ai appris — titre en italique display */
+.fondateur__obs-titre{
+  font-family:var(--f-d);
+  font-size:clamp(17px,1.6vw,21px);
+  font-weight:600;line-height:1.25;
+  letter-spacing:-.015em;color:var(--char);
+}
+/* Le détail — texte terrain */
+.fondateur__obs-detail{
+  font-size:15px;line-height:1.72;color:var(--steel);
+  max-width:600px;
+}
+/* Tag domaine lié à l'observation */
+.fondateur__obs-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--gold);letter-spacing:.08em;text-transform:uppercase;
+  margin-top:4px;
+}
+
+/* Nouveau Signature Moment — en bas de la section Fondateur */
+.fondateur__signature-moment{
+  margin-top:64px;
+  padding:48px;
+  background:var(--dark);
+  border-radius:var(--r);
+  position:relative;overflow:hidden;
+}
+.fondateur__signature-moment::before{
+  content:'';position:absolute;top:-60px;right:-60px;
+  width:300px;height:300px;
+  background:radial-gradient(circle,rgba(140,109,63,.08) 0%,transparent 65%);
+  pointer-events:none;
+}
+.fondateur__sm-text{
+  font-family:var(--f-d);
+  font-size:clamp(20px,2.2vw,30px);
+  font-weight:600;line-height:1.2;
+  letter-spacing:-.022em;color:#fff;
+  max-width:680px;margin-bottom:14px;
+  position:relative;z-index:1;
+}
+.fondateur__sm-text em{
+  font-style:italic;font-weight:400;color:rgba(255,255,255,.55);
+}
+.fondateur__sm-note{
+  font-family:var(--f-m);font-size:10px;
+  color:rgba(255,255,255,.25);letter-spacing:.08em;
+  text-transform:uppercase;position:relative;z-index:1;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S9 — CTA FINAL (inchangé)
+   ═══════════════════════════════════════════════════════════ */
+.cta-final{padding:140px 0;background:var(--dark);text-align:center;position:relative;overflow:hidden}
+.cta-final::before{content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:700px;height:400px;background:radial-gradient(ellipse,rgba(140,109,63,.07) 0%,transparent 70%);pointer-events:none}
+.cta-title{font-family:var(--f-d);font-size:clamp(28px,3.5vw,52px);font-weight:600;color:#fff;line-height:1.18;letter-spacing:-.025em;margin-bottom:14px;position:relative;z-index:1}
+.cta-sub{font-family:var(--f-d);font-size:clamp(22px,2.5vw,34px);font-style:italic;font-weight:400;color:rgba(255,255,255,.4);margin-bottom:52px;position:relative;z-index:1}
+.cta-btn{position:relative;z-index:1}
+
+/* ── FOOTER ───────────────────────────────────────────────── */
+/* ═══════════════════════════════════════════════════════════
+   FOOTER — signature
+   ═══════════════════════════════════════════════════════════ */
+.footer{background:var(--dark);position:relative;overflow:hidden}
+
+.footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
+.footer__top-inner{display:flex;flex-direction:column;align-items:center;gap:14px}
+.footer__mantra-lg{font-family:var(--f-d);font-style:italic;font-size:clamp(20px,3.2vw,42px);font-weight:600;letter-spacing:-.01em;color:#fff;line-height:1.3;max-width:100%;overflow-wrap:break-word}
+.footer__dot{color:var(--gold);margin:0 6px;font-style:normal}
+.footer__tagline{font-size:15px;color:rgba(255,255,255,.45);letter-spacing:.01em}
+
+.footer__main{border-top:1px solid rgba(255,255,255,.08);padding:56px 0;position:relative;z-index:1}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
+.footer__col{display:flex;flex-direction:column;gap:13px}
+.footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__link:hover{color:#fff;padding-left:6px}
+.footer__link.current{color:var(--gold);font-weight:600}
+.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
+.footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer__siret{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.32);letter-spacing:.04em}
+.footer__top-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em;transition:color .15s}
+.footer__top-link:hover{color:var(--gold)}
+
+.footer__watermark{
+  position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);
+  font-family:var(--f-d);font-weight:600;font-size:clamp(120px,18vw,260px);
+  letter-spacing:-.02em;color:rgba(255,255,255,.025);line-height:1;
+  pointer-events:none;user-select:none;white-space:nowrap;z-index:0;
+}
+
+@media(max-width:1024px){
+  .footer__cols{grid-template-columns:1fr 1fr;gap:40px 32px}
+  .footer__col--brand{grid-column:1 / -1}
+}
+@media(max-width:640px){
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__top{padding:64px 0 40px}
+  .footer__main{padding:40px 0}
+  .footer__bottom-inner{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__watermark{font-size:90px;bottom:-30px}
+}
+
+/* ── PREFERS-REDUCED-MOTION ───────────────────────────────── */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .mv-scene.is-active .mv-word{opacity:.55!important;animation:none!important}
+  .hero__l1,.hero__l2,.hero__badge,.hero__sub,.hero__ctas,.hero__metric,.hero__scroll{opacity:1;transform:none}
+  [data-r]{opacity:1;transform:none}
+}
+
+/* ── RESPONSIVE ───────────────────────────────────────────── */
+@media(max-width:1280px){.container{padding:0 48px}.nav__inner{padding:0 48px}.hero__body{padding:112px 48px 80px 84px}.hero__rule{left:48px}.hero__metric:first-child{padding-left:48px}.hero__scroll{right:48px}}
+@media(max-width:1024px){
+  .container{padding:0 40px}.nav__inner{padding:0 40px}
+  .hero__body{padding:112px 40px 80px 64px}.hero__rule{left:40px}
+  .hero__metric:first-child{padding-left:40px}.hero__scroll{right:40px}
+  .autorite__cols{grid-template-columns:1fr}
+  .fondateur__layout{grid-template-columns:1fr;gap:56px}
+  .fondateur__left{position:static}
+}
+@media(max-width:768px){
+  .container{padding:0 24px}.nav__inner{padding:0 24px}
+  .hero__rule{display:none}.hero__body{padding:100px 24px 60px}
+  .hero__hl{font-size:clamp(34px,9vw,54px)}.hero__sub{font-size:16px}
+  .hero__scroll{display:none}.hero__metrics{grid-template-columns:1fr}
+  .hero__metric{border-right:none;border-top:1px solid rgba(255,255,255,.07);padding:20px 24px}
+  .hero__metric:first-child{padding-left:24px}
+  .ctx-layout{grid-template-columns:1fr;gap:40px}.ctx-left{position:static}
+  .fondateur__obs{grid-template-columns:1fr}
+  .fondateur__obs-num{display:none}
+  .fondateur__signature-moment{padding:32px}
+  .cas-dossiers{grid-template-columns:1fr}
+  .constat__blocks{grid-template-columns:1fr}
+  .constat__block:nth-child(3){border-top:none}
+  .autorite__col-head{padding:16px 20px}
+  .autorite__item{padding:18px 20px}
+  .diff-table__head,.diff-row{grid-template-columns:1fr}
+  .diff-col-head--sans,.diff-cell--sans{border-right:none;border-bottom:1px solid var(--line)}
+}
+@media(max-width:375px){.container{padding:0 16px}.hero__hl{font-size:34px}}
+
+/* ═══════════════════════════════════════════════════════════
+   CONTREPOINT — Section courte après le Hero
+   Fond NS_WARM · Typographie éditoriale · Transition positive
+   ═══════════════════════════════════════════════════════════ */
+.contrepoint{
+  padding:80px 0;
+  background:var(--bg);
+  position:relative;
+}
+.contrepoint::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(to right,transparent,var(--line),transparent);
+}
+.contrepoint__inner{
+  max-width:820px;
+  margin:0 auto;
+  text-align:center;
+}
+.contrepoint__eyebrow{
+  font-family:var(--f-m);font-size:11px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--gold);
+  display:block;margin-bottom:28px;
+}
+/* Phrase principale — grande, éditoriale */
+.contrepoint__phrase{
+  font-family:var(--f-d);
+  font-size:clamp(22px,2.4vw,34px);
+  font-weight:600;line-height:1.25;
+  letter-spacing:-.02em;color:var(--char);
+  margin-bottom:0;
+}
+.contrepoint__phrase em{
+  font-style:italic;font-weight:400;color:var(--steel);
+}
+/* Sous-phrase — légère, distante */
+.contrepoint__sub{
+  font-family:var(--f-d);
+  font-size:clamp(16px,1.6vw,20px);
+  font-style:italic;font-weight:400;
+  line-height:1.55;color:var(--steel);
+  margin-top:20px;
+  max-width:600px;margin-left:auto;margin-right:auto;
+}
+@media(max-width:768px){
+  .contrepoint{padding:64px 0}
+  .contrepoint__phrase{font-size:22px}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   DÉMARCHE v2 — "Questions → Décisions → Risques éliminés"
+   Fond #080C18 · 5 étapes · Format décisionnel, pas méthodologique
+   ═══════════════════════════════════════════════════════════ */
+.demarche{
+  padding:120px 0 140px;
+  background:#080C18;
+  position:relative;overflow:hidden;
+}
+.demarche::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(to right,transparent,rgba(140,109,63,.4),transparent);
+}
+.demarche::after{
+  content:'';position:absolute;
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  width:1200px;height:600px;
+  background:radial-gradient(ellipse,rgba(27,58,92,.08) 0%,transparent 60%);
+  pointer-events:none;z-index:0;
+}
+
+.demarche__header{
+  text-align:center;margin-bottom:80px;position:relative;z-index:1;
+}
+.demarche__over{
+  font-family:var(--f-m);font-size:11px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--gold);
+  display:block;margin-bottom:18px;
+}
+.demarche__title{
+  font-family:var(--f-d);font-size:clamp(28px,3.2vw,48px);
+  font-weight:600;line-height:1.08;letter-spacing:-.025em;color:#fff;
+  margin-bottom:16px;
+}
+.demarche__sub{
+  font-size:18px;color:rgba(255,255,255,.48);
+  line-height:1.65;max-width:540px;margin:0 auto;
+}
+
+/* ── PISTE PRINCIPALE ─────────────────────────────────────── */
+.demarche__track{position:relative;z-index:1;}
+
+/* Ligne de progression */
+.demarche__line{
+  position:absolute;
+  top:36px;
+  left:36px;
+  right:36px;
+  height:1px;background:rgba(255,255,255,.07);
+}
+.demarche__line-fill{
+  position:absolute;top:0;left:0;height:100%;width:0%;
+  background:linear-gradient(to right,var(--gold),rgba(140,109,63,.3));
+  transition:width 2.5s var(--ease-out);
+}
+.demarche__track.is-revealed .demarche__line-fill{width:100%}
+
+/* Grille 5 stations */
+.demarche__stations{
+  display:grid;grid-template-columns:repeat(5,1fr);
+  gap:0;position:relative;z-index:1;
+}
+
+/* ── STATION ──────────────────────────────────────────────── */
+.demarche__station{
+  padding:0 14px;
+  display:flex;flex-direction:column;
+  cursor:default;
+}
+.demarche__station:first-child{padding-left:0}
+.demarche__station:last-child{padding-right:0}
+
+/* Cercle numéro */
+.demarche__station-num{
+  width:72px;height:72px;border-radius:50%;
+  border:1.5px solid rgba(255,255,255,.12);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:24px;position:relative;
+  background:#080C18;
+  transition:border-color .35s,background .35s;flex-shrink:0;
+}
+.demarche__station-num-text{
+  font-family:var(--f-m);font-size:13px;font-weight:500;
+  color:rgba(255,255,255,.4);letter-spacing:.06em;
+  transition:color .35s;
+}
+.demarche__station-num::after{
+  content:'';position:absolute;
+  width:8px;height:8px;border-radius:50%;
+  top:-3px;right:2px;opacity:0;transition:opacity .35s;
+}
+.demarche__station--1 .demarche__station-num::after{background:rgba(74,85,104,.8)}
+.demarche__station--2 .demarche__station-num::after{background:rgba(27,58,92,.9)}
+.demarche__station--3 .demarche__station-num::after{background:rgba(27,58,92,1)}
+.demarche__station--4 .demarche__station-num::after{background:var(--gold)}
+.demarche__station--5 .demarche__station-num::after{background:var(--forest)}
+
+.demarche__station:hover .demarche__station-num,
+.demarche__station.is-active .demarche__station-num{
+  border-color:var(--gold);background:rgba(140,109,63,.1);
+}
+.demarche__station:hover .demarche__station-num-text,
+.demarche__station.is-active .demarche__station-num-text{color:var(--gold)}
+.demarche__station:hover .demarche__station-num::after,
+.demarche__station.is-active .demarche__station-num::after{opacity:1}
+
+/* Nom */
+.demarche__station-name{
+  font-family:var(--f-d);font-size:clamp(17px,1.6vw,22px);font-weight:600;
+  color:rgba(255,255,255,.7);letter-spacing:-.01em;line-height:1.1;
+  margin-bottom:8px;transition:color .25s;
+}
+.demarche__station:hover .demarche__station-name,
+.demarche__station.is-active .demarche__station-name{color:#fff}
+
+/* Question sans réponse — registre DSI */
+.demarche__station-question{
+  font-family:var(--f-d);font-style:italic;
+  font-size:14px;color:rgba(255,255,255,.42);
+  line-height:1.5;margin-bottom:18px;transition:color .25s;
+}
+.demarche__station:hover .demarche__station-question,
+.demarche__station.is-active .demarche__station-question{
+  color:rgba(255,255,255,.62);
+}
+
+/* Séparateur */
+.demarche__station-sep{
+  width:24px;height:1px;background:rgba(255,255,255,.1);
+  margin-bottom:16px;transition:width .35s,background .35s;
+}
+.demarche__station:hover .demarche__station-sep,
+.demarche__station.is-active .demarche__station-sep{
+  width:36px;background:var(--gold);
+}
+
+/* Décision débloquée — le bénéfice business */
+.demarche__station-decision{
+  display:flex;flex-direction:column;gap:4px;margin-bottom:12px;
+}
+.demarche__station-decision-label{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:var(--gold);letter-spacing:.1em;text-transform:uppercase;
+}
+.demarche__station-decision-value{
+  font-size:13px;line-height:1.5;color:rgba(255,255,255,.62);
+  font-weight:500;transition:color .25s;
+}
+.demarche__station:hover .demarche__station-decision-value,
+.demarche__station.is-active .demarche__station-decision-value{
+  color:rgba(255,255,255,.85);
+}
+
+/* Risque éliminé */
+.demarche__station-risque{
+  display:flex;flex-direction:column;gap:4px;margin-top:auto;
+}
+.demarche__station-risque-label{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:rgba(192,57,43,.45);letter-spacing:.1em;text-transform:uppercase;
+}
+.demarche__station-risque-value{
+  font-size:12px;line-height:1.5;color:rgba(255,255,255,.38);
+  transition:color .25s;
+}
+.demarche__station:hover .demarche__station-risque-value,
+.demarche__station.is-active .demarche__station-risque-value{
+  color:rgba(255,255,255,.55);
+}
+
+/* ── PANNEAU DÉTAIL ───────────────────────────────────────── */
+.demarche__detail{
+  position:relative;z-index:1;
+  margin-top:44px;padding:44px 52px;
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:var(--r);
+  display:grid;grid-template-columns:1fr 1fr 1fr;
+  gap:56px;
+  opacity:0;transform:translateY(10px);
+  transition:opacity .4s var(--ease-out),transform .4s var(--ease-out);
+  pointer-events:none;min-height:130px;
+}
+.demarche__detail.is-visible{
+  opacity:1;transform:none;pointer-events:auto;
+}
+.demarche__detail-col{display:flex;flex-direction:column;gap:8px}
+.demarche__detail-col-label{
+  font-family:var(--f-m);font-size:9px;font-weight:500;
+  color:rgba(255,255,255,.25);letter-spacing:.12em;text-transform:uppercase;
+}
+.demarche__detail-col-text{font-size:14px;line-height:1.7;color:rgba(255,255,255,.62)}
+.demarche__detail-col-text strong{color:#fff;font-weight:600}
+/* Colonne risque — fond légèrement rouge */
+.demarche__detail-col--risque .demarche__detail-col-label{color:rgba(192,57,43,.55)}
+.demarche__detail-col--risque .demarche__detail-col-text{color:rgba(255,255,255,.5)}
+/* Colonne bénéfice — fond légèrement vert */
+.demarche__detail-col--benefice .demarche__detail-col-label{color:rgba(15,76,53,.7)}
+.demarche__detail-col--benefice .demarche__detail-col-text{color:rgba(255,255,255,.62)}
+
+/* ── INDICATEUR CLARTÉ ────────────────────────────────────── */
+.demarche__clarity{
+  position:relative;z-index:1;
+  margin-top:48px;
+  display:flex;align-items:center;gap:20px;
+}
+.demarche__clarity-label{
+  font-family:var(--f-m);font-size:10px;
+  color:rgba(255,255,255,.25);letter-spacing:.1em;text-transform:uppercase;
+  flex-shrink:0;
+}
+.demarche__clarity-bar{
+  flex:1;height:3px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden;
+}
+.demarche__clarity-fill{
+  height:100%;width:0%;
+  background:linear-gradient(to right,rgba(74,85,104,.6),var(--navy),var(--gold),var(--forest));
+  border-radius:2px;transition:width 1.8s var(--ease-out);
+}
+.demarche__track.is-revealed .demarche__clarity-fill{width:100%}
+.demarche__clarity-end{
+  font-family:var(--f-m);font-size:10px;
+  color:rgba(15,76,53,.8);letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;
+}
+
+/* ── RESPONSIVE ───────────────────────────────────────────── */
+@media(max-width:1280px){.demarche__station{padding:0 10px}.demarche__station:first-child{padding-left:0}.demarche__station:last-child{padding-right:0}}
+@media(max-width:1024px){.demarche__stations{grid-template-columns:repeat(3,1fr);row-gap:40px}.demarche__line{display:none}.demarche__detail{grid-template-columns:1fr;gap:28px;padding:32px}}
+@media(max-width:768px){.demarche{padding:80px 0 100px}.demarche__stations{grid-template-columns:1fr;gap:0}.demarche__station{padding:24px 0;border-bottom:1px solid rgba(255,255,255,.07);flex-direction:row;gap:20px;align-items:flex-start}.demarche__station:last-child{border-bottom:none}.demarche__station-num{margin-bottom:0;flex-shrink:0}.demarche__detail{grid-template-columns:1fr;gap:20px;padding:24px}.demarche__clarity{flex-direction:column;align-items:flex-start;gap:10px}.demarche__clarity-bar{width:100%}}
+
+/* ═══════════════════════════════════════════════════════════
+   AUTORITÉ
+   ═══════════════════════════════════════════════════════════ */
+.autorite-v2{padding:112px 0;background:var(--bg2);position:relative;overflow:hidden;}
+.autorite-v2::before{content:'"';position:absolute;top:-80px;left:-20px;font-family:var(--f-d);font-size:400px;font-weight:600;color:rgba(27,58,92,.03);line-height:1;pointer-events:none;user-select:none;}
+.autorite-v2__header{text-align:center;margin-bottom:64px;}
+.autorite-v2__title{font-family:var(--f-d);font-size:clamp(24px,2.6vw,38px);font-weight:600;line-height:1.18;letter-spacing:-.02em;color:var(--char);margin-top:14px;margin-bottom:14px;}
+.autorite-v2__sub{font-size:16px;color:var(--steel);line-height:1.65;max-width:500px;margin:0 auto;}
+.autorite-v2__cols{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;}
+.autorite-v2__col{display:flex;flex-direction:column;}
+.autorite-v2__col--pensez{background:var(--bg)}
+.autorite-v2__col--besoin{background:rgba(27,58,92,.02)}
+.autorite-v2__col-head{padding:16px 28px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;}
+.autorite-v2__col--pensez .autorite-v2__col-head{background:var(--bg2)}
+.autorite-v2__col--besoin .autorite-v2__col-head{background:rgba(27,58,92,.05)}
+.autorite-v2__dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
+.autorite-v2__col--pensez .autorite-v2__dot{background:var(--faint)}
+.autorite-v2__col--besoin .autorite-v2__dot{background:var(--navy)}
+.autorite-v2__col-lbl{font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;}
+.autorite-v2__col--pensez .autorite-v2__col-lbl{color:var(--steel)}
+.autorite-v2__col--besoin .autorite-v2__col-lbl{color:var(--navy)}
+.autorite-v2__items{display:flex;flex-direction:column;flex:1;}
+.autorite-v2__item{padding:20px 28px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:5px;transition:background .2s;}
+.autorite-v2__item:last-child{border-bottom:none}
+.autorite-v2__col--pensez .autorite-v2__item:hover{background:rgba(0,0,0,.02)}
+.autorite-v2__col--besoin .autorite-v2__item:hover{background:rgba(27,58,92,.04)}
+.autorite-v2__item-lbl{font-family:var(--f-m);font-size:9px;font-weight:500;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;}
+.autorite-v2__col--besoin .autorite-v2__item-lbl{color:rgba(27,58,92,.5)}
+.autorite-v2__item-title{font-family:var(--f-d);font-size:clamp(14px,1.3vw,17px);font-weight:600;line-height:1.25;letter-spacing:-.01em;color:var(--char);}
+.autorite-v2__col--besoin .autorite-v2__item-title{color:var(--navy)}
+.autorite-v2__item-detail{font-size:13px;color:var(--steel);line-height:1.6;}
+@media(max-width:1024px){.autorite-v2__cols{grid-template-columns:1fr}}
+@media(max-width:768px){.autorite-v2{padding:80px 0}.autorite-v2__col-head,.autorite-v2__item{padding-left:20px;padding-right:20px}}
+
+/* ═══════════════════════════════════════════════════════════
+   FONDATEUR REDESIGNÉ
+   ═══════════════════════════════════════════════════════════ */
+.fondateur-v2{padding:112px 0;background:var(--bg);position:relative;}
+.fondateur-v2__layout{display:grid;grid-template-columns:340px 1fr;gap:80px;align-items:start;}
+.fondateur-v2__left{position:sticky;top:100px}
+.fondateur-v2__role{font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:18px;}
+.fondateur-v2__name{font-family:var(--f-d);font-size:clamp(26px,2.6vw,36px);font-weight:600;line-height:1.1;letter-spacing:-.02em;color:var(--char);margin-bottom:22px;}
+.fondateur-v2__bridge{font-size:15px;line-height:1.6;color:var(--steel);margin-bottom:24px;max-width:440px;}
+.fondateur-v2__conviction{font-family:var(--f-d);font-size:clamp(16px,1.6vw,20px);font-style:italic;font-weight:400;line-height:1.45;color:var(--steel);margin-bottom:28px;border-left:3px solid var(--gold);padding-left:18px;}
+.fondateur-v2__domains{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:28px;}
+.fondateur-v2__domain{font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--steel);background:var(--bg2);border:1px solid var(--line);border-radius:100px;padding:4px 11px;letter-spacing:.03em;}
+.fondateur-v2__cta{font-size:13px;color:var(--steel);display:inline-flex;align-items:center;gap:8px;transition:color .15s,gap .15s;}
+.fondateur-v2__cta:hover{color:var(--char);gap:12px}
+.fondateur-v2__obs{padding:36px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:start;}
+.fondateur-v2__obs:first-child{border-top:1px solid var(--line)}
+.fondateur-v2__obs-num{font-family:var(--f-m);font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.1em;padding-top:3px;}
+.fondateur-v2__obs-body{display:flex;flex-direction:column;gap:10px}
+.fondateur-v2__obs-titre{font-family:var(--f-d);font-size:clamp(16px,1.5vw,20px);font-weight:600;line-height:1.25;letter-spacing:-.01em;color:var(--char);}
+.fondateur-v2__obs-detail{font-size:14px;line-height:1.72;color:var(--steel);}
+.fondateur-v2__obs-tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--gold);letter-spacing:.07em;text-transform:uppercase;margin-top:2px;}
+.fondateur-v2__sm{margin-top:56px;padding:44px;background:var(--dark);border-radius:var(--r);position:relative;overflow:hidden;}
+.fondateur-v2__sm::before{content:'';position:absolute;top:-60px;right:-60px;width:280px;height:280px;background:radial-gradient(circle,rgba(140,109,63,.08) 0%,transparent 65%);pointer-events:none;}
+.fondateur-v2__sm-text{font-family:var(--f-d);font-size:clamp(19px,2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-.02em;color:#fff;max-width:660px;margin-bottom:12px;position:relative;z-index:1;}
+.fondateur-v2__sm-text em{font-style:italic;font-weight:400;color:rgba(255,255,255,.55);}
+.fondateur-v2__sm-note{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.25);letter-spacing:.08em;text-transform:uppercase;position:relative;z-index:1;}
+
+@media(max-width:1024px){.fondateur-v2__layout{grid-template-columns:1fr;gap:48px}.fondateur-v2__left{position:static}.fondateur-v2__sm{padding:32px}}
+@media(max-width:768px){.fondateur-v2{padding:80px 0}.fondateur-v2__obs{grid-template-columns:1fr}.fondateur-v2__obs-num{display:none}}
+
+/* ── CORRECTIFS MOBILE (fin de feuille : priorité maximale) ── */
+@media(max-width:768px){
+  /* Stations démarche : grille 2 colonnes (numéro + contenu) au lieu d'une rangée qui déborde */
+  .demarche__station{
+    display:grid;grid-template-columns:auto minmax(0,1fr);
+    column-gap:16px;row-gap:8px;align-items:start;
+  }
+  .demarche__station-num{
+    grid-column:1;grid-row:1 / -1;
+    width:52px;height:52px;margin-bottom:0;align-self:start;
+  }
+  .demarche__station-num-text{font-size:11px}
+  .demarche__station > *:not(.demarche__station-num){grid-column:2;min-width:0}
+  .demarche__station-question{margin-bottom:4px}
+  .demarche__station-sep{display:none}
+
+  /* Tableau comparatif : en-têtes masqués, chaque cellule porte son propre libellé */
+  .diff-table__head{display:none}
+  .diff-cell{padding:22px 20px}
+  .diff-cell--sans{background:#FEF2F2}
+  .diff-cell--avec{background:rgba(15,76,53,.05)}
+  .diff-cell--sans::before,.diff-cell--avec::before{
+    display:block;font-family:var(--f-m);font-size:9px;font-weight:500;
+    letter-spacing:.1em;text-transform:uppercase;
+    margin-bottom:14px;padding-bottom:10px;
+  }
+  .diff-cell--sans::before{
+    content:"Sans structuration préalable";
+    color:#B91C1C;border-bottom:1px solid rgba(185,28,28,.18);
+  }
+  .diff-cell--avec::before{
+    content:"Avec l'approche AYTIS";
+    color:var(--forest);border-bottom:1px solid rgba(15,76,53,.18);
+  }
+
+  /* Espacements verticaux resserrés entre sections */
+  .cas-section{padding:64px 0}
+  .fondateur-v2{padding:64px 0}
+  .cas-header{margin-bottom:48px}
+
+  /* Rythme vertical harmonisé : toutes les grandes rubriques au même pas */
+  .contrepoint,
+  .ctx-section,
+  .diff-section,
+  .autorite-v2,
+  .cas-section,
+  .fondateur-v2{padding:44px 0}
+  .mv-section{padding:48px 0 44px}
+  .demarche{padding:48px 0 56px}
+  .cta-final{padding:56px 0}
+  /* Conteneur interne du constat : marges desktop non réduites jusqu'ici */
+  .constat__inner{padding:48px 0 48px}
+
+  /* Axe de clarté : les deux libellés sur une même ligne, barre pleine largeur en dessous */
+  .demarche__clarity{
+    display:grid;
+    grid-template-columns:1fr auto;
+    grid-template-areas:"start end" "bar bar";
+    align-items:center;column-gap:14px;row-gap:12px;
+    margin-top:40px;
+  }
+  .demarche__clarity-label{grid-area:start}
+  .demarche__clarity-end{
+    grid-area:end;text-align:right;
+    color:rgba(110,231,183,.75);
+  }
+  .demarche__clarity-bar{
+    grid-area:bar;width:100%;height:4px;
+    background:rgba(255,255,255,.13);
+  }
+}
+
+
+/* ── TYPOGRAPHIE MOBILE — confort de lecture et qualité du bord droit ── */
+@media(max-width:768px){
+
+  /* Paragraphes et listes : césure française douce + fin de paragraphe équilibrée.
+     hyphenate-limit-chars évite de couper les mots courts (mot ≥ 8 lettres,
+     minimum 4 caractères avant et après le tiret). */
+  p, li, blockquote, dd{
+    -webkit-hyphens:auto; -ms-hyphens:auto; hyphens:auto;
+    hyphenate-limit-chars:8 4 4;
+    text-wrap:pretty;
+    overflow-wrap:break-word;
+  }
+
+  /* Titres : répartition équilibrée des lignes, jamais de césure.
+     Un titre sur 3 lignes se découpe harmonieusement au lieu de laisser
+     un mot seul sur la dernière ligne. */
+  h1, h2, h3, h4,
+  .hero__hl, .cas-dossier__titre, .fondateur-v2__obs-titre,
+  .exp-panel__title, .constat__title, .cas-header__title{
+    text-wrap:balance;
+    -webkit-hyphens:none; hyphens:none;
+  }
+
+  /* Libellés techniques en capitales : ni césure ni équilibrage */
+  .overline, [class*="__label"], [class*="__overline"],
+  [class*="__phase"], [class*="__tag"], [class*="-lbl"]{
+    -webkit-hyphens:none; hyphens:none; text-wrap:wrap;
+  }
+}
+
+/* ── INTERLIGNE MOBILE — confort de lecture ── */
+@media(max-width:768px){
+  /* Texte courant et chapôs : plus d'air pour la lecture mobile */
+  .constat__q{line-height:1.6}
+  .diff-stat__label{line-height:1.7}
+  .cas-dossier__situation{line-height:1.65}
+  .autorite__item-text{line-height:1.6}
+  .fondateur__conviction,.fondateur-v2__conviction{line-height:1.65}
+  .fondateur-v2__bridge{line-height:1.7}
+  .contrepoint__sub{line-height:1.68}
+  .mv-output__title{line-height:1.4}
+  /* Titres : aération modérée, les lignes restent solidaires */
+  .ctx-title{line-height:1.32}
+  .constat__title{line-height:1.24}
+  .mv-header__title{line-height:1.16}
+  .mv-step__name{line-height:1.3}
+  .diff-intro__claim,.cas-header__title{line-height:1.22}
+  .autorite__title,.autorite-v2__title{line-height:1.28}
+  .fondateur__name,.fondateur-v2__name{line-height:1.18}
+  .fondateur__obs-titre,.fondateur-v2__obs-titre{line-height:1.38}
+  .fondateur__sm-text,.fondateur-v2__sm-text{line-height:1.32}
+  .cta-title{line-height:1.26}
+  .contrepoint__phrase{line-height:1.35}
+  .demarche__title{line-height:1.18}
+  .demarche__station-name{line-height:1.25}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   COUCHE SIGNATURE — animations, 3D, réactivité au curseur
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. Barre de progression de lecture */
+.wow-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:9998;
+  background:linear-gradient(90deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:width .1s linear;pointer-events:none}
+
+/* 2. Cartes en relief : inclinaison 3D suivant le curseur */
+.wow-tilt{transform-style:preserve-3d;will-change:transform;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.wow-tilt-inner{transform:translateZ(28px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wow-tilt.is-tilting{transition:transform .08s linear}
+
+
+/* 4. Projecteur d'ambiance sur les sections sombres */
+.wow-spot::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--sx,50%) var(--sy,50%),
+    rgba(140,109,63,.10) 0%,transparent 62%);
+  opacity:0;transition:opacity .5s}
+.wow-spot:hover::before{opacity:1}
+
+/* 5. Apparition au défilement : flou + montée */
+[data-r]{opacity:0;filter:blur(10px);transform:translateY(30px);
+  transition:opacity .85s cubic-bezier(.2,.8,.2,1),filter .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+[data-r].on{opacity:1;filter:blur(0);transform:none}
+
+/* 6. Compteurs : léger effet de calage à l'arrivée */
+.wow-counted{animation:wowPop .5s cubic-bezier(.2,1.4,.3,1)}
+@keyframes wowPop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+/* 7. Fil conducteur du parcours qui se dessine au défilement */
+.wow-spine{position:absolute;left:0;top:0;width:2px;height:100%;
+  background:rgba(255,255,255,.06);z-index:1;pointer-events:none}
+.wow-spine__fill{position:absolute;top:0;left:0;width:100%;height:0;
+  background:linear-gradient(180deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:height .15s linear;box-shadow:0 0 10px rgba(140,109,63,.5)}
+
+/* 8. Boutons magnétiques */
+
+@media(prefers-reduced-motion:reduce){
+  .wow-progress,.wow-spine{display:none}
+  .wow-tilt,.wow-tilt-inner{transform:none!important;transition:none!important}
+  [data-r]{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  .wow-counted{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="nav" data-component="Navigation" role="banner">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="approche.html"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="expertises.html"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="cas-clients.html" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="fondateur.html"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="contact.html"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="contact.html#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="approche.html"    class="nav__mobile-link">Approche</a>
+    <a href="expertises.html"  class="nav__mobile-link">Expertises</a>
+    <a href="cas-clients.html" class="nav__mobile-link">Cas clients</a>
+    <a href="fondateur.html"   class="nav__mobile-link">Fondateur</a>
+    <a href="contact.html"     class="nav__mobile-link">Contact</a>
+    <a href="contact.html#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ══════════════════════════════════════════════════════════
+     S1 — HERO
+     Décision : version 2 lignes conservée.
+     Raison : pivot court = impact maximum.
+     "Ils échouent bien avant." — 4 mots. Incontestable.
+════════════════════════════════════════════════════════════ -->
+<main id="main-content">
+<section class="hero" data-component="Hero" aria-label="Introduction AYTIS">
+  <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+  <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+  <div class="hero__orb hero__orb--3" aria-hidden="true"></div>
+  <div class="hero__rule" aria-hidden="true"></div>
+
+  <div class="hero__body">
+    <div class="hero__badge" aria-hidden="true">
+      <span class="hero__badge-dot"></span>
+      <span class="hero__badge-text">Cabinet de structuration IT · Yassine BOURRI</span>
+    </div>
+    <h1 class="hero__hl">
+      <span class="hero__l1">Les projets échouent rarement à cause de la technologie.</span>
+      <span class="hero__l2">Ils échouent bien avant.<span class="hero__cursor" aria-hidden="true"></span></span>
+    </h1>
+    <p class="hero__sub">
+      AYTIS aide les organisations à comprendre, structurer et concevoir des solutions réellement exploitables.
+    </p>
+    <div class="hero__ctas">
+      <a href="contact.html" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="approche.html" class="btn btn--s">Découvrir l'approche</a>
+    </div>
+  </div>
+
+  <div class="hero__metrics" aria-label="Chiffres clés">
+    <div class="hero__metric">
+      <div class="hero__mn">15<span>+</span></div>
+      <div class="hero__ml">ans de projets complexes</div>
+    </div>
+    <div class="hero__metric">
+      <div class="hero__mn">3</div>
+      <div class="hero__ml">étapes · méthode reproductible</div>
+    </div>
+    <div class="hero__metric">
+      <div class="hero__mn">100<span>%</span></div>
+      <div class="hero__ml">règles métier tracées et vérifiables · ODA / CARPA</div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S1b — CONTREPOINT
+     Court · Élégant · Vision positive après le constat du Hero
+     Transition naturelle vers la démarche AYTIS
+════════════════════════════════════════════════════════════ -->
+<section class="contrepoint" data-component="ContrepointSection">
+  <div class="container">
+    <div class="contrepoint__inner" data-r>
+      <span class="contrepoint__eyebrow">Ce qui change tout</span>
+      <p class="contrepoint__phrase">
+        Les organisations qui réussissent ne disposent pas forcément
+        des meilleures technologies.
+      </p>
+      <p class="contrepoint__sub">
+        Elles disposent d'une vision claire, d'une compréhension partagée
+        <em>et d'une trajectoire de réalisation maîtrisée.</em>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S2 — CONTEXTES
+════════════════════════════════════════════════════════════ -->
+<section class="ctx-section" data-component="ContextLines">
+  <div class="container">
+    <div class="ctx-layout">
+      <div class="ctx-left">
+        <span class="overline">Votre situation</span>
+        <h2 class="ctx-title">Reconnaissez-vous votre projet ?</h2>
+        <p class="ctx-sub"><span class="ctx-sub__desktop">Survolez chaque ligne. La Machine s'en souviendra.</span><span class="ctx-sub__mobile">Chaque ligne correspond à une situation projet fréquente.</span></p>
+      </div>
+      <div class="ctx-wrap" role="list" aria-label="Situations d'intervention AYTIS">
+        <div class="ctx-item" role="listitem" data-index="0" data-maps-to="comp"><span class="ctx-tick" aria-hidden="true"></span>Un projet important démarre, mais personne n'est vraiment d'accord sur ce qu'on doit construire.</div>
+        <div class="ctx-item" role="listitem" data-index="1" data-maps-to="comp"><span class="ctx-tick" aria-hidden="true"></span>Vous avez un besoin clair dans la tête, mais vous n'arrivez pas à le faire comprendre à l'IT.</div>
+        <div class="ctx-item" role="listitem" data-index="2" data-maps-to="comp"><span class="ctx-tick" aria-hidden="true"></span>Une refonte est en cours, mais les nouvelles fonctionnalités risquent de reproduire les mêmes problèmes.</div>
+        <div class="ctx-item" role="listitem" data-index="3" data-maps-to="conc"><span class="ctx-tick" aria-hidden="true"></span>Le projet avance, les équipes travaillent, mais les décisions importantes ne se prennent pas au bon moment.</div>
+        <div class="ctx-item" role="listitem" data-index="4" data-maps-to="conc"><span class="ctx-tick" aria-hidden="true"></span>Vous avez les spécifications. Mais vos équipes de développement ne peuvent pas vraiment travailler avec.</div>
+        <div class="ctx-item" role="listitem" data-index="5" data-maps-to="stru"><span class="ctx-tick" aria-hidden="true"></span>Un programme stratégique démarre. Les enjeux sont forts. Vous n'avez pas le droit à l'erreur sur la structuration.</div>
+        <div class="ctx-item" role="listitem" data-index="6" data-maps-to="stru"><span class="ctx-tick" aria-hidden="true"></span>Vos équipes de développement sont compétentes. Mais sans base solide, même les meilleures construisent quelque chose qui ne correspond pas au besoin réel.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S3 — CONSTAT v1.8
+     Fond NS_BLACK — rupture totale avec sections claires
+     4 blocs horizontaux : stat dramatique + voix intérieure DSI
+════════════════════════════════════════════════════════════ -->
+<section class="constat" data-component="ConstatSection">
+  <div class="constat__inner">
+    <div class="container">
+
+      <div class="constat__top">
+        <span class="constat__overtitle">Le constat</span>
+        <h2 class="constat__title" data-r data-d="1">
+          Les difficultés naissent rarement dans le code.
+          <em>Elles naissent bien avant.</em>
+        </h2>
+      </div>
+
+      <div class="constat__blocks">
+
+        <div class="constat__block" data-r data-d="1">
+          <div class="constat__stat" aria-hidden="true">01</div>
+          <p class="constat__q">Tout le monde est d'accord sur le projet. Mais chacun s'en fait une image différente.</p>
+          <p class="constat__consequence">Les attentes implicites ne sont jamais formulées. Le malentendu s'installe en cadrage, se révèle en recette — trop tard pour être corrigé sans coût.</p>
+          <span class="constat__tag">Compréhension incomplète du besoin</span>
+        </div>
+
+        <div class="constat__block" data-r data-d="2">
+          <div class="constat__stat" aria-hidden="true">02</div>
+          <p class="constat__q">Le besoin est clair dans la tête du métier. Mais il ne passe pas vers l'IT.</p>
+          <p class="constat__consequence">Chaque partie prenante imagine une solution différente. Le développement part sur des hypothèses, pas sur des faits vérifiés.</p>
+          <span class="constat__tag">Vision produit insuffisamment définie</span>
+        </div>
+
+        <div class="constat__block" data-r data-d="2">
+          <div class="constat__stat" aria-hidden="true">03</div>
+          <p class="constat__q">Les règles existent. Mais personne ne sait exactement lesquelles ni où elles sont.</p>
+          <p class="constat__consequence">Non documentées, non partagées, non vérifiables — elles vivent dans des mails et des têtes. Et se reproduisent sous forme de bugs.</p>
+          <span class="constat__tag">Règles métier dispersées</span>
+        </div>
+
+        <div class="constat__block" data-r data-d="3">
+          <div class="constat__stat" aria-hidden="true">04</div>
+          <p class="constat__q">Les specs sont rédigées. Mais les développeurs ne peuvent pas vraiment travailler avec.</p>
+          <p class="constat__consequence">Structurées selon la logique de celui qui rédige, pas de celui qui développe. Un document qui informe sans guider.</p>
+          <span class="constat__tag">Structuration inadaptée</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S4 — MACHINE VISIBLE v1.8 POLISH
+     Fond #0A0E1A — rupture perceptuelle avec le Constat noir chaud
+     Nuage grand + lisible (16–22px) → Étapes → Livrables premium
+     Séquence : nuage s'estompe (0.05–0.25s) → traits → livrables (0.9/1.6/2.3s)
+════════════════════════════════════════════════════════════ -->
+<section class="mv-section" data-component="MachineSection">
+  <div class="container">
+
+    <div class="mv-header" data-r>
+      <span class="mv-header__over">La transformation AYTIS</span>
+      <h2 class="mv-header__title">D'un besoin dispersé à une solution exploitable.</h2>
+      <p class="mv-header__sub">Une progression structurée, des livrables directement utilisables par vos équipes.</p>
+    </div>
+
+    <div class="mv-scene"
+         id="mv-scene"
+         role="img"
+         aria-label="Démonstration AYTIS : un besoin flou et dispersé entre à gauche sous forme d'un nuage de mots — cahier des charges, délai, règles métier, alignement — traverse 3 étapes structurées Comprendre, Structurer, Concevoir, et ressort à droite sous forme de livrables exploitables directement utilisables par les équipes.">
+
+      <!-- ── NUAGE DE MOTS — zone entrée ── -->
+      <div class="mv-cloud" aria-hidden="true">
+        <div class="mv-cloud__ring"></div>
+        <div class="mv-cloud__ring-outer"></div>
+        <div class="mv-cloud__words" id="mv-cloud-words">
+          <span class="mv-word mv-word--1">cahier des charges</span>
+          <span class="mv-word mv-word--2">délai</span>
+          <span class="mv-word mv-word--3">mais le besoin</span>
+          <span class="mv-word mv-word--4">budget</span>
+          <span class="mv-word mv-word--5">qui décide ?</span>
+          <span class="mv-word mv-word--6">sprint 1</span>
+          <span class="mv-word mv-word--7">refonte</span>
+          <span class="mv-word mv-word--8">DSI</span>
+          <span class="mv-word mv-word--9">alignement</span>
+          <span class="mv-word mv-word--10">tickets</span>
+          <span class="mv-word mv-word--11">règles métier</span>
+          <span class="mv-word mv-word--12">specs ?</span>
+        </div>
+        <span class="mv-cloud__label">Votre besoin</span>
+      </div>
+
+      <!-- Connecteur 1 -->
+      <div class="mv-connector" aria-hidden="true">
+        <svg viewBox="0 0 72 2" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:2px;overflow:visible">
+          <line class="mv-connector__track" x1="0" y1="1" x2="72" y2="1"/>
+          <line class="mv-connector__beam" x1="0" y1="1" x2="72" y2="1"
+                stroke-dasharray="72" stroke-dashoffset="72"/>
+        </svg>
+      </div>
+
+      <!-- ── ÉTAPES AYTIS ── -->
+      <div class="mv-steps">
+
+        <div class="mv-step mv-step--comp" data-station="comp" tabindex="0"
+             aria-label="Étape Comprendre : ateliers, usages, irritants">
+          <div class="mv-step--fill"></div>
+          <span class="mv-step__seq">Étape 01</span>
+          <div class="mv-step__name">Comprendre</div>
+          <div class="mv-step__acts">Ateliers · Usages · Irritants</div>
+          <div class="mv-step__memory" aria-live="polite"></div>
+        </div>
+
+        <div class="mv-step mv-step--stru" data-station="stru" tabindex="0"
+             aria-label="Étape Structurer : story map, vision, priorisation">
+          <div class="mv-step--fill"></div>
+          <span class="mv-step__seq">Étape 02</span>
+          <div class="mv-step__name">Structurer</div>
+          <div class="mv-step__acts">Story Map · Vision · Prio</div>
+          <div class="mv-step__memory" aria-live="polite"></div>
+        </div>
+
+        <div class="mv-step mv-step--conc" data-station="conc" tabindex="0"
+             aria-label="Étape Concevoir : specs, maquettes, règles">
+          <div class="mv-step--fill"></div>
+          <span class="mv-step__seq">Étape 03</span>
+          <div class="mv-step__name">Concevoir</div>
+          <div class="mv-step__acts">Specs · Maquettes · Règles</div>
+          <div class="mv-step__memory" aria-live="polite"></div>
+        </div>
+
+      </div>
+
+      <!-- Connecteur 2 avec flèche -->
+      <div class="mv-connector" aria-hidden="true">
+        <svg viewBox="0 0 72 2" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:2px;overflow:visible">
+          <line class="mv-connector__track" x1="0" y1="1" x2="64" y2="1"/>
+          <line class="mv-connector__beam" x1="0" y1="1" x2="64" y2="1"
+                stroke-dasharray="72" stroke-dashoffset="72"/>
+          <polygon points="64,-5 73,1 64,7" fill="rgba(140,109,63,0.55)"/>
+        </svg>
+      </div>
+
+      <!-- ── LIVRABLES — récompense visuelle ── -->
+      <div class="mv-outputs-wrap">
+        <div class="mv-outputs">
+
+          <div class="mv-output mv-output--comp">
+            <div class="mv-output__tag">
+              <div class="mv-output__dot"></div>Comprendre
+            </div>
+            <div class="mv-output__title">Parcours utilisateurs documentés</div>
+            <div class="mv-output__items">
+              <div class="mv-output__item">
+                <div class="mv-output__check">
+                  <svg viewBox="0 0 6 5" fill="none" width="8" height="7">
+                    <path d="M1 2.5L2.5 4L5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                Frictions identifiées et priorisées
+              </div>
+              <div class="mv-output__item">
+                <div class="mv-output__check">
+                  <svg viewBox="0 0 6 5" fill="none" width="8" height="7">
+                    <path d="M1 2.5L2.5 4L5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                Règles métier sourcées et validées
+              </div>
+            </div>
+          </div>
+
+          <div class="mv-output mv-output--stru">
+            <div class="mv-output__tag">
+              <div class="mv-output__dot"></div>Structurer
+            </div>
+            <div class="mv-output__title">Story Map & backlog priorisé</div>
+            <div class="mv-output__items">
+              <div class="mv-output__item">
+                <div class="mv-output__check">
+                  <svg viewBox="0 0 6 5" fill="none" width="8" height="7">
+                    <path d="M1 2.5L2.5 4L5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                Architecture fonctionnelle validée
+              </div>
+              <div class="mv-output__item">
+                <div class="mv-output__check">
+                  <svg viewBox="0 0 6 5" fill="none" width="8" height="7">
+                    <path d="M1 2.5L2.5 4L5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                Décisions tracées, scope défini
+              </div>
+            </div>
+          </div>
+
+          <div class="mv-output mv-output--conc">
+            <div class="mv-output__tag">
+              <div class="mv-output__dot"></div>Concevoir
+            </div>
+            <div class="mv-output__title">User Stories enterprise grade</div>
+            <div class="mv-output__items">
+              <div class="mv-output__item">
+                <div class="mv-output__check">
+                  <svg viewBox="0 0 6 5" fill="none" width="8" height="7">
+                    <path d="M1 2.5L2.5 4L5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                Critères d'acceptation vérifiables
+              </div>
+              <div class="mv-output__item">
+                <div class="mv-output__check">
+                  <svg viewBox="0 0 6 5" fill="none" width="8" height="7">
+                    <path d="M1 2.5L2.5 4L5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                Non-ambigu, exploitable dès sprint 1
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="mv-badge">✓ &nbsp; Exploitable dès le premier sprint de développement</div>
+        <div class="mv-outputs__label">Solution structurée</div>
+      </div>
+
+    </div><!-- /mv-scene -->
+
+    <button class="mv-replay" id="mv-replay" aria-label="Rejouer la démonstration">
+      <svg width="13" height="13" fill="none" viewBox="0 0 13 13" aria-hidden="true">
+        <path d="M1 6.5a5.5 5.5 0 1 0 1.4-3.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M1 3v3.5h3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Rejouer la démonstration
+    </button>
+
+    <div class="mv-ia" data-r data-d="3">
+      Qualité · Cohérence · Traçabilité · Exploitabilité — approche augmentée par l'intelligence artificielle
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S4b — DÉMARCHE v2 — Questions → Décisions → Risques éliminés
+     Chaque étape = une question résolue + une décision débloquée
+     + un risque éliminé + un bénéfice business concret
+════════════════════════════════════════════════════════════ -->
+<section class="demarche" data-component="DemarcheSection">
+  <div class="container">
+
+    <div class="demarche__header" data-r>
+      <span class="demarche__over">Comment AYTIS travaille</span>
+      <h2 class="demarche__title">Une démarche qui transforme progressivement le besoin.</h2>
+      <p class="demarche__sub">À chaque étape, une zone d'incertitude disparaît. Une décision devient possible. Un risque est éliminé.</p>
+    </div>
+
+    <div class="demarche__track" id="demarche-track" data-r data-d="1">
+
+      <div class="demarche__line" aria-hidden="true">
+        <div class="demarche__line-fill" id="demarche-line"></div>
+      </div>
+
+      <div class="demarche__stations">
+
+        <!-- Station 01 — Vision -->
+        <div class="demarche__station demarche__station--1 is-active"
+             data-station="1" tabindex="0"
+             aria-label="Station 01 : Vision — Que cherchons-nous réellement à résoudre ?">
+          <div class="demarche__station-num">
+            <span class="demarche__station-num-text">01</span>
+          </div>
+          <div class="demarche__station-name">Vision</div>
+          <p class="demarche__station-question">Que cherchons-nous réellement à résoudre ?</p>
+          <div class="demarche__station-sep"></div>
+          <div class="demarche__station-decision">
+            <span class="demarche__station-decision-label">Livrable</span>
+            <p class="demarche__station-decision-value">Vision produit</p>
+          </div>
+          <div class="demarche__station-risque">
+            <span class="demarche__station-risque-label">Risque éliminé</span>
+            <p class="demarche__station-risque-value">Construire la mauvaise chose parfaitement.</p>
+          </div>
+        </div>
+
+        <!-- Station 02 — Utilisateurs -->
+        <div class="demarche__station demarche__station--2"
+             data-station="2" tabindex="0"
+             aria-label="Station 02 : Utilisateurs — Pour qui construisons-nous ?">
+          <div class="demarche__station-num">
+            <span class="demarche__station-num-text">02</span>
+          </div>
+          <div class="demarche__station-name">Utilisateurs</div>
+          <p class="demarche__station-question">Pour qui construisons-nous ?</p>
+          <div class="demarche__station-sep"></div>
+          <div class="demarche__station-decision">
+            <span class="demarche__station-decision-label">Livrable</span>
+            <p class="demarche__station-decision-value">Personas</p>
+          </div>
+          <div class="demarche__station-risque">
+            <span class="demarche__station-risque-label">Risque éliminé</span>
+            <p class="demarche__station-risque-value">Fonctionnalités développées sans valeur terrain.</p>
+          </div>
+        </div>
+
+        <!-- Station 03 — Parcours -->
+        <div class="demarche__station demarche__station--3"
+             data-station="3" tabindex="0"
+             aria-label="Station 03 : Parcours — Comment les utilisateurs travaillent-ils réellement ?">
+          <div class="demarche__station-num">
+            <span class="demarche__station-num-text">03</span>
+          </div>
+          <div class="demarche__station-name">Parcours</div>
+          <p class="demarche__station-question">Comment travaillent-ils réellement ?</p>
+          <div class="demarche__station-sep"></div>
+          <div class="demarche__station-decision">
+            <span class="demarche__station-decision-label">Livrable</span>
+            <p class="demarche__station-decision-value">Parcours utilisateurs</p>
+          </div>
+          <div class="demarche__station-risque">
+            <span class="demarche__station-risque-label">Risque éliminé</span>
+            <p class="demarche__station-risque-value">Retours arrière coûteux en recette ou en production.</p>
+          </div>
+        </div>
+
+        <!-- Station 04 — Structuration -->
+        <div class="demarche__station demarche__station--4"
+             data-station="4" tabindex="0"
+             aria-label="Station 04 : Structuration — Comment organiser le futur produit ?">
+          <div class="demarche__station-num">
+            <span class="demarche__station-num-text">04</span>
+          </div>
+          <div class="demarche__station-name">Structuration</div>
+          <p class="demarche__station-question">Comment organiser le futur produit ?</p>
+          <div class="demarche__station-sep"></div>
+          <div class="demarche__station-decision">
+            <span class="demarche__station-decision-label">Livrable</span>
+            <p class="demarche__station-decision-value">Story Mapping</p>
+          </div>
+          <div class="demarche__station-risque">
+            <span class="demarche__station-risque-label">Risque éliminé</span>
+            <p class="demarche__station-risque-value">Décisions de périmètre prises sous pression, sans référentiel.</p>
+          </div>
+        </div>
+
+        <!-- Station 05 — Exécution -->
+        <div class="demarche__station demarche__station--5"
+             data-station="5" tabindex="0"
+             aria-label="Station 05 : Exécution — Que doivent construire les équipes ?">
+          <div class="demarche__station-num">
+            <span class="demarche__station-num-text">05</span>
+          </div>
+          <div class="demarche__station-name">Exécution</div>
+          <p class="demarche__station-question">Que doivent construire les équipes ?</p>
+          <div class="demarche__station-sep"></div>
+          <div class="demarche__station-decision">
+            <span class="demarche__station-decision-label">Livrable</span>
+            <p class="demarche__station-decision-value">Backlog priorisé</p>
+          </div>
+          <div class="demarche__station-risque">
+            <span class="demarche__station-risque-label">Risque éliminé</span>
+            <p class="demarche__station-risque-value">Rework coûteux et relivraisons évitables.</p>
+          </div>
+        </div>
+
+      </div><!-- /stations -->
+
+      <!-- Panneau de détail interactif -->
+      <div class="demarche__detail" id="demarche-detail" aria-live="polite"></div>
+
+      <!-- Indicateur de clarté -->
+      <div class="demarche__clarity" aria-label="Progression de la clarté">
+        <span class="demarche__clarity-label">Incertitude</span>
+        <div class="demarche__clarity-bar">
+          <div class="demarche__clarity-fill" id="demarche-clarity"></div>
+        </div>
+        <span class="demarche__clarity-end">Backlog exploitable</span>
+      </div>
+
+    </div><!-- /track -->
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S5 — CE QUI REND L'APPROCHE DIFFÉRENTE
+     Comparaison documentaire 2 colonnes : Sans / Avec
+     HTML corrigé — structure diff-table avec 2 colonnes réelles
+════════════════════════════════════════════════════════════ -->
+<section class="diff-section" data-component="DiffSection">
+  <div class="container">
+
+    <div class="diff-intro" data-r>
+      <span class="overline">Pourquoi AYTIS</span>
+      <h2 class="diff-intro__claim">
+        Ce qui échoue dans un projet
+        <em>n'est presque jamais ce qu'on pensait.</em>
+      </h2>
+      <p class="diff-intro__body">Les difficultés ne viennent pas du développement. Elles viennent de ce qui n'a pas été compris, formalisé ou décidé au bon moment — bien avant le premier sprint.</p>
+    </div>
+
+    <!-- Tableau comparatif — 2 vraies colonnes parallèles -->
+    <div class="diff-table" data-r data-d="1" role="table" aria-label="Comparaison sans et avec structuration AYTIS">
+
+      <!-- En-têtes -->
+      <div class="diff-table__head" role="row">
+        <div class="diff-col-head diff-col-head--sans" role="columnheader">
+          <div class="diff-col-dot diff-col-dot--sans"></div>
+          <span class="diff-col-lbl diff-col-lbl--sans">Sans structuration préalable</span>
+        </div>
+        <div class="diff-col-head diff-col-head--avec" role="columnheader">
+          <div class="diff-col-dot diff-col-dot--avec"></div>
+          <span class="diff-col-lbl diff-col-lbl--avec">Avec l'approche AYTIS</span>
+        </div>
+      </div>
+
+      <!-- Corps du tableau -->
+      <div class="diff-table__body">
+
+        <!-- Ligne 1 — Cadrage -->
+        <div class="diff-row" role="row">
+          <div class="diff-cell diff-cell--sans" role="cell">
+            <span class="diff-cell__phase">Phase cadrage</span>
+            <p class="diff-cell__text">Le besoin est présenté lors d'une réunion. <em>Chacun repart avec sa propre interprétation.</em> Aucun document ne formalise ce qui a été décidé.</p>
+          </div>
+          <div class="diff-cell diff-cell--avec" role="cell">
+            <span class="diff-cell__phase">Phase cadrage</span>
+            <p class="diff-cell__text">Un atelier structuré produit une expression de besoin validée. <em>Chaque partie prenante signe le même document.</em> La base est commune.</p>
+          </div>
+        </div>
+
+        <!-- Ligne 2 — Spécification -->
+        <div class="diff-row" role="row">
+          <div class="diff-cell diff-cell--sans" role="cell">
+            <span class="diff-cell__phase">Phase spécification</span>
+            <p class="diff-cell__text">Les spécifications sont rédigées à distance du terrain. <em>Les règles métier implicites ne sont jamais documentées.</em> L'équipe de développement interprétera.</p>
+            <span class="diff-cell__badge diff-cell__badge--bad">Risque : relivraison</span>
+          </div>
+          <div class="diff-cell diff-cell--avec" role="cell">
+            <span class="diff-cell__phase">Phase spécification</span>
+            <p class="diff-cell__text">Les règles métier sont toutes sourcées, tracées, vérifiables. <em>Les User Stories sont non-ambiguës.</em> L'équipe de développement travaille du premier jour.</p>
+            <span class="diff-cell__badge diff-cell__badge--good">Résultat : exploitable sprint 1</span>
+          </div>
+        </div>
+
+        <!-- Ligne 3 — Décision -->
+        <div class="diff-row" role="row">
+          <div class="diff-cell diff-cell--sans" role="cell">
+            <span class="diff-cell__phase">Phase décision</span>
+            <p class="diff-cell__text">Les décisions critiques se prennent <em>sous pression, tard dans le projet,</em> sans traçabilité. Impossible de justifier un choix 6 mois après.</p>
+          </div>
+          <div class="diff-cell diff-cell--avec" role="cell">
+            <span class="diff-cell__phase">Phase décision</span>
+            <p class="diff-cell__text">Chaque décision est documentée au moment où elle est prise. <em>La traçabilité est un livrable,</em> pas une contrainte administrative.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Stat de validation -->
+    <div class="diff-stat" data-r data-d="2">
+      <div class="diff-stat__num">3×</div>
+      <div class="diff-stat__label">moins de révisions en recette quand le besoin est formalisé avant le premier sprint de développement</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S7 — AUTORITÉ
+════════════════════════════════════════════════════════════ -->
+<section class="autorite-v2" data-component="AutoriteSection">
+  <div class="container">
+    <div class="autorite-v2__header" data-r>
+      <span class="overline">La différence AYTIS</span>
+      <h2 class="autorite-v2__title">Ce que les organisations demandent — et ce dont leurs projets ont réellement besoin.</h2>
+      <p class="autorite-v2__sub">L'écart entre les deux est précisément là où les projets perdent du temps, du budget et de la clarté.</p>
+    </div>
+    <div class="autorite-v2__cols" data-r data-d="1">
+      <div class="autorite-v2__col autorite-v2__col--pensez">
+        <div class="autorite-v2__col-head"><div class="autorite-v2__dot"></div><span class="autorite-v2__col-lbl">Ce qui est souvent demandé</span></div>
+        <div class="autorite-v2__items">
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Ce qui est demandé</span><p class="autorite-v2__item-title">Des spécifications rédigées</p><p class="autorite-v2__item-detail">Un document décrivant les fonctionnalités à développer.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Ce qui est demandé</span><p class="autorite-v2__item-title">Un cahier des charges</p><p class="autorite-v2__item-detail">Un cadrage formel pour lancer les appels d'offres ou les sprints.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Ce qui est demandé</span><p class="autorite-v2__item-title">Une assistance à maîtrise d'ouvrage</p><p class="autorite-v2__item-detail">Un intermédiaire entre le métier et la technique.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Ce qui est demandé</span><p class="autorite-v2__item-title">Un accompagnement de projet</p><p class="autorite-v2__item-detail">Une présence rassurante dans les comités de pilotage.</p></div>
+        </div>
+      </div>
+      <div class="autorite-v2__col autorite-v2__col--besoin">
+        <div class="autorite-v2__col-head"><div class="autorite-v2__dot"></div><span class="autorite-v2__col-lbl">Ce dont vous avez réellement besoin</span></div>
+        <div class="autorite-v2__items">
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Une compréhension vérifiée du besoin</p><p class="autorite-v2__item-detail">S'assurer que le besoin est correctement formulé et partagé avant de rédiger quoi que ce soit.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Une structure exploitable par les équipes</p><p class="autorite-v2__item-detail">Pas un document à lire — des livrables que l'équipe de développement peut utiliser directement.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Un alignement documenté entre métier et IT</p><p class="autorite-v2__item-detail">Pas une coordination — une construction commune de la même réalité produit.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Des décisions tracées au bon moment</p><p class="autorite-v2__item-detail">Les décisions critiques prises avant le développement — et retrouvables 6 mois après.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S6 — CAS CLIENTS
+     Fond NS_WARM — narration par la situation et la complexité
+     Pas de chiffres comme éléments narratifs principaux
+     Chaque cas : organisation → situation → difficulté réelle → livrable
+════════════════════════════════════════════════════════════ -->
+<section class="cas-section" data-component="CasApercu">
+  <div class="container">
+
+    <div class="cas-header" data-r>
+      <span class="overline">Expériences de terrain</span>
+      <h2 class="cas-header__title">Des projets où l'enjeu de structuration était réel.</h2>
+      <p class="cas-header__sub">Ces cas ne décrivent pas des réussites. Ils documentent des situations où la qualité de la structuration initiale avait des conséquences directes sur le résultat.</p>
+      <a href="cas-clients.html" class="cas-header__link">
+        Lire les cas complets
+        <svg width="12" height="8" fill="none" viewBox="0 0 12 8" aria-hidden="true">
+          <path d="M0 4h8M5 1l3 3-3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="cas-dossiers">
+
+      <!-- Cas 1 — Ordre des Avocats de Paris (ODA / CARPA) -->
+      <article class="cas-dossier" data-r data-d="1">
+        <div class="cas-dossier__org-bar">
+          <div class="cas-dossier__org-dot"></div>
+          <span class="cas-dossier__org-name">Ordre des Avocats de Paris (ODA / CARPA)</span>
+        </div>
+        <div class="cas-dossier__body">
+
+          <p class="cas-dossier__situation">
+            Moderniser de bout en bout le système d'information ODA/CARPA — un front avocat et un back-office gestionnaire — pour dématérialiser et standardiser des démarches encore administratives.
+          </p>
+
+          <div class="cas-dossier__sep"></div>
+
+          <div class="cas-dossier__diff">
+            <span class="cas-dossier__diff-label">La difficulté</span>
+            <p class="cas-dossier__diff-text">Un périmètre métier d'une ampleur rare — front avocat et back-office gestionnaire confondus. Cartographier l'ensemble des processus et parcours existants a exigé une phase de conception et de spécification approfondie, menée au plus près des utilisateurs, pour viser un système d'information moderne et totalement dématérialisé.</p>
+          </div>
+
+          <div class="cas-dossier__livrable">
+            <span class="cas-dossier__livrable-label">Ce qu'AYTIS a produit</span>
+            <p class="cas-dossier__livrable-text">Story Mapping et règles métier formalisées domaine par domaine, User Stories Enterprise Grade avec critères d'acceptation vérifiables — un référentiel unique directement exploitable par les équipes de développement.</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Cas 2 — CIBTP France -->
+      <article class="cas-dossier" data-r data-d="2">
+        <div class="cas-dossier__org-bar">
+          <div class="cas-dossier__org-dot"></div>
+          <span class="cas-dossier__org-name">CIBTP France · Programme national</span>
+        </div>
+        <div class="cas-dossier__body">
+
+          <p class="cas-dossier__situation">
+            Structurer un programme de transformation nationale impliquant des acteurs multiples aux processus divergents, sans bloquer les opérations existantes.
+          </p>
+
+          <div class="cas-dossier__sep"></div>
+
+          <div class="cas-dossier__diff">
+            <span class="cas-dossier__diff-label">La difficulté</span>
+            <p class="cas-dossier__diff-text">Un programme d'envergure nationale, des parties prenantes aux intérêts divergents, des décisions critiques à prendre sans référentiel commun. Chaque arbitrage non-tracé devenait un risque.</p>
+          </div>
+
+          <div class="cas-dossier__livrable">
+            <span class="cas-dossier__livrable-label">Ce que cette expérience a fondé</span>
+            <p class="cas-dossier__livrable-text">Architecture fonctionnelle validée, décisions tracées et justifiées, programme sécurisé avec un référentiel partagé entre toutes les parties prenantes.</p>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Cas 3 — Bouygues Immobilier -->
+      <article class="cas-dossier" data-r data-d="3">
+        <div class="cas-dossier__org-bar">
+          <div class="cas-dossier__org-dot"></div>
+          <span class="cas-dossier__org-name">Bouygues Immobilier · Projets applicatifs</span>
+        </div>
+        <div class="cas-dossier__body">
+
+          <p class="cas-dossier__situation">
+            Produire des spécifications réellement exploitables par des équipes de développement — pas seulement conformes sur le papier.
+          </p>
+
+          <div class="cas-dossier__sep"></div>
+
+          <div class="cas-dossier__diff">
+            <span class="cas-dossier__diff-label">La difficulté</span>
+            <p class="cas-dossier__diff-text">L'écart entre ce que le métier écrit et ce que l'équipe de développement comprend reste invisible jusqu'à la réalisation. Ce sont les équipes techniques qui absorbent l'imprécision.</p>
+          </div>
+
+          <div class="cas-dossier__livrable">
+            <span class="cas-dossier__livrable-label">Ce que cette expérience a fondé</span>
+            <p class="cas-dossier__livrable-text">Livrables calibrés pour les équipes de développement, connaissance des deux côtés du miroir, approche couvrant conception, delivery et retour d'expérience.</p>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S8 — FONDATEUR REDESIGNÉ
+════════════════════════════════════════════════════════════ -->
+<section class="fondateur-v2" data-component="FondateurSection">
+  <div class="container">
+    <div class="fondateur-v2__layout">
+      <div class="fondateur-v2__left" data-r>
+        <span class="fondateur-v2__role">Le fondateur</span>
+        <h2 class="fondateur-v2__name">Yassine BOURRI</h2>
+        <p class="fondateur-v2__bridge">AYTIS est la structure créée par Yassine Bourri pour porter une méthode construite au fil de quinze années de projets de transformation.</p>
+        <blockquote class="fondateur-v2__conviction">« Un projet bien structuré n'est pas un projet sans problèmes. C'est un projet dont les problèmes arrivent au bon moment. »</blockquote>
+        <div class="fondateur-v2__domains">
+          <span class="fondateur-v2__domain">Structuration de projets IT</span>
+          <span class="fondateur-v2__domain">Conception produit</span>
+          <span class="fondateur-v2__domain">Story Mapping</span>
+          <span class="fondateur-v2__domain">Transformation SI</span>
+          <span class="fondateur-v2__domain">Gouvernance de programme</span>
+          <span class="fondateur-v2__domain">Programmes nationaux</span>
+        </div>
+        <a href="fondateur.html" class="fondateur-v2__cta">15 ans de terrain — lire le parcours <svg width="14" height="10" fill="none" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h10M6 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="fondateur-v2__observations" data-r data-d="1">
+        <div class="fondateur-v2__obs">
+          <span class="fondateur-v2__obs-num">01</span>
+          <div class="fondateur-v2__obs-body">
+            <h3 class="fondateur-v2__obs-titre">Les projets ne sont jamais en retard à cause de la technologie. Ils sont en retard parce qu'une décision n'a pas été prise au bon moment.</h3>
+            <p class="fondateur-v2__obs-detail">Après 15 ans sur des programmes de transformation, le même schéma revient. L'équipe de développement attend. Le métier hésite. La décision se prend sous pression, tard, sans traçabilité. Six mois après, plus personne ne se souvient pourquoi ce choix a été fait.</p>
+            <span class="fondateur-v2__obs-tag">→ Traçabilité · Gouvernance IT/Métier</span>
+          </div>
+        </div>
+        <div class="fondateur-v2__obs">
+          <span class="fondateur-v2__obs-num">02</span>
+          <div class="fondateur-v2__obs-body">
+            <h3 class="fondateur-v2__obs-titre">Une spécification parfaitement rédigée sur un besoin mal compris produit le même résultat qu'une spécification mal rédigée.</h3>
+            <p class="fondateur-v2__obs-detail">Le problème n'est jamais la qualité de l'écriture. C'est la qualité de la compréhension en amont. J'ai vu des specs irréprochables produire un système inutilisable — parce que les règles métier implicites n'avaient jamais été extraites. Ce que l'équipe ne voit pas dans le document, elle l'invente.</p>
+            <span class="fondateur-v2__obs-tag">→ Compréhension du besoin · Règles métier</span>
+          </div>
+        </div>
+        <div class="fondateur-v2__obs">
+          <span class="fondateur-v2__obs-num">03</span>
+          <div class="fondateur-v2__obs-body">
+            <h3 class="fondateur-v2__obs-titre">Le moment où un projet se joue est rarement identifié comme tel — même par les équipes qui le traversent.</h3>
+            <p class="fondateur-v2__obs-detail">Dans chaque projet complexe, il y a un moment précis où le cadrage se solidifie ou se fragilise. Ce n'est pas la revue de specs. Ce n'est pas le COPIL. C'est souvent un atelier à mi-cadrage, une décision prise par défaut. Identifier ce moment et le structurer — c'est ce qui distingue un projet qui tient d'un projet qui dérive.</p>
+            <span class="fondateur-v2__obs-tag">→ Cadrage · Vision produit · Alignement</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="fondateur-v2__sm" data-r data-d="2">
+      <p class="fondateur-v2__sm-text">Le développement exécute. <em>La compréhension décide.</em></p>
+      <span class="fondateur-v2__sm-note">La thèse qui structure chaque intervention AYTIS</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S9 — CTA FINAL
+════════════════════════════════════════════════════════════ -->
+<section class="cta-final" data-component="CTAFinal">
+  <div class="container">
+    <h2 class="cta-title" data-r>Votre projet mérite d'être bien structuré.</h2>
+    <p class="cta-sub"    data-r data-d="1">Parlons-en.</p>
+    <div class="cta-btn"  data-r data-d="2"><a href="contact.html" class="btn btn--pd">Parlons de votre projet</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="approche.html" class="footer__link">Approche</a>
+        <a href="expertises.html" class="footer__link">Expertises</a>
+        <a href="cas-clients.html" class="footer__link">Cas clients</a>
+        <a href="fondateur.html" class="footer__link">Fondateur</a>
+        <a href="contact.html" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Paris · interventions selon vos besoins</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="mentions-legales.html" class="footer__link">Mentions légales</a>
+        <a href="politique-confidentialite.html" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+
+<script>
+(function(A){
+  'use strict';
+  A.reveal=function(){
+    var els=document.querySelectorAll('[data-r]');
+    if(!els.length)return;
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target);}});
+    },{threshold:0.08,rootMargin:'0px 0px -24px 0px'});
+    els.forEach(function(el){obs.observe(el);});
+  };
+  A.nav=function(){
+    var burger=document.querySelector('.nav__burger'),menu=document.querySelector('.nav__mobile'),prog=document.querySelector('.nav__progress'),open=false;
+    if(burger&&menu){
+      burger.addEventListener('click',function(){open=!open;burger.setAttribute('aria-expanded',String(open));burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');if(open){menu.hidden=false;document.body.style.overflow='hidden';}else{menu.hidden=true;document.body.style.overflow='';}});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape'&&open){open=false;menu.hidden=true;burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu');document.body.style.overflow='';}});
+      menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){open=false;menu.hidden=true;burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu');document.body.style.overflow='';});});
+    }
+    if(prog){
+      var ORDER=['index','approche','expertises','cas-clients','fondateur','contact'],v=[];
+      try{v=JSON.parse(sessionStorage.getItem('aytis_v')||'[]');}catch(e){}
+      if(v.indexOf('index')===-1)v.push('index');
+      try{sessionStorage.setItem('aytis_v',JSON.stringify(v));}catch(e){}
+      var mx=-1;v.forEach(function(k){var i=ORDER.indexOf(k);if(i>mx)mx=i;});
+      if(mx>=0)prog.style.width=((mx+1)/ORDER.length*100)+'%';
+    }
+  };
+  A.ctx=(function(){
+    var MAP={0:'comp',1:'comp',2:'comp',3:'conc',4:'conc',5:'stru',6:'stru'},hov=null;
+    return{init:function(){document.querySelectorAll('.ctx-item').forEach(function(item){var idx=parseInt(item.getAttribute('data-index'),10);item.addEventListener('mouseenter',function(){hov=MAP[idx]||null;});});},get:function(){return hov;}};
+  })();
+  A.machine=(function(){
+    var scene=null,steps=[],hoverTimer=null,loopTimer=null,obs=null,isVisible=false;
+    var CYCLE_DURATION=8500;
+    function reset(){scene.classList.remove('is-active');steps.forEach(function(s){s.classList.remove('mv-step--lit','mv-step--active');});void scene.offsetWidth;}
+    function play(){
+      if(!scene)return;reset();
+      requestAnimationFrame(function(){
+        scene.classList.add('is-active');
+        [['.mv-step--comp',700],['.mv-step--stru',1300],['.mv-step--conc',1900]].forEach(function(p){
+          setTimeout(function(){var el=scene.querySelector(p[0]);if(el)el.classList.add('mv-step--lit');},p[1]);
+        });
+        var ctx=A.ctx.get();if(ctx){setTimeout(function(){activateStep(ctx);},1100);}
+        if(loopTimer)clearTimeout(loopTimer);
+        loopTimer=setTimeout(function(){if(isVisible)play();},CYCLE_DURATION);
+      });
+    }
+    function activateStep(id){clearSteps();var s=scene&&scene.querySelector('[data-station="'+id+'"]');if(!s)return;s.classList.add('mv-step--active');var lbl=s.querySelector('.mv-step__memory');if(lbl)lbl.textContent='Contexte identifié';if(hoverTimer)clearTimeout(hoverTimer);hoverTimer=setTimeout(clearSteps,4500);}
+    function clearSteps(){steps.forEach(function(s){s.classList.remove('mv-step--active');var lbl=s.querySelector('.mv-step__memory');if(lbl)lbl.textContent='';});}
+    return{init:function(){
+      scene=document.getElementById('mv-scene');if(!scene)return;
+      steps=Array.from(scene.querySelectorAll('[data-station]'));
+      obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){if(!isVisible){isVisible=true;play();}}else{isVisible=false;if(loopTimer){clearTimeout(loopTimer);loopTimer=null;}}});},{threshold:0.15});
+      obs.observe(scene);
+      steps.forEach(function(s){
+        s.addEventListener('mouseenter',function(){if(hoverTimer)clearTimeout(hoverTimer);clearSteps();s.classList.add('mv-step--active');var lbl=s.querySelector('.mv-step__memory');if(lbl)lbl.textContent='Étape active';});
+        s.addEventListener('mouseleave',function(){hoverTimer=setTimeout(clearSteps,700);});
+      });
+    }};
+  })();
+  A.hero=function(){
+    if(window.matchMedia('(max-width:768px)').matches)return;
+    if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+    var orbs=document.querySelectorAll('.hero__orb');if(!orbs.length)return;
+    var tick=false;
+    document.addEventListener('mousemove',function(e){
+      if(tick)return;
+      requestAnimationFrame(function(){var cx=window.innerWidth/2,cy=window.innerHeight/2,dx=(e.clientX-cx)*.006,dy=(e.clientY-cy)*.006;orbs.forEach(function(o,i){var f=(i+1)*.28;o.style.transform='translate('+Math.max(-20,Math.min(20,dx*f))+'px,'+Math.max(-20,Math.min(20,dy*f))+'px)';});tick=false;});
+      tick=true;
+    });
+  };
+
+  /* ── DÉMARCHE — 5 stations interactives ──────────────────── */
+  A.demarche = (function(){
+
+    /* Contenu détaillé de chaque station */
+    var STATIONS = {
+      '1': {
+        col1: { label: 'La question sans réponse', text: 'Chacun porte une vision différente du projet. <strong>Personne ne parle encore du même produit.</strong> Le risque est d\'engager des ressources sur une compréhension incorrecte du besoin réel.' },
+        col2: { label: 'Ce qu\'on construit', text: '<strong>Vision produit partagée</strong> — ateliers avec les décideurs, formulation de l\'objectif réel, identification des contraintes non-négociables.' },
+        col3: { label: 'Ce que ça débloque', text: '<strong>On peut aligner les parties prenantes</strong> sur un seul objectif vérifiable avant d\'engager budget et équipes — moins de décisions contradictoires, sur une base commune dès le départ.', cls: 'demarche__detail-col--benefice' }
+      },
+      '2': {
+        col1: { label: 'La question sans réponse', text: 'Pour qui construit-on, exactement ? <strong>Les fonctionnalités sont définies selon la logique du rédacteur</strong>, pas selon les besoins de l\'utilisateur réel.' },
+        col2: { label: 'Ce qu\'on construit', text: '<strong>Personas et profils d\'usage</strong> — identification des utilisateurs réels, de leurs objectifs et de leurs contextes de travail concrets.' },
+        col3: { label: 'Ce que ça débloque', text: '<strong>On peut prioriser</strong> ce qui apporte de la valeur à ceux qui utiliseront le produit, pas à ceux qui l\'imaginent — chaque développement reste justifié par un besoin terrain réel.', cls: 'demarche__detail-col--benefice' }
+      },
+      '3': {
+        col1: { label: 'La question sans réponse', text: 'Comment les utilisateurs travaillent-ils réellement ? <strong>Les frictions restent invisibles</strong> jusqu\'à la recette — quand il est trop tard pour les corriger sans coût.' },
+        col2: { label: 'Ce qu\'on construit', text: '<strong>Parcours utilisateurs documentés</strong> — cartographie étape par étape des usages réels, avec leurs points de rupture et contournements.' },
+        col3: { label: 'Ce que ça débloque', text: '<strong>On peut prioriser les frictions</strong> avant de définir les fonctionnalités — les irritants sont traités en amont, pas découverts en production.', cls: 'demarche__detail-col--benefice' }
+      },
+      '4': {
+        col1: { label: 'La question sans réponse', text: 'Comment organiser le futur produit ? <strong>Chaque partie prenante imagine une architecture différente.</strong> Le développement commence sur des fondations implicites et contradictoires.' },
+        col2: { label: 'Ce qu\'on construit', text: '<strong>Story Map fonctionnelle</strong> — organisation des fonctionnalités en blocs de valeur, périmètre du MVP défini, vision commune entre métier et IT.' },
+        col3: { label: 'Ce que ça débloque', text: '<strong>On peut arbitrer les priorités</strong> sur une base visible et partagée, pas sous pression — métier et IT partagent la même représentation, les décisions de périmètre deviennent objectives.', cls: 'demarche__detail-col--benefice' }
+      },
+      '5': {
+        col1: { label: 'La question sans réponse', text: 'Que doivent construire les équipes, exactement ? <strong>Les specs sont des documents à interpréter.</strong> L\'équipe décide par défaut. Les résultats divergent des intentions.' },
+        col2: { label: 'Ce qu\'on construit', text: '<strong>Backlog priorisé</strong> — User Stories non-ambiguës, règles métier documentées, critères d\'acceptation vérifiables en recette dès la rédaction.' },
+        col3: { label: 'Ce que ça débloque', text: '<strong>On peut démarrer le développement</strong> sans interprétation ni ambiguïté dès le premier sprint — moins de questions en cours de route, recette prévisible.', cls: 'demarche__detail-col--benefice' }
+      }
+    };
+
+    /* Niveaux de clarté par station (0–100%) */
+    var CLARITY = { '1': '20%', '2': '40%', '3': '58%', '4': '76%', '5': '100%' };
+
+    var track     = null;
+    var stations  = [];
+    var detail    = null;
+    var clarity   = null;
+    var active    = '1';
+    var hoverLock = false;
+
+    function activate(id) {
+      if (active === id && hoverLock) return;
+      active = id;
+
+      /* Mettre à jour les stations */
+      stations.forEach(function(s) {
+        if (s.getAttribute('data-station') === id) {
+          s.classList.add('is-active');
+        } else {
+          s.classList.remove('is-active');
+        }
+      });
+
+      /* Mettre à jour le panneau de détail */
+      var data = STATIONS[id];
+      if (detail && data) {
+        detail.innerHTML = [
+          '<div class="demarche__detail-col">',
+          '  <span class="demarche__detail-col-label">' + data.col1.label + '</span>',
+          '  <p class="demarche__detail-col-text">' + data.col1.text + '</p>',
+          '</div>',
+          '<div class="demarche__detail-col">',
+          '  <span class="demarche__detail-col-label">' + data.col2.label + '</span>',
+          '  <p class="demarche__detail-col-text">' + data.col2.text + '</p>',
+          '</div>',
+          '<div class="demarche__detail-col ' + (data.col3.cls || '') + '">',
+          '  <span class="demarche__detail-col-label">' + data.col3.label + '</span>',
+          '  <p class="demarche__detail-col-text">' + data.col3.text + '</p>',
+          '</div>'
+        ].join('');
+        detail.classList.add('is-visible');
+      }
+
+      /* Mettre à jour la clarté */
+      if (clarity) {
+        clarity.style.width = CLARITY[id] || '20%';
+        /* Transition couleur selon avancement */
+        var pct = parseInt(CLARITY[id]);
+        if (pct >= 100) clarity.style.background = 'linear-gradient(to right,rgba(74,85,104,.6),var(--navy),var(--gold),var(--forest))';
+        else if (pct >= 76) clarity.style.background = 'linear-gradient(to right,rgba(74,85,104,.6),var(--navy),var(--gold))';
+        else if (pct >= 58) clarity.style.background = 'linear-gradient(to right,rgba(74,85,104,.6),var(--navy))';
+        else clarity.style.background = 'rgba(74,85,104,.5)';
+      }
+    }
+
+    return {
+      init: function() {
+        track    = document.getElementById('demarche-track');
+        detail   = document.getElementById('demarche-detail');
+        clarity  = document.getElementById('demarche-clarity');
+        if (!track) return;
+
+        stations = Array.from(track.querySelectorAll('[data-station]'));
+
+        /* Activer la première station au départ */
+        activate('1');
+
+        /* Hover sur stations */
+        stations.forEach(function(s) {
+          s.addEventListener('mouseenter', function() {
+            activate(s.getAttribute('data-station'));
+          });
+          s.addEventListener('click', function() {
+            activate(s.getAttribute('data-station'));
+          });
+          s.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              activate(s.getAttribute('data-station'));
+            }
+          });
+        });
+
+        /* Déclencher l'animation de la ligne au scroll */
+        var obs = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) {
+            if (e.isIntersecting) {
+              track.classList.add('is-revealed');
+              obs.unobserve(track);
+            }
+          });
+        }, { threshold: 0.2 });
+        obs.observe(track);
+      }
+    };
+  }());
+
+  document.addEventListener('DOMContentLoaded',function(){A.reveal();A.nav();A.ctx.init();A.machine.init();A.demarche.init();A.hero();});
+})(window.AYTIS=window.AYTIS||{});
+</script>
+
+<script>
+(function(){
+  var linksWrap = document.querySelector('.nav__links');
+  if(!linksWrap) return;
+  var highlight = linksWrap.querySelector('.nav__highlight');
+  var links = Array.prototype.slice.call(linksWrap.querySelectorAll('.nav__link'));
+  var current = linksWrap.querySelector('.nav__link.current');
+
+  function moveTo(el){
+    if(!el || !highlight) return;
+    highlight.style.left = el.offsetLeft + 'px';
+    highlight.style.width = el.offsetWidth + 'px';
+  }
+  function showCurrentOrHide(){
+    if(current){ moveTo(current); linksWrap.classList.add('is-ready'); }
+    else { linksWrap.classList.remove('is-ready'); }
+  }
+
+  if(links.length){
+    showCurrentOrHide();
+    links.forEach(function(link){
+      link.addEventListener('mouseenter', function(){
+        moveTo(link);
+        linksWrap.classList.add('is-ready');
+      });
+    });
+    linksWrap.addEventListener('mouseleave', showCurrentOrHide);
+    window.addEventListener('resize', showCurrentOrHide);
+  }
+
+})();
+</script>
+<script>
+(function(){
+  var navEl = document.querySelector('.nav');
+  if(!navEl) return;
+  var lastY = window.scrollY, ticking = false;
+  function isMenuOpen(){ return document.body.style.overflow === 'hidden'; }
+  var root = document.documentElement;
+  function onScroll(){
+    var y = window.scrollY;
+    var scrolled = y > 40;
+    navEl.classList.toggle('nav--scrolled', scrolled);
+    root.classList.toggle('is-nav-scrolled', scrolled);
+    if(!isMenuOpen()){
+      var hidden = (y > lastY && y > 140);
+      navEl.classList.toggle('nav--hidden', hidden);
+      /* La barre d'onglets sticky s'appuie sur cet état pour recaler sa position */
+      root.classList.toggle('is-nav-hidden', hidden);
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+})();
+</script>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
+        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+
+<style>
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9999;
+  background:var(--dark,#0D0C0A);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:16px 0;
+  animation:cb-slide .35s cubic-bezier(.4,0,.2,1);
+}
+@keyframes cb-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.cookie-banner[hidden]{display:none}
+.cookie-banner__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+}
+.cookie-banner__content{flex:1;min-width:0}
+.cookie-banner__text{
+  font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.55);margin:0;
+}
+.cookie-banner__link{
+  color:var(--gold,#8C6D3F);text-decoration:underline;text-underline-offset:2px;
+  white-space:nowrap;margin-left:6px;
+}
+.cookie-banner__close{
+  flex-shrink:0;
+  background:transparent;color:rgba(255,255,255,.7);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:4px;padding:8px 20px;
+  font-size:12px;font-family:inherit;font-weight:500;letter-spacing:.04em;
+  cursor:pointer;white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.cookie-banner__close:hover{border-color:var(--gold,#8C6D3F);color:#fff}
+@media(max-width:768px){
+  .cookie-banner__inner{padding:0 24px;gap:16px}
+  .cookie-banner__text{font-size:12px}
+}
+</style>
+
+<script>
+(function(){
+  var KEY = 'aytis_cookie_info';
+  var banner = document.getElementById('cookie-banner');
+  var closeBtn = document.getElementById('cookie-close');
+  if(!banner) return;
+  try {
+    if(localStorage.getItem(KEY) === '1') return;
+  } catch(e) {}
+  banner.removeAttribute('hidden');
+  if(closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      banner.setAttribute('hidden','');
+      try { localStorage.setItem(KEY, '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
+
+  /* ── 1. Barre de progression de lecture ─────────────────── */
+  if(!reduce){
+    var bar = document.createElement('div');
+    bar.className = 'wow-progress';
+    document.body.appendChild(bar);
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* ── 2. Compteurs animés ────────────────────────────────── */
+  var COUNTER_SEL = ['.hero__mn','.diff-stat__num','.cas__meta-chiffre',
+                     '.mission-actuelle__stat-num','.hero-ex__mn'];
+  function animateCounter(el){
+    if(el.dataset.wowDone) return;
+    /* on ne touche qu'au premier nœud texte : les suffixes (%, +, ×) restent intacts */
+    var node = null;
+    for(var i=0;i<el.childNodes.length;i++){
+      if(el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim() !== ''){ node = el.childNodes[i]; break; }
+    }
+    if(!node) return;
+    var raw = node.nodeValue.trim();
+    var m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if(!m) return;
+    el.dataset.wowDone = '1';
+    var pre = m[1], target = parseInt(m[2],10), post = m[3];
+    if(reduce){ return; }
+    var dur = 1400, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      node.nodeValue = pre + Math.round(target * eased) + post;
+      if(p < 1){ window.requestAnimationFrame(step); }
+      else { node.nodeValue = pre + target + post; el.classList.add('wow-counted'); }
+    }
+    node.nodeValue = pre + '0' + post;
+    window.requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll(COUNTER_SEL.join(','));
+  if(counters.length && 'IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  /* ── 3. Cartes en relief 3D + halo au curseur ───────────── */
+  var CARD_SEL = ['.cas-dossier','.exp-panel__visual','.engagement-card',
+                  '.modes__card','.clarity-card','.sommaire__item','.autorite-v2__item',
+                  '.synthese__col','.diagnostic__card'];
+  var cards = document.querySelectorAll(CARD_SEL.join(','));
+  cards.forEach(function(card){
+    if(reduce || coarse) return;
+    card.classList.add('wow-tilt');
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.classList.add('is-tilting');
+      var rx = (0.5 - py) * 7;   /* inclinaison volontairement contenue */
+      var ry = (px - 0.5) * 7;
+      card.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(6px)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.classList.remove('is-tilting');
+      card.style.transform = 'perspective(1100px) rotateX(0) rotateY(0) translateZ(0)';
+    });
+  });
+
+  /* ── 4. Projecteur sur les sections sombres ─────────────── */
+  var SPOT_SEL = ['.mv-section','.demarche','.cta-final','.mission-actuelle','.sm05','.hero-f'];
+  document.querySelectorAll(SPOT_SEL.join(',')).forEach(function(sec){
+    if(reduce || coarse) return;
+    sec.classList.add('wow-spot');
+    if(getComputedStyle(sec).position === 'static'){ sec.style.position = 'relative'; }
+    sec.addEventListener('mousemove', function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty('--sx', (e.clientX - r.left)+'px');
+      sec.style.setProperty('--sy', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* ── 5. Fil conducteur du parcours (page Fondateur) ─────── */
+  var jalons = document.querySelectorAll('.jalon');
+  if(jalons.length > 1 && !reduce){
+    var host = jalons[0].parentNode;
+    if(getComputedStyle(host).position === 'static'){ host.style.position = 'relative'; }
+    var spine = document.createElement('div');
+    spine.className = 'wow-spine';
+    var fill = document.createElement('div');
+    fill.className = 'wow-spine__fill';
+    spine.appendChild(fill);
+    host.appendChild(spine);
+    var st = false;
+    window.addEventListener('scroll', function(){
+      if(st) return; st = true;
+      window.requestAnimationFrame(function(){
+        var r = host.getBoundingClientRect();
+        var total = r.height - window.innerHeight*0.4;
+        var done = Math.min(Math.max(-r.top + window.innerHeight*0.6, 0), total);
+        fill.style.height = (total > 0 ? (done/total)*100 : 0) + '%';
+        st = false;
+      });
+    }, {passive:true});
+  }
+
+
+  /* ── 7. Apparition en cascade des éléments révélés ──────── */
+  if('IntersectionObserver' in window){
+    var groups = new WeakMap();
+    var ro = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target;
+        var parent = el.parentNode;
+        var idx = groups.get(el);
+        if(idx === undefined){
+          var sibs = Array.prototype.filter.call(parent.children, function(s){ return s.hasAttribute && s.hasAttribute('data-r'); });
+          idx = sibs.indexOf(el); if(idx < 0) idx = 0;
+          groups.set(el, idx);
+        }
+        setTimeout(function(){ el.classList.add('on'); }, Math.min(idx,6) * 90);
+        ro.unobserve(el);
+      });
+    }, {threshold:0.06, rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-r]').forEach(function(el){ ro.observe(el); });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+</html>

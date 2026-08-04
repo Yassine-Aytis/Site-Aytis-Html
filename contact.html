@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="contact">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AYTIS — Parlons de votre projet. Un premier échange sans engagement pour comprendre votre contexte avant de parler de solutions.">
+  <title>Contact — AYTIS · Parlons de votre projet</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/contact">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Contact — AYTIS · Parlons de votre projet">
+  <meta property="og:description" content="AYTIS — Parlons de votre projet. Un premier échange sans engagement pour comprendre votre contexte avant de parler de solutions.">
+  <meta property="og:url" content="https://www.aytis.fr/contact">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg"><!-- À FOURNIR : image 1200x630px représentative d'AYTIS -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact — AYTIS · Parlons de votre projet">
+  <meta name="twitter:description" content="AYTIS — Parlons de votre projet. Un premier échange sans engagement pour comprendre votre contexte avant de parler de solutions.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   AYTIS — CONTACT.HTML — Production — Itération 2
+   ═══════════════════════════════════════════════════════════ */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:#F7F4EF;color:#2C2925;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* ── TOKENS ─────────────────────────────────────────────── */
+:root{
+  --bg:#F7F4EF;--bg2:#EDE9E1;--dark:#0D0C0A;
+  --char:#2C2925;--steel:#4A5568;--faint:#9CA3AF;
+  --navy:#1B3A5C;--gold:#8C6D3F;--forest:#0F4C35;
+  --line:#D6D0C8;--forest-light:#E8F5EE;
+  --r:4px;
+  --f-d:"Tiempos Text","Palatino Linotype",Palatino,serif;
+  --f-s:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --f-m:"JetBrains Mono","Fira Code","Courier New",monospace;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+}
+
+/* ── GRAIN ──────────────────────────────────────────────── */
+.grain{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+  opacity:.5;
+}
+
+/* ── FOCUS / SKIP ───────────────────────────────────────── */
+.skip-link{position:absolute;top:-100%;left:16px;padding:8px 16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;border-radius:var(--r);z-index:9999;transition:top .15s}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+
+/* ── UTILITAIRES ────────────────────────────────────────── */
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
+.overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+.icon{display:block;flex-shrink:0}
+
+/* ── BOUTONS ────────────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:.01em;padding:11px 26px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:opacity .15s,transform .12s}
+@media(max-width:768px){.btn{min-height:44px}}
+.btn:hover{opacity:.86}
+.btn:active{transform:scale(.98)}
+.btn--p{background:var(--char);color:#fff}
+.btn--pd{background:#fff;color:var(--dark)}
+.btn--s{background:transparent;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);transition:border-color .15s,color .15s}
+.btn--s:hover{border-color:rgba(255,255,255,.48);color:rgba(255,255,255,.9);opacity:1}
+.btn--ghost{background:transparent;color:var(--char);border:1px solid var(--line);transition:border-color .15s,color .15s}
+.btn--ghost:hover{border-color:var(--char);opacity:1}
+.btn[disabled]{opacity:.6;cursor:default}
+
+/* ── REVEALS ────────────────────────────────────────────── */
+[data-r]{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+[data-r].on{opacity:1;transform:none}
+[data-r][data-d="1"]{transition-delay:.12s}
+[data-r][data-d="2"]{transition-delay:.24s}
+[data-r][data-d="3"]{transition-delay:.38s}
+[data-r][data-d="4"]{transition-delay:.52s}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════════════════════ */
+.nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
+.nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.nav__link:hover,.nav__link.current{color:var(--char)}
+.nav__link.current{font-weight:600}
+.nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
+.nav__progress{position:absolute;bottom:-1px;left:0;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease-out)}
+.nav__burger{display:none;flex-direction:column;gap:5.5px;width:24px;height:24px;cursor:pointer}
+.nav__bar{display:block;width:100%;height:1.5px;background:var(--char);transition:transform .2s,opacity .2s}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(2){opacity:0}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__mobile{position:fixed;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:var(--bg);z-index:200;display:flex;flex-direction:column;padding:48px 24px;gap:28px;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .25s var(--ease-out),visibility .25s}
+.nav__mobile:not([hidden]){transform:translateX(0);visibility:visible}
+.nav__mobile[hidden]{display:flex;visibility:hidden;pointer-events:none}
+.nav__mobile-link{font-family:var(--f-d);font-size:32px;font-weight:600;color:var(--char);letter-spacing:-.01em}
+@media(max-width:900px){.nav__links,.nav__cta,.nav__divider{display:none}.nav__burger{display:flex}.nav__inner{grid-template-columns:auto 1fr}}
+
+/* ═══════════════════════════════════════════════════════════
+   S1 — HERO CONTACT
+   Pleine largeur, fond sombre, respiration ample.
+   Aucun formulaire ici — le CTA bas renvoie vers la S6.
+   ═══════════════════════════════════════════════════════════ */
+.hero-ct{
+  position:relative;min-height:92vh;background:var(--dark);
+  display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+}
+.hero-ct__orb{position:absolute;border-radius:50%;pointer-events:none}
+.hero-ct__orb--1{width:620px;height:620px;background:radial-gradient(circle,rgba(27,58,92,.3) 0%,transparent 68%);top:-22%;right:-12%;animation:orb1 16s linear infinite alternate}
+.hero-ct__orb--2{width:420px;height:420px;background:radial-gradient(circle,rgba(15,76,53,.2) 0%,transparent 68%);bottom:-16%;left:-8%;animation:orb2 20s linear infinite alternate}
+@keyframes orb1{0%{transform:translate(0,0)}100%{transform:translate(-30px,24px)}}
+@keyframes orb2{0%{transform:translate(0,0)}100%{transform:translate(26px,-18px)}}
+@keyframes fade-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.hero-ct__rule{position:absolute;left:60px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.03);z-index:1}
+.hero-ct__rule::after{content:'';position:absolute;top:-5%;left:0;width:100%;height:26%;background:linear-gradient(to bottom,transparent,rgba(140,109,63,.32),transparent);animation:rule-glow 4.2s ease-in-out infinite}
+@keyframes rule-glow{0%,100%{top:-5%}50%{top:62%}}
+
+.hero-ct__grid{position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:0 60px;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.hero-ct__body{max-width:600px}
+.hero-ct__badge{display:inline-flex;align-items:center;gap:9px;margin-bottom:30px;opacity:0;animation:fade-in .6s .15s var(--ease-out) forwards}
+.hero-ct__badge-dot{width:6px;height:6px;border-radius:50%;background:#6EE7B7;animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}
+.hero-ct__badge-text{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.38);letter-spacing:.1em;text-transform:uppercase}
+.hero-ct__overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:26px;opacity:0;animation:fade-in .6s .25s var(--ease-out) forwards}
+.hero-ct__title{
+  font-family:var(--f-d);font-size:clamp(38px,4.6vw,60px);font-weight:600;line-height:1.1;
+  letter-spacing:-.02em;color:#fff;margin-bottom:36px;
+  opacity:0;animation:fade-in .7s .35s var(--ease-out) forwards;
+}
+.hero-ct__text{opacity:0;animation:fade-in .7s .45s var(--ease-out) forwards}
+.hero-ct__text p{font-size:17px;line-height:1.72;color:rgba(255,255,255,.58);margin-bottom:18px}
+.hero-ct__text p:last-child{
+  font-family:var(--f-d);font-style:italic;font-size:18px;line-height:1.6;
+  color:rgba(255,255,255,.88);margin-bottom:0;margin-top:8px;
+}
+.hero-ct__actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:44px 0 56px;opacity:0;animation:fade-in .7s .55s var(--ease-out) forwards}
+.hero-ct__reassure{display:flex;align-items:flex-start;gap:36px;opacity:0;animation:fade-in .7s .65s var(--ease-out) forwards}
+.hero-ct__reassure-item{display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:140px}
+.hero-ct__reassure-item .icon{color:var(--gold)}
+.hero-ct__reassure-text{font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.58)}
+
+.clarity-card{
+  border:1px solid rgba(255,255,255,.1);border-radius:var(--r);
+  background:rgba(255,255,255,.02);padding:40px 36px;
+  opacity:0;animation:fade-in .8s .5s var(--ease-out) forwards;
+}
+.clarity-card__label{font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.clarity-card__title{font-family:var(--f-d);font-size:21px;font-weight:600;font-style:italic;color:#fff;margin-bottom:26px;letter-spacing:-.005em;line-height:1.32}
+.clarity-card__item{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.clarity-card__item:first-child{padding-top:0}
+.clarity-card__item:last-child{border-bottom:none;padding-bottom:0}
+.clarity-card__num{font-family:var(--f-m);font-size:11px;color:var(--gold);flex-shrink:0;width:20px}
+.clarity-card__text{font-size:16px;color:rgba(255,255,255,.85);font-weight:500}
+.clarity-card__foot{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-family:var(--f-d);font-style:italic;font-size:13.5px;color:rgba(255,255,255,.38);line-height:1.5}
+
+/* ═══════════════════════════════════════════════════════════
+   S2 — NOTRE APPROCHE DU PREMIER ÉCHANGE
+   ═══════════════════════════════════════════════════════════ */
+.echange{padding:112px 0;background:var(--bg)}
+.echange__inner{max-width:1280px;margin:0 auto;padding:0 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:start}
+.echange__title{font-family:var(--f-d);font-size:clamp(26px,2.8vw,38px);font-weight:600;line-height:1.25;letter-spacing:-.015em;color:var(--char);margin-bottom:24px}
+.echange__lead{font-family:var(--f-d);font-style:italic;font-size:19px;color:var(--steel);margin-bottom:18px;line-height:1.5}
+.echange__body p{font-size:16px;line-height:1.78;color:var(--steel);margin-bottom:14px}
+.echange__list{margin:18px 0 26px;padding-left:0;list-style:none}
+.echange__list li{position:relative;padding-left:20px;margin-bottom:10px;color:var(--char);font-size:16px}
+.echange__list li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+.echange__closing{
+  font-family:var(--f-d);font-style:italic;font-size:18.5px;color:var(--char);font-weight:500;
+  padding-top:20px;position:relative;
+}
+.echange__closing::before{content:'';position:absolute;top:0;left:0;width:48px;height:2px;background:var(--gold)}
+
+.echange__panel{border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);padding:36px 32px}
+.echange__panel-label{font-family:var(--f-m);font-size:9px;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:24px}
+.echange__panel-item{display:flex;align-items:flex-start;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.echange__panel-item:last-child{border-bottom:none;padding-bottom:0}
+.echange__panel-item:first-child{padding-top:0}
+.echange__panel-icon{color:var(--gold);margin-top:1px}
+.echange__panel-num{font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.04em;display:block;margin-bottom:3px}
+.echange__panel-text{font-size:15.5px;font-weight:500;color:var(--char)}
+
+/* ═══════════════════════════════════════════════════════════
+   S3 — COMMENT SE DÉROULE LA COLLABORATION
+   Comprendre → Structurer → Concevoir
+   ═══════════════════════════════════════════════════════════ */
+.process{padding:108px 0;background:var(--bg2)}
+.process__head{max-width:680px;margin:0 auto 60px;text-align:center}
+.process__title{font-family:var(--f-d);font-size:clamp(26px,2.8vw,38px);font-weight:600;line-height:1.25;letter-spacing:-.015em;color:var(--char)}
+.process__row{
+  max-width:1080px;margin:0 auto;padding:0 60px;
+  display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:start;gap:0;
+}
+.process__step{padding:0 16px;text-align:left}
+.process__arrow{display:flex;align-items:center;justify-content:center;padding-top:21px;color:var(--line)}
+.process__step-num{
+  display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;
+  background:var(--bg2);border:1px solid var(--gold);color:var(--gold);
+  font-family:var(--f-m);font-size:13px;font-weight:500;margin-bottom:22px;
+}
+.process__step-title{font-family:var(--f-d);font-size:18px;font-weight:600;font-style:italic;color:var(--char);margin-bottom:10px;letter-spacing:-.005em}
+.process__step-text{font-size:15px;line-height:1.6;color:var(--steel)}
+.process__note{max-width:1080px;margin:40px auto 0;padding:0 60px 0 calc(60px + 1px);text-align:left;font-size:13.5px;line-height:1.6;color:var(--faint)}
+
+/* ═══════════════════════════════════════════════════════════
+   S4 — MODE D'ÉCHANGE + LOCALISATION (bloc combiné)
+   ═══════════════════════════════════════════════════════════ */
+.modes-local{padding:112px 0;background:var(--bg)}
+.modes-local__inner{max-width:1280px;margin:0 auto;padding:0 60px;display:grid;grid-template-columns:1.9fr 1fr;gap:64px;align-items:start}
+
+.modes__head{margin-bottom:32px}
+.modes__title{font-family:var(--f-d);font-size:clamp(23px,2.3vw,30px);font-weight:600;line-height:1.3;letter-spacing:-.01em;color:var(--char)}
+.modes__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.modes__card{border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;transition:border-color .2s,transform .25s var(--ease-out)}
+.modes__card:hover{border-color:var(--char);transform:translateY(-3px)}
+.modes__card-icon{color:var(--gold);margin-bottom:18px}
+.modes__card-title{font-family:var(--f-d);font-size:17px;font-weight:600;color:var(--char);margin-bottom:8px;letter-spacing:-.005em}
+.modes__card-text{font-size:15px;line-height:1.6;color:var(--steel);margin-bottom:18px;min-height:40px}
+.modes__card-link{font-family:var(--f-m);font-size:12px;font-weight:500;color:var(--char);display:inline-flex;align-items:center;gap:6px;transition:gap .15s}
+.modes__card-link:hover{gap:10px}
+
+.local__head{margin-bottom:24px}
+.local__title{font-family:var(--f-d);font-size:clamp(21px,2.1vw,26px);font-weight:600;line-height:1.3;letter-spacing:-.01em;color:var(--char)}
+.local__grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 16px;margin-bottom:24px}
+.local__item{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.local__item .icon{color:var(--gold)}
+.local__item-text{font-family:var(--f-m);font-size:11px;font-weight:500;color:var(--steel);letter-spacing:.02em;line-height:1.4}
+.local__note{font-family:var(--f-d);font-style:italic;font-size:13.5px;line-height:1.55;color:var(--faint);padding-top:20px;border-top:1px solid var(--line)}
+
+/* ═══════════════════════════════════════════════════════════
+   S5 — FORMULAIRE DE CONTACT
+   Bloc centré, largeur contenue, fond clair.
+   ═══════════════════════════════════════════════════════════ */
+.form-sec{padding:112px 0;background:var(--bg2)}
+.form-sec__head{max-width:680px;margin:0 auto 48px;text-align:center}
+.form-sec__title{font-family:var(--f-d);font-size:clamp(26px,2.8vw,36px);font-weight:600;line-height:1.25;letter-spacing:-.015em;color:var(--char);margin-bottom:14px}
+.form-sec__sub{font-size:15.5px;line-height:1.65;color:var(--steel)}
+
+.form-card{
+  max-width:720px;margin:0 auto;background:var(--bg);border:1px solid var(--line);
+  border-radius:var(--r);padding:44px 48px;
+}
+.field{margin-bottom:20px}
+.field__label{display:block;font-family:var(--f-m);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--steel);margin-bottom:8px}
+.field__req{color:var(--gold)}
+.field__input,.field__select,.field__textarea{
+  width:100%;font-family:var(--f-s);font-size:16px;color:var(--char);
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--r);
+  padding:11px 14px;transition:border-color .15s;
+}
+.field__input::placeholder,.field__textarea::placeholder{color:var(--faint)}
+.field__input:focus,.field__select:focus,.field__textarea:focus{border-color:var(--gold)}
+.field__textarea{resize:vertical;min-height:118px;line-height:1.5}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field__select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0L5 6L10 0' fill='%234A5568'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:32px;cursor:pointer}
+.field__select:invalid{color:var(--faint)}
+
+.field-consent{display:flex;align-items:flex-start;gap:10px;margin:26px 0 24px}
+.field-consent input{margin-top:3px;flex-shrink:0;accent-color:var(--gold)}
+.field-consent label{font-size:12.5px;line-height:1.55;color:var(--steel)}
+.field-consent label a{color:var(--char);text-decoration:underline;text-decoration-color:var(--line)}
+
+.form-card__footer{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.form-card__note{font-size:11px;color:var(--faint)}
+.form-card__legal{font-size:11.5px;line-height:1.5;color:var(--faint);margin-top:18px}
+
+/* ═══════════════════════════════════════════════════════════
+   S6 — CTA FINAL
+   ═══════════════════════════════════════════════════════════ */
+.cta-final{
+  background:var(--dark);padding:128px 0;text-align:center;position:relative;overflow:hidden;
+}
+.cta-final::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 50% 80% at 50% 50%,rgba(27,58,92,.1) 0%,transparent 65%);
+  pointer-events:none;
+}
+.cta-final__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+.cta-final__overline{
+  font-family:var(--f-m);font-size:11px;color:var(--gold);
+  letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:24px;
+}
+.cta-final__title{
+  font-family:var(--f-d);font-size:clamp(30px,3.5vw,48px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;
+  color:#fff;max-width:640px;margin:0 auto 20px;
+}
+.cta-final__sub{
+  font-size:17px;color:rgba(255,255,255,.5);
+  margin-bottom:20px;max-width:480px;margin-left:auto;margin-right:auto;
+}
+.cta-final__echo{max-width:440px;margin:0 auto 48px}
+.cta-final__echo p{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.32);margin-bottom:4px}
+.cta-final__conviction{
+  font-family:var(--f-d);font-style:italic;font-size:clamp(19px,2vw,24px);
+  color:rgba(255,255,255,.86);max-width:540px;margin:0 auto 48px;line-height:1.45;
+}
+.cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:64px;flex-wrap:wrap}
+.cta-final__sig{
+  font-family:var(--f-d);font-size:13px;font-style:italic;
+  color:rgba(255,255,255,.2);letter-spacing:.04em;
+}
+.cta-final__sig-dot{color:var(--gold);margin:0 6px}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════════════
+   FOOTER — signature
+   ═══════════════════════════════════════════════════════════ */
+.footer{background:var(--dark);position:relative;overflow:hidden}
+
+.footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
+.footer__top-inner{display:flex;flex-direction:column;align-items:center;gap:14px}
+.footer__mantra-lg{font-family:var(--f-d);font-style:italic;font-size:clamp(20px,3.2vw,42px);font-weight:600;letter-spacing:-.01em;color:#fff;line-height:1.3;max-width:100%;overflow-wrap:break-word}
+.footer__dot{color:var(--gold);margin:0 6px;font-style:normal}
+.footer__tagline{font-size:15px;color:rgba(255,255,255,.45);letter-spacing:.01em}
+
+.footer__main{border-top:1px solid rgba(255,255,255,.08);padding:56px 0;position:relative;z-index:1}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
+.footer__col{display:flex;flex-direction:column;gap:13px}
+.footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__link:hover{color:#fff;padding-left:6px}
+.footer__link.current{color:var(--gold);font-weight:600}
+.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
+.footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer__siret{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.32);letter-spacing:.04em}
+.footer__top-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em;transition:color .15s}
+.footer__top-link:hover{color:var(--gold)}
+
+.footer__watermark{
+  position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);
+  font-family:var(--f-d);font-weight:600;font-size:clamp(120px,18vw,260px);
+  letter-spacing:-.02em;color:rgba(255,255,255,.025);line-height:1;
+  pointer-events:none;user-select:none;white-space:nowrap;z-index:0;
+}
+
+@media(max-width:1024px){
+  .footer__cols{grid-template-columns:1fr 1fr;gap:40px 32px}
+  .footer__col--brand{grid-column:1 / -1}
+}
+@media(max-width:640px){
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__top{padding:64px 0 40px}
+  .footer__main{padding:40px 0}
+  .footer__bottom-inner{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__watermark{font-size:90px;bottom:-30px}
+}
+
+@media(max-width:768px){.footer__inner{flex-direction:column;align-items:flex-start;gap:24px}}
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════ */
+@media(max-width:1024px){
+  .container,.echange__inner,.modes-local__inner,.cta-final__inner,.form-sec__head{padding:0 40px}
+  .nav__inner{padding:0 40px}
+  .footer__inner{padding:0 40px}
+  .hero-ct__rule{display:none}
+  .hero-ct__grid{padding:0 40px;grid-template-columns:1fr;gap:48px}
+  .hero-ct__body{max-width:600px}
+  .echange__inner{grid-template-columns:1fr;gap:48px}
+  .process__row{grid-template-columns:1fr 1fr 1fr;gap:40px 24px;padding:0 40px}
+  .process__arrow{display:none}
+  .process__note{padding:0 40px;max-width:none}
+  .modes-local__inner{grid-template-columns:1fr;gap:48px}
+  .modes__grid{grid-template-columns:1fr;gap:16px}
+  .field-row{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .hero-ct{min-height:auto;padding:128px 0 72px}
+  .hero-ct__grid{padding:0 24px}
+  .hero-ct__reassure{flex-direction:column;gap:20px}
+  .echange__inner,.modes-local__inner,.cta-final__inner,.form-sec__head,.footer__inner{padding:0 24px}
+  .echange{padding:72px 0}
+  .process{padding:64px 0}
+  .process__row{padding:0 24px;grid-template-columns:1fr;gap:36px}
+  .process__note{padding:0 24px}
+  .modes-local{padding:64px 0}
+  .local__grid{grid-template-columns:1fr 1fr}
+  .form-sec{padding:64px 0}
+  .form-card{padding:32px 24px;margin:0 24px}
+  .form-card__footer{flex-direction:column;align-items:flex-start;gap:12px}
+  .cta-final__actions{flex-direction:column}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   REDUCED MOTION
+   ═══════════════════════════════════════════════════════════ */
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  [data-r]{opacity:1;transform:none}
+  .hero-ct__badge,.hero-ct__overline,.hero-ct__title,.hero-ct__text,.hero-ct__actions,.hero-ct__reassure{opacity:1!important;animation:none!important}
+}
+
+/* ── RYTHME VERTICAL MOBILE (fin de feuille : priorité maximale) ── */
+@media(max-width:768px){
+  .echange,.process,.modes-local,.form-sec{padding:44px 0}
+}
+
+/* ── TYPOGRAPHIE MOBILE — confort de lecture et qualité du bord droit ── */
+@media(max-width:768px){
+
+  /* Paragraphes et listes : césure française douce + fin de paragraphe équilibrée.
+     hyphenate-limit-chars évite de couper les mots courts (mot ≥ 8 lettres,
+     minimum 4 caractères avant et après le tiret). */
+  p, li, blockquote, dd{
+    -webkit-hyphens:auto; -ms-hyphens:auto; hyphens:auto;
+    hyphenate-limit-chars:8 4 4;
+    text-wrap:pretty;
+    overflow-wrap:break-word;
+  }
+
+  /* Titres : répartition équilibrée des lignes, jamais de césure.
+     Un titre sur 3 lignes se découpe harmonieusement au lieu de laisser
+     un mot seul sur la dernière ligne. */
+  h1, h2, h3, h4,
+  .hero__hl, .cas-dossier__titre, .fondateur-v2__obs-titre,
+  .exp-panel__title, .constat__title, .cas-header__title{
+    text-wrap:balance;
+    -webkit-hyphens:none; hyphens:none;
+  }
+
+  /* Libellés techniques en capitales : ni césure ni équilibrage */
+  .overline, [class*="__label"], [class*="__overline"],
+  [class*="__phase"], [class*="__tag"], [class*="-lbl"]{
+    -webkit-hyphens:none; hyphens:none; text-wrap:wrap;
+  }
+}
+
+/* ── INTERLIGNE MOBILE — confort de lecture ── */
+@media(max-width:768px){
+  .echange__lead,.cta-final__conviction{line-height:1.62}
+  .process__step-text,.modes__card-text{line-height:1.7}
+  .clarity-card__title,.local__title{line-height:1.4}
+  .echange__title,.process__title,.form-sec__title{line-height:1.33}
+  .modes__title{line-height:1.38}
+  .cta-final__title{line-height:1.28}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   COUCHE SIGNATURE — animations, 3D, réactivité au curseur
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. Barre de progression de lecture */
+.wow-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:9998;
+  background:linear-gradient(90deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:width .1s linear;pointer-events:none}
+
+/* 2. Cartes en relief : inclinaison 3D suivant le curseur */
+.wow-tilt{transform-style:preserve-3d;will-change:transform;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.wow-tilt-inner{transform:translateZ(28px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wow-tilt.is-tilting{transition:transform .08s linear}
+
+
+/* 4. Projecteur d'ambiance sur les sections sombres */
+.wow-spot::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--sx,50%) var(--sy,50%),
+    rgba(140,109,63,.10) 0%,transparent 62%);
+  opacity:0;transition:opacity .5s}
+.wow-spot:hover::before{opacity:1}
+
+/* 5. Apparition au défilement : flou + montée */
+[data-r]{opacity:0;filter:blur(10px);transform:translateY(30px);
+  transition:opacity .85s cubic-bezier(.2,.8,.2,1),filter .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+[data-r].on{opacity:1;filter:blur(0);transform:none}
+
+/* 6. Compteurs : léger effet de calage à l'arrivée */
+.wow-counted{animation:wowPop .5s cubic-bezier(.2,1.4,.3,1)}
+@keyframes wowPop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+/* 7. Fil conducteur du parcours qui se dessine au défilement */
+.wow-spine{position:absolute;left:0;top:0;width:2px;height:100%;
+  background:rgba(255,255,255,.06);z-index:1;pointer-events:none}
+.wow-spine__fill{position:absolute;top:0;left:0;width:100%;height:0;
+  background:linear-gradient(180deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:height .15s linear;box-shadow:0 0 10px rgba(140,109,63,.5)}
+
+/* 8. Boutons magnétiques */
+
+@media(prefers-reduced-motion:reduce){
+  .wow-progress,.wow-spine{display:none}
+  .wow-tilt,.wow-tilt-inner{transform:none!important;transition:none!important}
+  [data-r]{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  .wow-counted{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="nav" role="banner">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="approche.html"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="expertises.html"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="cas-clients.html" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="fondateur.html"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="contact.html"     class="nav__link current" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="approche.html"    class="nav__mobile-link">Approche</a>
+    <a href="expertises.html"  class="nav__mobile-link">Expertises</a>
+    <a href="cas-clients.html" class="nav__mobile-link">Cas clients</a>
+    <a href="fondateur.html"   class="nav__mobile-link">Fondateur</a>
+    <a href="contact.html"     class="nav__mobile-link">Contact</a>
+    <a href="#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ══════════════════════════════════════════════════════════
+     S1 — HERO CONTACT
+════════════════════════════════════════════════════════════ -->
+<section class="hero-ct" aria-label="Contact — Parlons de votre projet">
+  <div class="hero-ct__orb hero-ct__orb--1" aria-hidden="true"></div>
+  <div class="hero-ct__orb hero-ct__orb--2" aria-hidden="true"></div>
+  <div class="hero-ct__rule" aria-hidden="true"></div>
+
+  <div class="hero-ct__grid">
+  <div class="hero-ct__body">
+    <div class="hero-ct__badge">
+      <span class="hero-ct__badge-dot"></span>
+      <span class="hero-ct__badge-text">Premier échange</span>
+    </div>
+    <span class="hero-ct__overline">Contact</span>
+    <h1 class="hero-ct__title">Parlons de votre projet.</h1>
+
+    <div class="hero-ct__text">
+      <p>Chaque projet a son contexte, ses enjeux, ses contraintes. Le premier échange permet souvent d'y voir plus clair.</p>
+      <p>Je ne livre pas une solution toute faite. J'écoute, je questionne, je challenge, et je vous aide à structurer la complexité.</p>
+      <p>Si je ne suis pas la bonne personne pour vous accompagner, je vous le dirai dès le premier échange.</p>
+    </div>
+
+    <div class="hero-ct__actions">
+      <a href="#formulaire" class="btn btn--pd">Échanger sur mon projet</a>
+      <a href="expertises.html" class="btn btn--s">Voir les expertises</a>
+    </div>
+
+    <div class="hero-ct__reassure">
+      <div class="hero-ct__reassure-item">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 5h16a1 1 0 011 1v9.5a1 1 0 01-1 1H9l-4.4 3.6a.5.5 0 01-.8-.4V16.5H4a1 1 0 01-1-1V6a1 1 0 011-1z"/>
+        </svg>
+        <span class="hero-ct__reassure-text">Premier échange sans engagement</span>
+      </div>
+      <div class="hero-ct__reassure-item">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>
+        </svg>
+        <span class="hero-ct__reassure-text">Réponse sous 48h ouvrées</span>
+      </div>
+      <div class="hero-ct__reassure-item">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="5" y="10.5" width="14" height="9.5" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/>
+        </svg>
+        <span class="hero-ct__reassure-text">Échange confidentiel</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="clarity-card">
+    <span class="clarity-card__label">Au programme du premier échange</span>
+    <h2 class="clarity-card__title">Ce que nous clarifions ensemble.</h2>
+
+    <div class="clarity-card__item">
+      <span class="clarity-card__num">01</span>
+      <span class="clarity-card__text">Situation actuelle</span>
+    </div>
+    <div class="clarity-card__item">
+      <span class="clarity-card__num">02</span>
+      <span class="clarity-card__text">Enjeux réels</span>
+    </div>
+    <div class="clarity-card__item">
+      <span class="clarity-card__num">03</span>
+      <span class="clarity-card__text">Points de blocage</span>
+    </div>
+    <div class="clarity-card__item">
+      <span class="clarity-card__num">04</span>
+      <span class="clarity-card__text">Décisions à prendre</span>
+    </div>
+    <div class="clarity-card__item">
+      <span class="clarity-card__num">05</span>
+      <span class="clarity-card__text">Trajectoire envisageable</span>
+    </div>
+
+    <p class="clarity-card__foot">Cinq sujets. Une vision commune.</p>
+  </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S2 — NOTRE APPROCHE DU PREMIER ÉCHANGE
+════════════════════════════════════════════════════════════ -->
+<section class="echange" aria-label="Notre approche du premier échange">
+  <div class="echange__inner">
+    <div data-r>
+      <span class="overline">Ce que vous y gagnez</span>
+      <h2 class="echange__title">Ce que vous obtenez dès le premier échange.</h2>
+      <div class="echange__body">
+        <p class="echange__lead">Mon rôle n'est pas de proposer immédiatement une solution.</p>
+        <p>Je cherche d'abord à comprendre :</p>
+        <ul class="echange__list">
+          <li>votre contexte</li>
+          <li>vos objectifs</li>
+          <li>vos contraintes</li>
+          <li>vos enjeux métier</li>
+        </ul>
+        <p class="echange__closing">Le premier échange sert à clarifier la situation avant de parler de solutions.</p>
+      </div>
+    </div>
+
+    <div class="echange__panel" data-r data-d="2">
+      <span class="echange__panel-label">Ce que mobilise ce premier échange</span>
+
+      <div class="echange__panel-item">
+        <svg class="icon echange__panel-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 14a8 8 0 0116 0"/><path d="M4 14v3a2 2 0 002 2h0v-5H4z"/><path d="M20 14v3a2 2 0 01-2 2h0v-5h2z"/>
+        </svg>
+        <div>
+          <span class="echange__panel-num">01</span>
+          <span class="echange__panel-text">Écoute</span>
+        </div>
+      </div>
+
+      <div class="echange__panel-item">
+        <svg class="icon echange__panel-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 12h4l2 7 4-14 2 7h6"/>
+        </svg>
+        <div>
+          <span class="echange__panel-num">02</span>
+          <span class="echange__panel-text">Diagnostic</span>
+        </div>
+      </div>
+
+      <div class="echange__panel-item">
+        <svg class="icon echange__panel-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="2.4"/>
+        </svg>
+        <div>
+          <span class="echange__panel-num">03</span>
+          <span class="echange__panel-text">Regard externe</span>
+        </div>
+      </div>
+
+      <div class="echange__panel-item">
+        <svg class="icon echange__panel-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/><path d="M14.5 9.5L13 13l-3.5 1.5L11 11z"/>
+        </svg>
+        <div>
+          <span class="echange__panel-num">04</span>
+          <span class="echange__panel-text">Expérience terrain</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S3 — COMMENT SE DÉROULE LA COLLABORATION
+════════════════════════════════════════════════════════════ -->
+<section class="process" aria-label="Comment se déroule la collaboration">
+  <div class="process__head" data-r>
+    <span class="overline">Le processus</span>
+    <h2 class="process__title">Comment se déroule la collaboration.</h2>
+  </div>
+
+  <div class="process__row">
+    <div class="process__step" data-r data-d="1">
+      <span class="process__step-num">01</span>
+      <h3 class="process__step-title">Comprendre</h3>
+      <p class="process__step-text">Comprendre le contexte, les acteurs et les contraintes pour saisir l'essentiel.</p>
+    </div>
+    <div class="process__arrow" aria-hidden="true">
+      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h18M14 1l6 6-6 6"/></svg>
+    </div>
+    <div class="process__step" data-r data-d="2">
+      <span class="process__step-num">02</span>
+      <h3 class="process__step-title">Structurer</h3>
+      <p class="process__step-text">Faire émerger une vision commune et un cadre clair pour prendre les bonnes décisions.</p>
+    </div>
+    <div class="process__arrow" aria-hidden="true">
+      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h18M14 1l6 6-6 6"/></svg>
+    </div>
+    <div class="process__step" data-r data-d="3">
+      <span class="process__step-num">03</span>
+      <h3 class="process__step-title">Concevoir</h3>
+      <p class="process__step-text">Transformer cette compréhension en solutions et livrables exploitables.</p>
+    </div>
+  </div>
+
+  <p class="process__note" data-r data-d="4">+ Piloter — au-delà de la conception, AYTIS peut accompagner la mise en œuvre et sécuriser les décisions dans la durée.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S4 — MODE D'ÉCHANGE + LOCALISATION
+════════════════════════════════════════════════════════════ -->
+<section class="modes-local" aria-label="Modes de contact et localisation">
+  <div class="modes-local__inner">
+
+    <div data-r>
+      <div class="modes__head">
+        <span class="overline">Portes d'entrée</span>
+        <h2 class="modes__title">Choisissez le mode d'échange qui vous convient.</h2>
+      </div>
+      <div class="modes__grid">
+        <div class="modes__card">
+          <svg class="icon modes__card-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/>
+          </svg>
+          <h3 class="modes__card-title">Email</h3>
+          <p class="modes__card-text">Un message détaillé pour exposer votre contexte.</p>
+          <a href="mailto:contact@aytis.fr" class="modes__card-link">contact@aytis.fr <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="modes__card">
+          <svg class="icon modes__card-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="6" cy="12" r="2.4"/><circle cx="17" cy="6" r="2.4"/><circle cx="17" cy="18" r="2.4"/><path d="M8.1 10.8L14.9 7M8.1 13.2L14.9 17"/>
+          </svg>
+          <h3 class="modes__card-title">LinkedIn</h3>
+          <p class="modes__card-text">Échangeons directement sur vos enjeux.</p>
+          <a href="https://www.linkedin.com/in/yassine-bourri" class="modes__card-link" target="_blank" rel="noopener">Voir le profil <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="modes__card">
+          <svg class="icon modes__card-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2C10.5 20 4 13.5 4 6a2 2 0 0 1 1-2z"/>
+          </svg>
+          <h3 class="modes__card-title">Téléphone</h3>
+          <p class="modes__card-text">Pour un échange direct et immédiat.</p>
+          <a href="tel:+33621686979" class="modes__card-link">06 21 68 69 79 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div data-r data-d="2">
+      <div class="local__head">
+        <span class="overline">Localisation</span>
+        <h2 class="local__title">Basé à Paris, interventions selon vos besoins.</h2>
+      </div>
+      <div class="local__grid">
+        <div class="local__item">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"/>
+          </svg>
+          <span class="local__item-text">Présentiel</span>
+        </div>
+        <div class="local__item">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="5" width="16" height="11" rx="1"/><path d="M2 19.5h20"/>
+          </svg>
+          <span class="local__item-text">Télétravail</span>
+        </div>
+        <div class="local__item">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/>
+          </svg>
+          <span class="local__item-text">France entière</span>
+        </div>
+        <div class="local__item">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15.5 0 18M12 3c-2.5 2.5-2.5 15.5 0 18"/>
+          </svg>
+          <span class="local__item-text">International<br>(selon contexte)</span>
+        </div>
+      </div>
+      <p class="local__note">L'essentiel d'une mission ? Être au bon endroit, au bon moment, avec les bonnes personnes.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S5 — FORMULAIRE DE CONTACT
+════════════════════════════════════════════════════════════ -->
+<section class="form-sec" id="formulaire" aria-label="Formulaire de contact">
+  <div class="form-sec__head" data-r>
+    <span class="overline">Démarrer la conversation</span>
+    <h2 class="form-sec__title">Décrivez votre contexte.</h2>
+    <p class="form-sec__sub">Quelques minutes suffisent. Je reviens vers vous sous 48h ouvrées.</p>
+  </div>
+
+  <div class="form-card" data-r data-d="1">
+    <form id="contact-form" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label class="field__label" for="f-nom">Nom <span class="field__req">*</span></label>
+          <input class="field__input" type="text" id="f-nom" name="nom" placeholder="Votre nom" autocomplete="family-name" required>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-prenom">Prénom <span class="field__req">*</span></label>
+          <input class="field__input" type="text" id="f-prenom" name="prenom" placeholder="Votre prénom" autocomplete="given-name" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="f-email">Email professionnel <span class="field__req">*</span></label>
+        <input class="field__input" type="email" id="f-email" name="email" placeholder="votre.nom@entreprise.com" autocomplete="email" required>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label class="field__label" for="f-fonction">Fonction</label>
+          <input class="field__input" type="text" id="f-fonction" name="fonction" placeholder="Votre fonction" autocomplete="organization-title">
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-entreprise">Entreprise</label>
+          <input class="field__input" type="text" id="f-entreprise" name="entreprise" placeholder="Nom de votre entreprise" autocomplete="organization">
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="f-sujet">Sujet principal <span class="field__req">*</span></label>
+        <select class="field__select" id="f-sujet" name="sujet" required>
+          <option value="" selected disabled>Sélectionner un sujet</option>
+          <option value="transformation-si">Transformation SI</option>
+          <option value="cadrage-conception">Cadrage / Conception</option>
+          <option value="pilotage-projet">Pilotage projet</option>
+          <option value="mission-amoa">Mission AMOA</option>
+          <option value="autre">Autre</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="f-contexte">Description de votre contexte <span class="field__req">*</span></label>
+        <textarea class="field__textarea" id="f-contexte" name="contexte" rows="5" placeholder="Quelques lignes sur votre projet, son contexte, ses enjeux." required></textarea>
+      </div>
+
+      <div class="field-consent">
+        <input type="checkbox" id="f-consent" name="consent" required>
+        <label for="f-consent">
+          J'accepte que mes informations soient utilisées uniquement dans le cadre de ma demande de contact, conformément à la <a href="politique-confidentialite.html">politique de confidentialité</a> d'AYTIS.
+        </label>
+      </div>
+
+      <div class="form-card__footer">
+        <button type="submit" class="btn btn--p">Envoyer ma demande</button>
+        <span class="form-card__note">* Champs obligatoires</span>
+      </div>
+      <p class="form-card__legal">Vos informations sont utilisées uniquement pour répondre à votre demande. Aucune transmission à des tiers.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S6 — CTA FINAL
+════════════════════════════════════════════════════════════ -->
+<section class="cta-final" aria-label="Contacter AYTIS">
+  <div class="cta-final__inner">
+    <span class="cta-final__overline" data-r>Avant de vous décider</span>
+    <h2 class="cta-final__title" data-r data-d="1">Votre projet mérite d'être bien structuré.</h2>
+    <p class="cta-final__sub" data-r data-d="2">
+      Parfois, quelques échanges suffisent à faire émerger la bonne direction. Prenons le temps d'en discuter.
+    </p>
+    <p class="cta-final__conviction" data-r data-d="3">
+      Structurer avant que la complexité ne devienne irréversible.
+    </p>
+    <div class="cta-final__actions" data-r data-d="4">
+      <a href="#formulaire" class="btn btn--pd">Échanger sur mon projet</a>
+      <a href="cas-clients.html" class="btn btn--s">Voir les cas clients</a>
+    </div>
+    <p class="cta-final__sig" data-r data-d="4">
+      Comprendre<span class="cta-final__sig-dot">·</span>Structurer<span class="cta-final__sig-dot">·</span>Concevoir
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="approche.html" class="footer__link">Approche</a>
+        <a href="expertises.html" class="footer__link">Expertises</a>
+        <a href="cas-clients.html" class="footer__link">Cas clients</a>
+        <a href="fondateur.html" class="footer__link">Fondateur</a>
+        <a href="contact.html" class="footer__link current">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Paris · interventions selon vos besoins</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="mentions-legales.html" class="footer__link">Mentions légales</a>
+        <a href="politique-confidentialite.html" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+
+<script>
+(function(A){
+  'use strict';
+
+  /* ── REVEAL ────────────────────────────────────────────── */
+  A.reveal = function(){
+    var els = document.querySelectorAll('[data-r]');
+    if(!els.length) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }
+      });
+    },{threshold:0.08,rootMargin:'0px 0px -24px 0px'});
+    els.forEach(function(el){ obs.observe(el); });
+  };
+
+  /* ── NAV ───────────────────────────────────────────────── */
+  A.nav = function(){
+    var burger = document.querySelector('.nav__burger');
+    var menu   = document.querySelector('.nav__mobile');
+    var prog   = document.querySelector('.nav__progress');
+    var open   = false;
+    if(burger && menu){
+      burger.addEventListener('click',function(){
+        open = !open;
+        burger.setAttribute('aria-expanded', String(open));burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+        if(open){ menu.hidden = false; document.body.style.overflow = 'hidden'; }
+        else    { menu.hidden = true;  document.body.style.overflow = ''; }
+      });
+      document.addEventListener('keydown',function(e){
+        if(e.key==='Escape'&&open){ open=false; menu.hidden=true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow=''; }
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click',function(){ open=false; menu.hidden=true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow=''; });
+      });
+    }
+    /* Thermomètre de progression */
+    if(prog){
+      var ORDER = ['index','approche','expertises','cas-clients','fondateur','contact'];
+      var v = [];
+      try{ v = JSON.parse(sessionStorage.getItem('aytis_v')||'[]'); } catch(e){}
+      if(v.indexOf('contact') === -1) v.push('contact');
+      try{ sessionStorage.setItem('aytis_v', JSON.stringify(v)); } catch(e){}
+      var mx = -1;
+      v.forEach(function(k){ var i = ORDER.indexOf(k); if(i>mx) mx=i; });
+      if(mx >= 0) prog.style.width = ((mx+1)/ORDER.length*100) + '%';
+    }
+  };
+
+  /* ── FORMULAIRE ──────────────────────────────────────────
+     Soumission à brancher sur un service réel (endpoint, etc.)
+     Ici : validation native + état de confirmation visuel.    */
+  A.form = function(){
+    var form = document.getElementById('contact-form');
+    if(!form) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      var btn = form.querySelector('button[type="submit"]');
+      var original = btn.textContent;
+      btn.textContent = 'Demande envoyée';
+      btn.disabled = true;
+      setTimeout(function(){ btn.textContent = original; btn.disabled = false; form.reset(); }, 2600);
+    });
+  };
+
+  document.addEventListener('DOMContentLoaded', function(){
+    A.reveal();
+    A.nav();
+    A.form();
+  });
+
+})(window.AYTIS = window.AYTIS || {});
+</script>
+<script>
+(function(){
+  var linksWrap = document.querySelector('.nav__links');
+  if(!linksWrap) return;
+  var highlight = linksWrap.querySelector('.nav__highlight');
+  var links = Array.prototype.slice.call(linksWrap.querySelectorAll('.nav__link'));
+  var current = linksWrap.querySelector('.nav__link.current');
+
+  function moveTo(el){
+    if(!el || !highlight) return;
+    highlight.style.left = el.offsetLeft + 'px';
+    highlight.style.width = el.offsetWidth + 'px';
+  }
+  function showCurrentOrHide(){
+    if(current){ moveTo(current); linksWrap.classList.add('is-ready'); }
+    else { linksWrap.classList.remove('is-ready'); }
+  }
+
+  if(links.length){
+    showCurrentOrHide();
+    links.forEach(function(link){
+      link.addEventListener('mouseenter', function(){
+        moveTo(link);
+        linksWrap.classList.add('is-ready');
+      });
+    });
+    linksWrap.addEventListener('mouseleave', showCurrentOrHide);
+    window.addEventListener('resize', showCurrentOrHide);
+  }
+
+})();
+</script>
+<script>
+(function(){
+  var navEl = document.querySelector('.nav');
+  if(!navEl) return;
+  var lastY = window.scrollY, ticking = false;
+  function isMenuOpen(){ return document.body.style.overflow === 'hidden'; }
+  var root = document.documentElement;
+  function onScroll(){
+    var y = window.scrollY;
+    var scrolled = y > 40;
+    navEl.classList.toggle('nav--scrolled', scrolled);
+    root.classList.toggle('is-nav-scrolled', scrolled);
+    if(!isMenuOpen()){
+      var hidden = (y > lastY && y > 140);
+      navEl.classList.toggle('nav--hidden', hidden);
+      /* La barre d'onglets sticky s'appuie sur cet état pour recaler sa position */
+      root.classList.toggle('is-nav-hidden', hidden);
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+})();
+</script>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
+        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+
+<style>
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9999;
+  background:var(--dark,#0D0C0A);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:16px 0;
+  animation:cb-slide .35s cubic-bezier(.4,0,.2,1);
+}
+@keyframes cb-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.cookie-banner[hidden]{display:none}
+.cookie-banner__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+}
+.cookie-banner__content{flex:1;min-width:0}
+.cookie-banner__text{
+  font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.55);margin:0;
+}
+.cookie-banner__link{
+  color:var(--gold,#8C6D3F);text-decoration:underline;text-underline-offset:2px;
+  white-space:nowrap;margin-left:6px;
+}
+.cookie-banner__close{
+  flex-shrink:0;
+  background:transparent;color:rgba(255,255,255,.7);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:4px;padding:8px 20px;
+  font-size:12px;font-family:inherit;font-weight:500;letter-spacing:.04em;
+  cursor:pointer;white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.cookie-banner__close:hover{border-color:var(--gold,#8C6D3F);color:#fff}
+@media(max-width:768px){
+  .cookie-banner__inner{padding:0 24px;gap:16px}
+  .cookie-banner__text{font-size:12px}
+}
+</style>
+
+<script>
+(function(){
+  var KEY = 'aytis_cookie_info';
+  var banner = document.getElementById('cookie-banner');
+  var closeBtn = document.getElementById('cookie-close');
+  if(!banner) return;
+  try {
+    if(localStorage.getItem(KEY) === '1') return;
+  } catch(e) {}
+  banner.removeAttribute('hidden');
+  if(closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      banner.setAttribute('hidden','');
+      try { localStorage.setItem(KEY, '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
+
+  /* ── 1. Barre de progression de lecture ─────────────────── */
+  if(!reduce){
+    var bar = document.createElement('div');
+    bar.className = 'wow-progress';
+    document.body.appendChild(bar);
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* ── 2. Compteurs animés ────────────────────────────────── */
+  var COUNTER_SEL = ['.hero__mn','.diff-stat__num','.cas__meta-chiffre',
+                     '.mission-actuelle__stat-num','.hero-ex__mn'];
+  function animateCounter(el){
+    if(el.dataset.wowDone) return;
+    /* on ne touche qu'au premier nœud texte : les suffixes (%, +, ×) restent intacts */
+    var node = null;
+    for(var i=0;i<el.childNodes.length;i++){
+      if(el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim() !== ''){ node = el.childNodes[i]; break; }
+    }
+    if(!node) return;
+    var raw = node.nodeValue.trim();
+    var m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if(!m) return;
+    el.dataset.wowDone = '1';
+    var pre = m[1], target = parseInt(m[2],10), post = m[3];
+    if(reduce){ return; }
+    var dur = 1400, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      node.nodeValue = pre + Math.round(target * eased) + post;
+      if(p < 1){ window.requestAnimationFrame(step); }
+      else { node.nodeValue = pre + target + post; el.classList.add('wow-counted'); }
+    }
+    node.nodeValue = pre + '0' + post;
+    window.requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll(COUNTER_SEL.join(','));
+  if(counters.length && 'IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  /* ── 3. Cartes en relief 3D + halo au curseur ───────────── */
+  var CARD_SEL = ['.cas-dossier','.exp-panel__visual','.engagement-card',
+                  '.modes__card','.clarity-card','.sommaire__item','.autorite-v2__item',
+                  '.synthese__col','.diagnostic__card'];
+  var cards = document.querySelectorAll(CARD_SEL.join(','));
+  cards.forEach(function(card){
+    if(reduce || coarse) return;
+    card.classList.add('wow-tilt');
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.classList.add('is-tilting');
+      var rx = (0.5 - py) * 7;   /* inclinaison volontairement contenue */
+      var ry = (px - 0.5) * 7;
+      card.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(6px)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.classList.remove('is-tilting');
+      card.style.transform = 'perspective(1100px) rotateX(0) rotateY(0) translateZ(0)';
+    });
+  });
+
+  /* ── 4. Projecteur sur les sections sombres ─────────────── */
+  var SPOT_SEL = ['.mv-section','.demarche','.cta-final','.mission-actuelle','.sm05','.hero-f'];
+  document.querySelectorAll(SPOT_SEL.join(',')).forEach(function(sec){
+    if(reduce || coarse) return;
+    sec.classList.add('wow-spot');
+    if(getComputedStyle(sec).position === 'static'){ sec.style.position = 'relative'; }
+    sec.addEventListener('mousemove', function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty('--sx', (e.clientX - r.left)+'px');
+      sec.style.setProperty('--sy', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* ── 5. Fil conducteur du parcours (page Fondateur) ─────── */
+  var jalons = document.querySelectorAll('.jalon');
+  if(jalons.length > 1 && !reduce){
+    var host = jalons[0].parentNode;
+    if(getComputedStyle(host).position === 'static'){ host.style.position = 'relative'; }
+    var spine = document.createElement('div');
+    spine.className = 'wow-spine';
+    var fill = document.createElement('div');
+    fill.className = 'wow-spine__fill';
+    spine.appendChild(fill);
+    host.appendChild(spine);
+    var st = false;
+    window.addEventListener('scroll', function(){
+      if(st) return; st = true;
+      window.requestAnimationFrame(function(){
+        var r = host.getBoundingClientRect();
+        var total = r.height - window.innerHeight*0.4;
+        var done = Math.min(Math.max(-r.top + window.innerHeight*0.6, 0), total);
+        fill.style.height = (total > 0 ? (done/total)*100 : 0) + '%';
+        st = false;
+      });
+    }, {passive:true});
+  }
+
+
+  /* ── 7. Apparition en cascade des éléments révélés ──────── */
+  if('IntersectionObserver' in window){
+    var groups = new WeakMap();
+    var ro = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target;
+        var parent = el.parentNode;
+        var idx = groups.get(el);
+        if(idx === undefined){
+          var sibs = Array.prototype.filter.call(parent.children, function(s){ return s.hasAttribute && s.hasAttribute('data-r'); });
+          idx = sibs.indexOf(el); if(idx < 0) idx = 0;
+          groups.set(el, idx);
+        }
+        setTimeout(function(){ el.classList.add('on'); }, Math.min(idx,6) * 90);
+        ro.unobserve(el);
+      });
+    }, {threshold:0.06, rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-r]').forEach(function(el){ ro.observe(el); });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+</html>

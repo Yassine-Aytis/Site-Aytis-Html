@@ -1,0 +1,6 @@
+# robots.txt — AYTIS
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.aytis.fr/sitemap.xml
