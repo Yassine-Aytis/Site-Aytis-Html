@@ -18,8 +18,10 @@
   <meta name="twitter:title" content="Cas Clients — AYTIS · Des transformations réellement menées">
   <meta name="twitter:description" content="AYTIS — Des projets réels. Des complexités réelles. Études de transformation : structuration, pilotage, conception.">
   <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
-  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -79,9 +81,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
    ═══════════════════════════════════════════════════════════ */
 .nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
 .nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
-.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
 .nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
-.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 
 .nav__link:hover,.nav__link.current{color:var(--char)}
 .nav__link.current{font-weight:600}
@@ -116,7 +118,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .hero-cc__overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:24px;opacity:0;animation:fadeUp .6s .35s var(--ease-out) forwards}
 .hero-cc__hl{font-family:var(--f-d);font-size:clamp(42px,5.2vw,72px);font-weight:600;line-height:1.12;letter-spacing:-.02em;color:#fff;max-width:840px;margin-bottom:28px;opacity:0;animation:fadeUp .8s .5s var(--ease-out) forwards}
 .hero-cc__hl em{font-style:italic;font-weight:400;color:rgba(255,255,255,.6)}
-.hero-cc__sub{font-size:17px;line-height:1.72;color:rgba(255,255,255,.48);max-width:560px;opacity:0;animation:fadeUp .6s .8s var(--ease-out) forwards}
+.hero-cc__sub{font-size:16px;line-height:1.72;color:rgba(255,255,255,.48);max-width:560px;opacity:0;animation:fadeUp .6s .8s var(--ease-out) forwards}
 @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
 /* ═══════════════════════════════════════════════════════════
@@ -192,10 +194,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .cas--2 .cas__meta-col{border-color:rgba(255,255,255,.1)}
 .cas--3 .cas__meta-col{border-color:var(--line)}
 .cas__meta-col:last-child{border-right:none;padding-right:0}
-.cas__meta-label{font-family:var(--f-m);font-size:9px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.cas__meta-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
 .cas--1 .cas__meta-label,.cas--3 .cas__meta-label{color:var(--faint)}
 .cas--2 .cas__meta-label{color:rgba(255,255,255,.3)}
-.cas__meta-value{font-size:14px;line-height:1.55;font-weight:500}
+.cas__meta-value{font-size:15px;line-height:1.55;font-weight:500}
 .cas--1 .cas__meta-value,.cas--3 .cas__meta-value{color:var(--steel)}
 .cas--2 .cas__meta-value{color:rgba(255,255,255,.7)}
 .cas__meta-chiffre{font-family:var(--f-d);font-size:30px;font-weight:600;letter-spacing:-.02em}
@@ -253,7 +255,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .cas__artifact svg{display:block;width:100%}
 .cas__artifact-cap{
   padding:10px 18px;border-top:1px solid;
-  font-family:var(--f-m);font-size:9px;letter-spacing:.06em;text-transform:uppercase;
+  font-family:var(--f-m);font-size:10px;letter-spacing:.06em;text-transform:uppercase;
 }
 .cas--1 .cas__artifact-cap,.cas--3 .cas__artifact-cap{border-color:var(--line);color:var(--faint)}
 .cas--2 .cas__artifact-cap{border-color:rgba(255,255,255,.08);color:rgba(255,255,255,.28)}
@@ -280,11 +282,11 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .cas__fragment-head{background:var(--dark);padding:14px 20px;display:flex;align-items:center;justify-content:between;gap:12px}
 .cas__fragment-id{font-family:var(--f-m);font-size:11px;color:#6EE7B7;letter-spacing:.06em}
-.cas__fragment-sub{font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.3);letter-spacing:.04em;margin-left:auto}
+.cas__fragment-sub{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);letter-spacing:.04em;margin-left:auto}
 .cas__fragment-body{padding:20px 24px}
-.cas__fragment-role{font-size:14px;line-height:1.6;color:var(--char);font-weight:500;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.cas__fragment-role{font-size:15px;line-height:1.6;color:var(--char);font-weight:500;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .cas__fragment-criterion{display:flex;align-items:flex-start;gap:10px;padding:8px 0;font-size:13px;line-height:1.55;color:var(--steel)}
-.cas__fragment-check{width:14px;height:14px;border-radius:2px;background:var(--forest-light);border:1.5px solid var(--forest);flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--forest);font-weight:700}
+.cas__fragment-check{width:14px;height:14px;border-radius:2px;background:var(--forest-light);border:1.5px solid var(--forest);flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--forest);font-weight:700}
 
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}[data-r]{opacity:1;transform:none}}
 
@@ -299,9 +301,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .synthese__header p{font-size:16px;color:var(--steel);line-height:1.65;max-width:520px;margin:0 auto}
 .synthese__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .synthese__col{background:var(--bg);padding:32px 28px}
-.synthese__col-label{font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px}
-.synthese__col-title{font-family:var(--f-d);font-size:17px;font-weight:600;color:var(--char);line-height:1.3;letter-spacing:-.01em;margin-bottom:10px}
-.synthese__col-text{font-size:14px;line-height:1.65;color:var(--steel)}
+.synthese__col-label{font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px}
+.synthese__col-title{font-family:var(--f-d);font-size:16px;font-weight:600;color:var(--char);line-height:1.3;letter-spacing:-.01em;margin-bottom:10px}
+.synthese__col-text{font-size:15px;line-height:1.65;color:var(--steel)}
 
 /* ═══════════════════════════════════════════════════════════
    S5 — CTA FINAL
@@ -311,9 +313,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .cta-final__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
 .cta-final__overline{font-family:var(--f-m);font-size:11px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:24px}
 .cta-final__title{font-family:var(--f-d);font-size:clamp(28px,3.4vw,48px);font-weight:600;line-height:1.2;letter-spacing:-.02em;color:#fff;max-width:620px;margin:0 auto 16px}
-.cta-final__sub{font-size:17px;color:rgba(255,255,255,.42);margin-bottom:48px;max-width:460px;margin-left:auto;margin-right:auto}
+.cta-final__sub{font-size:16px;color:rgba(255,255,255,.42);margin-bottom:48px;max-width:460px;margin-left:auto;margin-right:auto}
 .cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:64px}
-.cta-final__sig{font-family:var(--f-d);font-size:13px;font-style:italic;color:rgba(255,255,255,.18);letter-spacing:.04em}
+.cta-final__sig{font-family:var(--f-d);font-size:13px;color:rgba(255,255,255,.18);letter-spacing:.04em}
 .cta-final__sig-dot{color:var(--gold);margin:0 6px}
 
 /* ═══════════════════════════════════════════════════════════
@@ -334,12 +336,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
 .footer__col{display:flex;flex-direction:column;gap:13px}
 .footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
-.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
-.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
-.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
 .footer__link:hover{color:#fff;padding-left:6px}
 .footer__link.current{color:var(--gold);font-weight:600}
-.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
 
 .footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
 .footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -529,7 +531,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <main id="main-content">
 
 <!-- ══════════════════════════════════════════════════════════
-     S1 — HERO
+     S1, HERO
 ════════════════════════════════════════════════════════════ -->
 <section class="hero-cc" aria-label="Page Cas Clients — Introduction">
   <div class="hero-cc__orb hero-cc__orb--1" aria-hidden="true"></div>
@@ -543,12 +545,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     </div>
     <span class="hero-cc__overline">Cas clients</span>
     <h1 class="hero-cc__hl">Des projets réels.<br><em>Des complexités réelles.</em></h1>
-    <p class="hero-cc__sub">Ces cas ne décrivent pas des réussites. Ils documentent des complexités traversées — et ce qu'elles ont produit.</p>
+    <p class="hero-cc__sub">Ces cas ne décrivent pas des réussites. Ils documentent des complexités traversées, et ce qu'elles ont produit.</p>
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S2 — SOMMAIRE
+     S2, SOMMAIRE
 ════════════════════════════════════════════════════════════ -->
 <section class="sommaire" aria-label="Sommaire des trois cas">
   <div class="sommaire__inner">
@@ -566,14 +568,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <a class="sommaire__item" role="listitem" href="#cas-3" data-jump="3">
         <div class="sommaire__item-num">03</div>
         <span class="sommaire__item-org">Bouygues Immobilier · Projets applicatifs</span>
-        <p class="sommaire__item-theme">L'autre côté du miroir — ce que deviennent les specs en delivery.</p>
+        <p class="sommaire__item-theme">L'autre côté du miroir : ce que deviennent les specs en delivery.</p>
       </a>
     </div>
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     CAS 1 — ORDRE DES AVOCATS DE PARIS (ODA / CARPA)
+     CAS 1, ORDRE DES AVOCATS DE PARIS (ODA / CARPA)
 ════════════════════════════════════════════════════════════ -->
 <section class="cas cas--1" id="cas-1" aria-label="Cas client 1">
   <div class="cas__watermark" aria-hidden="true">2</div>
@@ -585,14 +587,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="cas__org-name">Ordre des Avocats de Paris (ODA / CARPA)</span>
       </div>
       <p class="cas__tension">
-        Une modernisation globale du système d'information, déployée sur deux fronts — un espace privé pour les avocats, un back-office pour les gestionnaires — avec un objectif central : dématérialiser et standardiser les processus pour un parcours fluide de bout en bout, en facilitant les échanges entre avocats et gestionnaires.
+        Une modernisation globale du système d'information, déployée sur deux fronts, un espace privé pour les avocats et un back-office pour les gestionnaires, avec un objectif central : dématérialiser et standardiser les processus pour un parcours fluide de bout en bout, en facilitant les échanges entre avocats et gestionnaires.
       </p>
     </div>
 
     <div class="cas__meta" data-r data-d="1">
       <div class="cas__meta-col">
         <span class="cas__meta-label">Organisation</span>
-        <p class="cas__meta-value">Ordre des Avocats de Paris (ODA / CARPA) — espace avocat et back-office gestionnaire</p>
+        <p class="cas__meta-value">Ordre des Avocats de Paris (ODA / CARPA) · espace avocat et back-office gestionnaire</p>
       </div>
       <div class="cas__meta-col">
         <span class="cas__meta-label">Approche</span>
@@ -601,7 +603,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <div class="cas__meta-col">
         <span class="cas__meta-label">Le chiffre</span>
         <div class="cas__meta-chiffre">1</div>
-        <p class="cas__meta-chiffre-label">SI unique couvert de bout en bout — front avocat et back-office gestionnaire</p>
+        <p class="cas__meta-chiffre-label">SI unique couvert de bout en bout · front avocat et back-office gestionnaire</p>
       </div>
     </div>
 
@@ -617,7 +619,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Situation initiale</span>
           <h3 class="cas__moment-title">Une architecture existante, à moderniser de bout en bout.</h3>
-          <p class="cas__moment-body">Le système reposait sur une architecture fonctionnelle déjà en place, mais construite autour de dossiers papier et d'échanges manuels entre avocats et gestionnaires. La modernisation visée touchait l'ensemble du SI — dématérialiser les démarches, standardiser les processus, fluidifier un parcours qui restait encore largement administratif.</p>
+          <p class="cas__moment-body">Le système reposait sur une architecture fonctionnelle déjà en place, mais construite autour de dossiers papier et d'échanges manuels entre avocats et gestionnaires. La modernisation visée touchait l'ensemble du SI, dématérialiser les démarches, standardiser les processus, fluidifier un parcours qui restait encore largement administratif.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -645,7 +647,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
               <!-- Aucun centre — message du chaos -->
               <text x="230" y="150" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(192,57,43,.5)" font-weight="500">Aucun document ne réunit ces 5 perspectives</text>
             </svg>
-            <div class="cas__artifact-cap">Vue avant intervention — démarches encore administratives, parcours à dématérialiser</div>
+            <div class="cas__artifact-cap">Vue avant intervention · démarches encore administratives, parcours à dématérialiser</div>
           </div>
         </div>
       </div>
@@ -658,7 +660,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Contraintes et complexité rencontrée</span>
           <h3 class="cas__moment-title">Standardiser des processus denses, sans perdre en fluidité.</h3>
-          <p class="cas__moment-body">Éligibilité, mise en relation, suivi de dossier, clôture — chaque domaine fonctionnel portait sa propre densité de processus, ses propres exceptions, ses interactions spécifiques entre avocats et gestionnaires. Le défi n'était pas de partir de rien, mais de standardiser un ensemble de parcours existants pour qu'ils deviennent fluides de bout en bout, sans perdre la richesse fonctionnelle déjà en place.</p>
+          <p class="cas__moment-body">Éligibilité, mise en relation, suivi de dossier, clôture : chaque domaine fonctionnel portait sa propre densité de processus, ses propres exceptions et ses interactions spécifiques entre avocats et gestionnaires. Le défi n'était pas de partir de rien, mais de standardiser un ensemble de parcours existants pour qu'ils deviennent fluides de bout en bout, sans perdre la richesse fonctionnelle déjà en place.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -709,7 +711,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Intervention AYTIS</span>
           <h3 class="cas__moment-title">Structurer et formaliser, domaine par domaine.</h3>
-          <p class="cas__moment-body">Série d'ateliers métier, domaine par domaine, pour préciser chaque processus à dématérialiser et arbitrer les points de friction entre avocats et gestionnaires. Story Mapping pour organiser les parcours en architecture lisible. Conception détaillée de l'ensemble des User Stories Enterprise Grade, avec critères d'acceptation vérifiables — un référentiel directement exploitable par les équipes de développement.</p>
+          <p class="cas__moment-body">Série d'ateliers métier, domaine par domaine, pour préciser chaque processus à dématérialiser et arbitrer les points de friction entre avocats et gestionnaires. Story Mapping pour organiser les parcours en architecture lisible. Conception détaillée de l'ensemble des User Stories Enterprise Grade, avec critères d'acceptation vérifiables, un référentiel directement exploitable par les équipes de développement.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -742,7 +744,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
               <text x="32" y="156" font-family="-apple-system,sans-serif" font-size="11.5" fill="#2C2925" font-weight="500">L'ensemble des parcours métier extraits des ateliers, structurés en architecture</text>
               <text x="32" y="172" font-family="-apple-system,sans-serif" font-size="10.5" fill="#4A5568">unique — chaque règle tracée jusqu'à son origine et son détenteur initial</text>
             </svg>
-            <div class="cas__artifact-cap">Story Map en cours de construction — l'ensemble du périmètre en formalisation</div>
+            <div class="cas__artifact-cap">Story Map en cours de construction · l'ensemble du périmètre en formalisation</div>
           </div>
         </div>
       </div>
@@ -797,14 +799,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     <!-- Résultat encart -->
     <div class="cas__resultat" data-r>
       <span class="cas__resultat-label">Ce que les équipes ont reçu</span>
-      <p class="cas__resultat-text">L'ensemble du périmètre fonctionnel — espace avocat et back-office gestionnaire — formalisé en User Stories Enterprise Grade, directement exploitables pour le développement.</p>
+      <p class="cas__resultat-text">L'ensemble du périmètre fonctionnel, espace avocat et back-office gestionnaire, formalisé en User Stories Enterprise Grade, directement exploitables pour le développement.</p>
 
       <!-- Fragment livrable réel -->
       <div class="cas__fragment">
         <div class="cas__fragment-doc">
           <div class="cas__fragment-head">
             <span class="cas__fragment-id">#US-032</span>
-            <span class="cas__fragment-sub">Inscription au volontariat — espace avocat</span>
+            <span class="cas__fragment-sub">Inscription au volontariat · espace avocat</span>
           </div>
           <div class="cas__fragment-body">
             <p class="cas__fragment-role">En tant qu'avocat, je souhaite pouvoir m'inscrire au volontariat directement depuis mon espace privé, afin de ne plus avoir à constituer un dossier papier comme c'est le cas actuellement.</p>
@@ -825,7 +827,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     CAS 2 — CIBTP FRANCE
+     CAS 2, CIBTP FRANCE
 ════════════════════════════════════════════════════════════ -->
 <section class="cas cas--2" id="cas-2" aria-label="Cas client 2">
   <div class="cas__watermark" aria-hidden="true">24</div>
@@ -837,7 +839,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="cas__org-name">CIBTP France · Programme national</span>
       </div>
       <p class="cas__tension">
-        Un programme de migration et d'unification du système d'information pour l'ensemble des caisses historiquement décentralisées — mené en parallèle d'un projet réglementaire à échéance imposée, la DSN, sans interrompre les opérations en cours.
+        Un programme de migration et d'unification du système d'information pour l'ensemble des caisses historiquement décentralisées. Il a été mené en parallèle d'un projet réglementaire à échéance imposée, la DSN, sans interrompre les opérations en cours.
       </p>
     </div>
 
@@ -853,7 +855,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <div class="cas__meta-col">
         <span class="cas__meta-label">Le chiffre</span>
         <div class="cas__meta-chiffre">24</div>
-        <p class="cas__meta-chiffre-label">mois pour ce programme de migration — l'un des chantiers menés durant un engagement de plusieurs années auprès du réseau</p>
+        <p class="cas__meta-chiffre-label">mois pour ce programme de migration, l'un des chantiers menés durant un engagement de plusieurs années auprès du réseau</p>
       </div>
     </div>
 
@@ -868,7 +870,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Situation initiale</span>
           <h3 class="cas__moment-title">Un réseau national de caisses, chacune avec son histoire propre.</h3>
-          <p class="cas__moment-body">CIBTP France fonctionnait comme un réseau de caisses organisées de façon décentralisée, chacune ayant développé ses pratiques et ses systèmes sur plusieurs décennies. Cette organisation avait du sens historiquement — mais elle devenait un obstacle face à une transformation qui devait désormais converger vers un système d'information unique.</p>
+          <p class="cas__moment-body">CIBTP France fonctionnait comme un réseau de caisses organisées de façon décentralisée, chacune ayant développé ses pratiques et ses systèmes sur plusieurs décennies. Cette organisation avait du sens historiquement, mais elle devenait un obstacle face à une transformation qui devait désormais converger vers un système d'information unique.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -891,7 +893,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
               <text x="230" y="160" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(192,57,43,.55)" font-weight="500">Un réseau national à faire converger sans interrompre l'activité</text>
             </svg>
-            <div class="cas__artifact-cap">État initial — réseau décentralisé, aucun système d'information unique</div>
+            <div class="cas__artifact-cap">État initial · réseau décentralisé, aucun système d'information unique</div>
           </div>
         </div>
       </div>
@@ -904,7 +906,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Contraintes et complexité rencontrée</span>
           <h3 class="cas__moment-title">Deux trajectoires à mener de front, sans qu'elles se percutent.</h3>
-          <p class="cas__moment-body">Le programme de migration et d'unification du SI suivait sa propre logique, sur son propre calendrier. En parallèle, le projet DSN imposait une échéance réglementaire externe, avec son impact propre sur les processus métier de chaque caisse. Ce type de programme ne se pilote pas avec des spécifications uniquement — il fallait que les deux trajectoires avancent sans se neutraliser, ni se télescoper sur les ressources ou le calendrier.</p>
+          <p class="cas__moment-body">Le programme de migration et d'unification du SI suivait sa propre logique, sur son propre calendrier. En parallèle, le projet DSN imposait une échéance réglementaire externe, avec son impact propre sur les processus métier de chaque caisse. Ce type de programme ne se pilote pas avec des spécifications uniquement, il fallait que les deux trajectoires avancent sans se neutraliser, ni se télescoper sur les ressources ou le calendrier.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -928,7 +930,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
               <text x="400" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="rgba(255,255,255,.3)">M24</text>
               <text x="230" y="148" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(255,255,255,.45)">Deux calendriers à tenir simultanément, sans les opposer</text>
             </svg>
-            <div class="cas__artifact-cap">Migration SI et projet DSN — deux trajectoires menées en parallèle</div>
+            <div class="cas__artifact-cap">Migration SI et projet DSN · deux trajectoires menées en parallèle</div>
           </div>
         </div>
       </div>
@@ -941,7 +943,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Intervention</span>
           <h3 class="cas__moment-title">Sécuriser les deux trajectoires, sans sacrifier l'une à l'autre.</h3>
-          <p class="cas__moment-body">Structuration des besoins de chaque caisse pour le programme de migration, coordination transverse entre des acteurs aux pratiques historiquement différentes, mise en place d'une gouvernance avec pilotage dédié — capable d'absorber en parallèle l'échéance réglementaire DSN sans qu'elle ne vienne percuter le calendrier de migration. Chaque arbitrage documenté au moment où il est pris — l'alignement des acteurs n'était pas un objectif secondaire, c'était la condition pour tenir les deux calendriers.</p>
+          <p class="cas__moment-body">Structuration des besoins de chaque caisse pour le programme de migration, coordination transverse entre des acteurs aux pratiques historiquement différentes, mise en place d'une gouvernance avec pilotage dédié, capable d'absorber en parallèle l'échéance réglementaire DSN sans qu'elle ne vienne percuter le calendrier de migration. Chaque arbitrage documenté au moment où il est pris, l'alignement des acteurs n'était pas un objectif secondaire, c'était la condition pour tenir les deux calendriers.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -963,7 +965,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
               <text x="30" y="162" font-family="-apple-system,sans-serif" font-size="10" fill="rgba(255,255,255,.55)">Chaque décision rattachée à son origine — retrouvable à tout moment</text>
               <text x="30" y="174" font-family="-apple-system,sans-serif" font-size="9" fill="rgba(255,255,255,.3)">par n'importe quel membre du programme, même 6 mois après.</text>
             </svg>
-            <div class="cas__artifact-cap">Journal des décisions — gouvernance en cours sur le programme</div>
+            <div class="cas__artifact-cap">Journal des décisions · gouvernance en cours sur le programme</div>
           </div>
         </div>
       </div>
@@ -976,7 +978,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Transformation</span>
           <h3 class="cas__moment-title">Deux programmes tenus de front, sans perte de cohérence sur aucun des deux.</h3>
-          <p class="cas__moment-body">Le programme de migration a avancé sur 24 mois sans que le projet DSN, mené en parallèle, ne crée de rupture sur l'un ou l'autre calendrier. Chaque acteur du réseau savait pourquoi telle décision avait été prise, même s'il n'était pas dans la salle au moment où elle l'a été — la traçabilité avait remplacé la dépendance à la mémoire individuelle.</p>
+          <p class="cas__moment-body">Le programme de migration a avancé sur 24 mois sans que le projet DSN, mené en parallèle, ne crée de rupture sur l'un ou l'autre calendrier. Chaque acteur du réseau savait pourquoi telle décision avait été prise, même s'il n'était pas dans la salle au moment où elle l'a été, la traçabilité avait remplacé la dépendance à la mémoire individuelle.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -1013,14 +1015,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
     <div class="cas__resultat" data-r>
       <span class="cas__resultat-label">Contribution au programme</span>
-      <p class="cas__resultat-text">Le programme de migration mené à son terme, l'échéance réglementaire DSN tenue en parallèle, l'alignement maintenu sur la durée entre toutes les caisses du réseau — chaque arbitrage documenté et tracé jusqu'à son origine dans les besoins initiaux.</p>
+      <p class="cas__resultat-text">Le programme de migration mené à son terme, l'échéance réglementaire DSN tenue en parallèle, l'alignement maintenu sur la durée entre toutes les caisses du réseau, chaque arbitrage documenté et tracé jusqu'à son origine dans les besoins initiaux.</p>
     </div>
 
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     CAS 3 — BOUYGUES IMMOBILIER
+     CAS 3, BOUYGUES IMMOBILIER
 ════════════════════════════════════════════════════════════ -->
 <section class="cas cas--3" id="cas-3" aria-label="Cas client 3">
   <div class="cas__watermark" aria-hidden="true">3</div>
@@ -1032,7 +1034,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="cas__org-name">Bouygues Immobilier · Projets applicatifs</span>
       </div>
       <p class="cas__tension">
-        Concevoir une spécification est un exercice. Savoir ce qu'elle devient une fois entre les mains des équipes de développement en est un autre — c'est sur cet écart qu'AYTIS a construit sa valeur.
+        Concevoir une spécification est un exercice. Savoir ce qu'elle devient une fois entre les mains des équipes de développement en est un autre. C'est sur cet écart qu'AYTIS a construit sa valeur.
       </p>
     </div>
 
@@ -1043,12 +1045,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       </div>
       <div class="cas__meta-col">
         <span class="cas__meta-label">Valeur unique</span>
-        <p class="cas__meta-value">Connaissance précise de l'autre côté du miroir — la réalité du delivery</p>
+        <p class="cas__meta-value">Connaissance précise de l'autre côté du miroir · la réalité du delivery</p>
       </div>
       <div class="cas__meta-col">
         <span class="cas__meta-label">Le chiffre</span>
         <div class="cas__meta-chiffre">3</div>
-        <p class="cas__meta-chiffre-label">phases couvertes — conception, delivery, retour d'expérience</p>
+        <p class="cas__meta-chiffre-label">phases couvertes · conception, delivery, retour d'expérience</p>
       </div>
     </div>
 
@@ -1062,8 +1064,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         </div>
         <div class="cas__moment-content">
           <span class="cas__moment-label">Situation initiale</span>
-          <h3 class="cas__moment-title">Des spécifications qui se lisaient bien — et se comprenaient mal.</h3>
-          <p class="cas__moment-body">L'environnement projet était structuré, les acteurs nombreux. Mais l'écart entre ce qui était écrit dans les spécifications et ce que les équipes de développement en comprenaient restait invisible à la rédaction — ce sont les contraintes concrètes du delivery, pas la qualité apparente du document, qui révélaient l'imprécision.</p>
+          <h3 class="cas__moment-title">Des spécifications qui se lisaient bien, et se comprenaient mal.</h3>
+          <p class="cas__moment-body">L'environnement projet était structuré, les acteurs nombreux. Mais l'écart entre ce qui était écrit dans les spécifications et ce que les équipes de développement en comprenaient restait invisible à la rédaction, ce sont les contraintes concrètes du delivery, pas la qualité apparente du document, qui révélaient l'imprécision.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -1093,8 +1095,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         </div>
         <div class="cas__moment-content">
           <span class="cas__moment-label">Contraintes et complexité rencontrée</span>
-          <h3 class="cas__moment-title">L'autre côté du miroir — la réalité du delivery au quotidien.</h3>
-          <p class="cas__moment-body">L'intervention a couvert trois phases distinctes : conception, delivery, retour d'expérience. Cette continuité a permis d'observer directement les contraintes concrètes des équipes de développement — leurs délais, leurs arbitrages techniques, ce qui les force à interpréter une spécification plutôt que de la suivre. Une observation que peu de consultants en structuration mènent jusqu'au bout.</p>
+          <h3 class="cas__moment-title">L'autre côté du miroir : la réalité du delivery au quotidien.</h3>
+          <p class="cas__moment-body">L'intervention a couvert trois phases distinctes : conception, delivery, retour d'expérience. Cette continuité a permis d'observer directement les contraintes concrètes des équipes de développement, leurs délais, leurs arbitrages techniques, ce qui les force à interpréter une spécification plutôt que de la suivre. Une observation que peu de consultants en structuration mènent jusqu'au bout.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -1128,7 +1130,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas__moment-content">
           <span class="cas__moment-label">Ce que cette intervention a donné à AYTIS</span>
           <h3 class="cas__moment-title">La connaissance précise de l'autre côté du miroir.</h3>
-          <p class="cas__moment-body">Cette intervention a donné à AYTIS quelque chose que peu de consultants en structuration possèdent : savoir exactement ce que deviennent les spécifications entre les mains des équipes qui construisent, et quelles contraintes les forcent à interpréter plutôt qu'à exécuter. Cette connaissance se traduit directement dans la conception : des spécifications pensées pour être suivies, pas seulement lues — et cela change durablement la façon de concevoir chaque livrable, sur chaque mission suivante.</p>
+          <p class="cas__moment-body">Cette intervention a donné à AYTIS quelque chose que peu de consultants en structuration possèdent : savoir exactement ce que deviennent les spécifications entre les mains des équipes qui construisent, et quelles contraintes les forcent à interpréter plutôt qu'à exécuter. Cette connaissance se traduit directement dans la conception : des spécifications pensées pour être suivies, pas seulement lues, et cela change durablement la façon de concevoir chaque livrable, sur chaque mission suivante.</p>
         </div>
         <div class="cas__moment-visual">
           <div class="cas__artifact">
@@ -1166,14 +1168,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
     <div class="cas__resultat" data-r>
       <span class="cas__resultat-label">Ce que cette intervention a donné à AYTIS</span>
-      <p class="cas__resultat-text">La capacité à concevoir des spécifications qui restent exploitables une fois confiées aux équipes de développement — en connaissant les deux faces du processus, celle de la rédaction et celle de la construction.</p>
+      <p class="cas__resultat-text">La capacité à concevoir des spécifications qui restent exploitables une fois confiées aux équipes de développement, en connaissant les deux faces du processus : celle de la rédaction et celle de la construction.</p>
     </div>
 
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S4 — SYNTHÈSE
+     S4, SYNTHÈSE
 ════════════════════════════════════════════════════════════ -->
 <section class="synthese" aria-label="Ce qui relie ces trois cas">
   <div class="synthese__inner">
@@ -1195,14 +1197,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <div class="synthese__col">
         <span class="synthese__col-label">Constante 03</span>
         <h3 class="synthese__col-title">Chaque livrable restait exploitable</h3>
-        <p class="synthese__col-text">Règles métier, décisions de gouvernance, spécifications — conçus pour être utilisés directement, pas seulement pour être lus.</p>
+        <p class="synthese__col-text">Règles métier, décisions de gouvernance, spécifications : conçus pour être utilisés directement, pas seulement pour être lus.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S5 — CTA FINAL
+     S5, CTA FINAL
 ════════════════════════════════════════════════════════════ -->
 <section class="cta-final" aria-label="Contact AYTIS">
   <div class="cta-final__inner">
@@ -1238,7 +1240,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="footer__col footer__col--brand">
         <span class="footer__brand">AYTIS</span>
-        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+        <p class="footer__brand-text">Conseil en structuration de projets IT : comprendre, structurer et concevoir des solutions réellement exploitables.</p>
       </div>
 
       <nav class="footer__col" aria-label="Navigation secondaire">
@@ -1409,7 +1411,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <p class="cookie-banner__text">
         Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
         Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
-        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        pour mémoriser votre navigation. Aucun consentement n'est requis pour cet usage.
         <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
       </p>
     </div>
