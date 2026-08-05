@@ -819,7 +819,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </div>
 
   <div class="form-card" data-r data-d="1">
-    <form id="contact-form" novalidate>
+    <form id="contact-form" action="https://formspree.io/f/mljrerpr" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="Nouvelle demande de contact — Site AYTIS">
       <div class="field-row">
         <div class="field">
           <label class="field__label" for="f-nom">Nom <span class="field__req">*</span></label>
@@ -1010,19 +1011,36 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   };
 
   /* ── FORMULAIRE ──────────────────────────────────────────
-     Soumission à brancher sur un service réel (endpoint, etc.)
-     Ici : validation native + état de confirmation visuel.    */
+     Envoi réel via Formspree — pas de rechargement de page,
+     confirmation visuelle uniquement après succès effectif. */
   A.form = function(){
     var form = document.getElementById('contact-form');
     if(!form) return;
     form.addEventListener('submit', function(e){
       e.preventDefault();
       if(!form.checkValidity()){ form.reportValidity(); return; }
+
       var btn = form.querySelector('button[type="submit"]');
       var original = btn.textContent;
-      btn.textContent = 'Demande envoyée';
+      btn.textContent = 'Envoi en cours…';
       btn.disabled = true;
-      setTimeout(function(){ btn.textContent = original; btn.disabled = false; form.reset(); }, 2600);
+
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function(response){
+        if(response.ok){
+          btn.textContent = 'Demande envoyée';
+          setTimeout(function(){ btn.textContent = original; btn.disabled = false; form.reset(); }, 2600);
+        } else {
+          throw new Error('Réponse serveur invalide');
+        }
+      }).catch(function(){
+        btn.textContent = 'Échec — réessayez ou écrivez-nous';
+        btn.disabled = false;
+        setTimeout(function(){ btn.textContent = original; }, 3500);
+      });
     });
   };
 
