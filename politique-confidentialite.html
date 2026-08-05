@@ -18,8 +18,10 @@
   <meta name="twitter:title" content="Politique de confidentialité — AYTIS">
   <meta name="twitter:description" content="AYTIS — Politique de confidentialité. Comment les données personnelles sont collectées, utilisées et protégées.">
   <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
-  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -86,9 +88,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
    ═══════════════════════════════════════════════════════════ */
 .nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
 .nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
-.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
 .nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
-.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 
 .nav__link:hover{color:var(--char)}
 .nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
@@ -126,12 +128,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .legal-section{padding-bottom:64px;margin-bottom:64px;border-bottom:1px solid var(--line);scroll-margin-top:90px}
 .legal-section:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
 .legal-section__title{font-family:var(--f-d);font-size:clamp(21px,2.2vw,26px);font-weight:600;letter-spacing:-.01em;color:var(--char);margin-bottom:22px}
-.legal-section__body p{font-size:15.5px;line-height:1.75;color:var(--steel);margin-bottom:14px}
+.legal-section__body p{font-size:15px;line-height:1.75;color:var(--steel);margin-bottom:14px}
 .legal-section__body p:last-child{margin-bottom:0}
 
 .legal-list{margin:18px 0;padding-left:0;list-style:none}
 .legal-list li{position:relative;padding-left:20px;margin-bottom:10px;color:var(--char);font-size:15px;line-height:1.6}
-.legal-list li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+.legal-list li::before{content:'·';position:absolute;left:0;color:var(--gold);font-weight:700}
 
 /* ── tags (données collectées) ───────────────────────────── */
 .legal-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -142,16 +144,16 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .legal-right{display:flex;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
 .legal-right:last-child{border-bottom:none}
 .legal-right:first-child{padding-top:0}
-.legal-right__name{font-family:var(--f-d);font-style:italic;font-size:15.5px;font-weight:600;color:var(--char);width:140px;flex-shrink:0}
-.legal-right__desc{font-size:14.5px;line-height:1.6;color:var(--steel)}
+.legal-right__name{font-family:var(--f-d);font-size:15px;font-weight:600;color:var(--char);width:140px;flex-shrink:0}
+.legal-right__desc{font-size:15px;line-height:1.6;color:var(--steel)}
 
 /* ── callout (mise en avant) ─────────────────────────────── */
 .legal-highlight{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--bg2);padding:20px 26px;margin-top:18px}
-.legal-highlight p{font-family:var(--f-d);font-style:italic;font-size:15.5px;color:var(--char);font-weight:500;line-height:1.55}
+.legal-highlight p{font-family:var(--f-d);font-style:italic;font-size:15px;color:var(--char);font-weight:500;line-height:1.55}
 
 /* ── bloc clôture contact ─────────────────────────────────── */
 .legal-closing{border:1px solid var(--line);border-radius:var(--r);padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--bg2)}
-.legal-closing__text{font-size:15.5px;color:var(--steel)}
+.legal-closing__text{font-size:15px;color:var(--steel)}.legal-closing__actions{display:flex;flex-direction:column;align-items:flex-end;gap:10px}.legal-closing__alt{font-size:13px;color:var(--faint)}.legal-closing__alt a{color:var(--char);text-decoration:underline;text-decoration-color:var(--line)}@media(max-width:768px){.legal-closing__actions{align-items:flex-start}}
 .legal-closing__text strong{color:var(--char);font-weight:600}
 
 /* ═══════════════════════════════════════════════════════════
@@ -172,12 +174,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
 .footer__col{display:flex;flex-direction:column;gap:13px}
 .footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
-.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
-.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
-.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
 .footer__link:hover{color:#fff;padding-left:6px}
 .footer__link.current{color:var(--gold);font-weight:600}
-.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
 
 .footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
 .footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -390,7 +392,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <div class="legal-content">
 
   <section class="legal-section" id="principes" data-r>
-    <span class="overline">01 — Cadre général</span>
+    <span class="overline">01 · Cadre général</span>
     <h2 class="legal-section__title">Principes généraux</h2>
     <div class="legal-section__body">
       <p>AYTIS accorde une attention particulière à la protection des données personnelles des visiteurs de ce site. Cette page explique simplement :</p>
@@ -403,7 +405,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="donnees" data-r>
-    <span class="overline">02 — Collecte</span>
+    <span class="overline">02 · Collecte</span>
     <h2 class="legal-section__title">Données collectées</h2>
     <div class="legal-section__body">
       <p>Le site collecte des données personnelles uniquement lorsqu'un visiteur remplit volontairement le formulaire de contact. Aucune donnée n'est collectée par ailleurs.</p>
@@ -421,7 +423,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="finalite" data-r>
-    <span class="overline">03 — Finalité</span>
+    <span class="overline">03 · Finalité</span>
     <h2 class="legal-section__title">Finalité de la collecte</h2>
     <div class="legal-section__body">
       <p>Les données transmises via le formulaire de contact sont utilisées uniquement pour :</p>
@@ -437,7 +439,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="conservation" data-r>
-    <span class="overline">04 — Conservation</span>
+    <span class="overline">04 · Conservation</span>
     <h2 class="legal-section__title">Durée de conservation</h2>
     <div class="legal-section__body">
       <p>Les données transmises via le formulaire de contact sont conservées pendant une durée maximale de 3 ans à compter du dernier échange, sauf obligation légale contraire ou demande de suppression anticipée de votre part.</p>
@@ -445,7 +447,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="securite" data-r>
-    <span class="overline">05 — Sécurité</span>
+    <span class="overline">05 · Sécurité</span>
     <h2 class="legal-section__title">Sécurité</h2>
     <div class="legal-section__body">
       <p>Des mesures raisonnables, techniques et organisationnelles, sont mises en œuvre pour protéger les données personnelles contre tout accès non autorisé, toute perte ou toute divulgation.</p>
@@ -453,10 +455,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="droits" data-r>
-    <span class="overline">06 — Vos droits</span>
+    <span class="overline">06 · Vos droits</span>
     <h2 class="legal-section__title">Droits des utilisateurs</h2>
     <div class="legal-section__body">
-      <p>Conformément au Règlement Général sur la Protection des Données (RGPD — Règlement UE 2016/679), vous disposez des droits suivants sur vos données personnelles :</p>
+      <p>Conformément au Règlement Général sur la Protection des Données (RGPD, Règlement UE 2016/679), vous disposez des droits suivants sur vos données personnelles :</p>
     </div>
     <div class="legal-rights">
       <div class="legal-right">
@@ -486,25 +488,28 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     </div>
     <div class="legal-section__body" style="margin-top:24px">
       <p>Pour exercer l'un de ces droits, adressez votre demande à <a href="mailto:contact@aytis.fr" style="color:var(--char);text-decoration:underline;text-decoration-color:var(--line)">contact@aytis.fr</a> en précisant clairement votre identité. Une réponse vous sera apportée <strong>dans un délai maximum de 30 jours</strong> à compter de la réception de votre demande, conformément à l'article 12 du RGPD.</p>
-      <p style="margin-top:14px">Si vous estimez que le traitement de vos données n'est pas conforme à la réglementation, vous pouvez introduire une réclamation auprès de la <strong>Commission Nationale de l'Informatique et des Libertés (CNIL)</strong> — <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer" style="color:var(--char);text-decoration:underline;text-decoration-color:var(--line)">www.cnil.fr</a> — sans préjudice de tout autre recours juridictionnel.</p>
+      <p style="margin-top:14px">Si vous estimez que le traitement de vos données n'est pas conforme à la réglementation, vous pouvez introduire une réclamation auprès de la <strong>Commission Nationale de l'Informatique et des Libertés (CNIL)</strong>, <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer" style="color:var(--char);text-decoration:underline;text-decoration-color:var(--line)">www.cnil.fr</a>, sans préjudice de tout autre recours juridictionnel.</p>
     </div>
   </section>
 
   <section class="legal-section" id="cookies" data-r>
-    <span class="overline">07 — Cookies et stockage</span>
+    <span class="overline">07 · Cookies et stockage</span>
     <h2 class="legal-section__title">Cookies et données de session</h2>
     <div class="legal-section__body">
       <p>Ce site n'intègre aucun outil de mesure d'audience, aucun cookie publicitaire, aucun traceur marketing et aucun script tiers (Google Analytics, Meta Pixel, etc.).</p>
-      <p><strong>Données de session (sessionStorage)</strong> — le site utilise le stockage de session du navigateur (<code>sessionStorage</code>) pour mémoriser les pages visitées au cours d'une même navigation. Ces données ne quittent jamais votre appareil, ne sont accessible par aucun tiers, et sont automatiquement effacées dès la fermeture de l'onglet ou du navigateur. Aucun consentement n'est requis pour ce type de stockage, qui ne constitue pas un cookie au sens de la directive ePrivacy.</p>
+      <p><strong>Données de session (sessionStorage)</strong>, le site utilise le stockage de session du navigateur (<code>sessionStorage</code>) pour mémoriser les pages visitées au cours d'une même navigation. Ces données ne quittent jamais votre appareil, ne sont accessibles par aucun tiers, et sont automatiquement effacées dès la fermeture de l'onglet ou du navigateur. Aucun consentement n'est requis pour ce type de stockage, qui ne constitue pas un cookie au sens de la directive ePrivacy.</p>
       <p>Aucun cookie de fonctionnement essentiel ou de session persistante n'est déposé sur votre appareil par ce site. Si cela évoluait, cette page serait mise à jour et votre consentement vous serait demandé conformément à la réglementation en vigueur.</p>
     </div>
   </section>
 
   <section class="legal-section" id="contact" data-r>
-    <span class="overline">08 — Contact RGPD</span>
+    <span class="overline">08 · Contact RGPD</span>
     <div class="legal-closing">
-      <p class="legal-closing__text">Pour toute question relative à vos données personnelles : <strong>contact@aytis.fr</strong></p>
-      <a href="mailto:contact@aytis.fr" class="btn btn--ghost">Écrire un email</a>
+      <p class="legal-closing__text">Pour toute question relative à vos données personnelles : <a href="mailto:contact@aytis.fr" style="color:var(--char);font-weight:600;text-decoration:underline;text-decoration-color:var(--line)">contact@aytis.fr</a></p>
+      <div class="legal-closing__actions">
+        <a href="mailto:contact@aytis.fr" class="btn btn--ghost">Écrire un email</a>
+        <span class="legal-closing__alt">ou passer par le <a href="contact.html">formulaire de contact</a></span>
+      </div>
     </div>
   </section>
 
@@ -529,7 +534,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="footer__col footer__col--brand">
         <span class="footer__brand">AYTIS</span>
-        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+        <p class="footer__brand-text">Conseil en structuration de projets IT : comprendre, structurer et concevoir des solutions réellement exploitables.</p>
       </div>
 
       <nav class="footer__col" aria-label="Navigation secondaire">
@@ -660,7 +665,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <p class="cookie-banner__text">
         Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
         Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
-        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        pour mémoriser votre navigation. Aucun consentement n'est requis pour cet usage.
         <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
       </p>
     </div>
