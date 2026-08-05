@@ -18,8 +18,10 @@
   <meta name="twitter:title" content="Approche — AYTIS · Comprendre, Structurer, Concevoir">
   <meta name="twitter:description" content="AYTIS — La méthode structurée pour transformer un besoin en solution exploitable. Comprendre, Structurer, Concevoir.">
   <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
-  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -95,9 +97,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
    ═══════════════════════════════════════════════════════════ */
 .nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
 .nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
-.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
 .nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
-.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 
 .nav__link:hover,.nav__link.current{color:var(--char)}
 .nav__link.current{font-weight:600}
@@ -156,7 +158,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .hero-ap__hl em{font-style:italic;font-weight:400;color:rgba(255,255,255,.65)}
 
 .hero-ap__sub{
-  font-size:17px;line-height:1.7;color:rgba(255,255,255,.52);
+  font-size:16px;line-height:1.7;color:rgba(255,255,255,.52);
   max-width:600px;opacity:0;animation:fade-in .7s .85s var(--ease-out) forwards;
 }
 
@@ -208,7 +210,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   font-weight:600;line-height:1.2;letter-spacing:-.02em;
   color:var(--char);max-width:720px;margin-bottom:16px;
 }
-.diagnostic__head p{font-size:17px;line-height:1.7;color:var(--steel);max-width:560px}
+.diagnostic__head p{font-size:16px;line-height:1.7;color:var(--steel);max-width:560px}
 
 .diagnostic__grid{
   display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
@@ -231,7 +233,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px;
 }
 .diagnostic__card-text{
-  font-family:var(--f-d);font-size:17px;font-weight:600;
+  font-family:var(--f-d);font-size:16px;font-weight:600;
   line-height:1.35;letter-spacing:-.01em;color:var(--char);
 }
 
@@ -248,7 +250,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:12px;
 }
 .diagnostic__answer-text{
-  font-size:17px;line-height:1.7;color:var(--steel);max-width:760px;
+  font-size:16px;line-height:1.7;color:var(--steel);max-width:760px;
 }
 .diagnostic__answer-steps{
   display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;
@@ -302,7 +304,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .etape__step-num{
   width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
-  font-family:var(--f-m);font-size:12px;font-weight:500;letter-spacing:.06em;flex-shrink:0;
+  font-family:var(--f-m);font-size:13px;font-weight:500;letter-spacing:.06em;flex-shrink:0;
 }
 .etape--comp .etape__step-num{background:rgba(27,58,92,.1);color:var(--navy);border:1.5px solid rgba(27,58,92,.25)}
 .etape--stru .etape__step-num{background:rgba(140,109,63,.1);color:var(--gold);border:1.5px solid rgba(140,109,63,.25)}
@@ -324,7 +326,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 
 .etape__body{
-  font-size:17px;line-height:1.75;color:var(--steel);
+  font-size:16px;line-height:1.75;color:var(--steel);
   max-width:480px;margin-bottom:36px;
 }
 
@@ -335,7 +337,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .etape__livrable-list{display:flex;flex-direction:column;gap:0}
 .etape__livrable-item{
-  font-size:14px;color:var(--steel);
+  font-size:15px;color:var(--steel);
   padding:10px 0;border-bottom:1px solid var(--line);
   display:flex;align-items:center;gap:10px;
 }
@@ -368,7 +370,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .artifact__legend-item{
   display:flex;align-items:center;gap:7px;
-  font-family:var(--f-m);font-size:9px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase;
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase;
 }
 .artifact__legend-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
 
@@ -393,7 +395,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .etape--conc .etape__reveal{border-color:var(--forest);background:rgba(15,76,53,.04)}
 
 .etape__reveal-q{
-  font-size:13px;color:var(--faint);font-style:italic;margin-bottom:8px;
+  font-size:13px;color:var(--faint);margin-bottom:8px;
   font-family:var(--f-d);
 }
 .etape__reveal-a{
@@ -449,7 +451,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .flux__node--conc:hover,.flux__node--conc.active{background:rgba(15,76,53,.2)}
 
 .flux__node-label{
-  font-family:var(--f-m);font-size:9px;letter-spacing:.12em;
+  font-family:var(--f-m);font-size:10px;letter-spacing:.12em;
   text-transform:uppercase;display:block;margin-bottom:12px;
 }
 .flux__node--comp .flux__node-label{color:rgba(110,150,200,.7)}
@@ -457,7 +459,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .flux__node--conc .flux__node-label{color:rgba(100,180,140,.7)}
 
 .flux__node-title{
-  font-family:var(--f-d);font-size:22px;font-weight:600;
+  font-family:var(--f-d);font-size:21px;font-weight:600;
   letter-spacing:-.01em;margin-bottom:10px;
 }
 .flux__node--comp .flux__node-title{color:#fff}
@@ -504,7 +506,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   transition:width .6s var(--ease-out);
 }
 .flux__clarity-pct{
-  font-family:var(--f-m);font-size:12px;color:rgba(255,255,255,.3);
+  font-family:var(--f-m);font-size:13px;color:rgba(255,255,255,.3);
   flex-shrink:0;min-width:40px;text-align:right;transition:color .3s;
 }
 .flux__clarity-pct.full{color:rgba(110,231,183,.7)}
@@ -522,7 +524,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   font-weight:600;line-height:1.2;letter-spacing:-.02em;
   color:var(--char);max-width:620px;margin-bottom:16px;
 }
-.preuve__head p{font-size:17px;line-height:1.7;color:var(--steel);max-width:540px}
+.preuve__head p{font-size:16px;line-height:1.7;color:var(--steel);max-width:540px}
 
 .preuve__layout{
   display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;
@@ -550,7 +552,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .preuve__contrast-good{background:var(--forest-light);color:var(--forest)}
 .preuve__contrast-bad-label,.preuve__contrast-good-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;letter-spacing:.1em;
+  font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.1em;
   text-transform:uppercase;display:block;margin-bottom:6px;
 }
 .preuve__contrast-bad-label{color:var(--faint)}
@@ -571,12 +573,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   font-family:var(--f-m);font-size:11px;color:#6EE7B7;letter-spacing:.08em;
 }
 .preuve__doc-status{
-  font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.3);
+  font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);
   letter-spacing:.1em;text-transform:uppercase;
 }
 .preuve__doc-body{padding:24px}
 .preuve__doc-role-label{
-  font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.1em;
+  font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.1em;
   text-transform:uppercase;display:block;margin-bottom:10px;
 }
 .preuve__doc-role-text{
@@ -584,13 +586,13 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--line);
 }
 .preuve__doc-criteria-label{
-  font-family:var(--f-m);font-size:9px;color:var(--faint);letter-spacing:.1em;
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.1em;
   text-transform:uppercase;display:block;margin-bottom:12px;
 }
 .preuve__doc-criterion{
   display:flex;align-items:flex-start;gap:10px;
   padding:10px 0;border-bottom:1px solid rgba(214,208,200,.5);
-  font-size:14px;line-height:1.55;color:var(--steel);
+  font-size:15px;line-height:1.55;color:var(--steel);
 }
 .preuve__doc-criterion:last-child{border-bottom:none}
 .criterion-check{
@@ -606,7 +608,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   display:flex;gap:20px;
 }
 .preuve__doc-meta-item{
-  font-family:var(--f-m);font-size:9px;color:var(--faint);letter-spacing:.06em;
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.06em;
   text-transform:uppercase;
 }
 .preuve__doc-meta-val{color:var(--steel);font-weight:500}
@@ -623,7 +625,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   font-weight:600;line-height:1.2;letter-spacing:-.02em;
   color:var(--char);margin-bottom:12px;
 }
-.engagements__head p{font-size:17px;line-height:1.7;color:var(--steel);max-width:560px;margin:0 auto}
+.engagements__head p{font-size:16px;line-height:1.7;color:var(--steel);max-width:560px;margin:0 auto}
 
 .engagements__grid{
   display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
@@ -678,13 +680,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   color:#fff;max-width:640px;margin:0 auto 16px;
 }
 .cta-final__sub{
-  font-size:17px;color:rgba(255,255,255,.45);
+  font-size:16px;color:rgba(255,255,255,.45);
   margin-bottom:48px;max-width:480px;margin-left:auto;margin-right:auto;
 }
 .cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:64px}
 .cta-final__sig{
-  font-family:var(--f-d);font-size:13px;font-style:italic;
-  color:rgba(255,255,255,.2);letter-spacing:.04em;
+  font-family:var(--f-d);font-size:13px;color:rgba(255,255,255,.2);letter-spacing:.04em;
 }
 .cta-final__sig-dot{color:var(--gold);margin:0 6px}
 
@@ -706,12 +707,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
 .footer__col{display:flex;flex-direction:column;gap:13px}
 .footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
-.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
-.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
-.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
 .footer__link:hover{color:#fff;padding-left:6px}
 .footer__link.current{color:var(--gold);font-weight:600}
-.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
 
 .footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
 .footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -924,7 +925,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <main id="main-content">
 
 <!-- ══════════════════════════════════════════════════════════
-     S1 — HERO APPROCHE
+     S1, HERO APPROCHE
      Fond sombre · La question que pose cette page
 ════════════════════════════════════════════════════════════ -->
 <section class="hero-ap" aria-label="Page Approche — Introduction">
@@ -955,7 +956,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S2 — SM05 — RÉVÉLATION MOT PAR MOT
+     S2, SM05, RÉVÉLATION MOT PAR MOT
      Phrase verrouillée · Tiempos Italic · NS_BLACK
 ════════════════════════════════════════════════════════════ -->
 <section class="sm05" aria-label="Signature AYTIS">
@@ -965,7 +966,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S3 — DIAGNOSTIC INTERACTIF
+     S3, DIAGNOSTIC INTERACTIF
      Votre situation → Quelle étape est critique pour vous ?
 ════════════════════════════════════════════════════════════ -->
 <section class="diagnostic" aria-label="Diagnostic de situation">
@@ -1006,7 +1007,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S4 — LES TROIS ÉTAPES
+     S4, LES TROIS ÉTAPES
      Chaque étape : texte + artefact SVG + révélation
 ════════════════════════════════════════════════════════════ -->
 <div class="etapes" aria-label="Les trois étapes de la méthode AYTIS">
@@ -1022,7 +1023,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="etape__step-line"></div>
       </div>
 
-      <span class="etape__overline" data-r>Étape 01 — Comprendre</span>
+      <span class="etape__overline" data-r>Étape 01 · Comprendre</span>
 
       <h2 class="etape__title" data-r data-d="1">
         Vos besoins<br>enfin formulables.
@@ -1134,7 +1135,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="etape__step-line"></div>
       </div>
 
-      <span class="etape__overline" data-r>Étape 02 — Structurer</span>
+      <span class="etape__overline" data-r>Étape 02 · Structurer</span>
 
       <h2 class="etape__title" data-r data-d="1">
         Vos équipes IT<br>travaillent du premier jour.
@@ -1168,7 +1169,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="etape__reveal" data-r data-d="4">
         <p class="etape__reveal-q">Ce que cette étape change :</p>
-        <p class="etape__reveal-a">Métier et IT regardent la même représentation. Les arbitrages de périmètre deviennent objectifs. Les priorités s'établissent sur une base visible — pas sous pression.</p>
+        <p class="etape__reveal-a">Métier et IT regardent la même représentation. Les arbitrages de périmètre deviennent objectifs. Les priorités s'établissent sur une base visible, pas sous pression.</p>
       </div>
     </div>
 
@@ -1266,14 +1267,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="etape__step-line"></div>
       </div>
 
-      <span class="etape__overline" data-r>Étape 03 — Concevoir</span>
+      <span class="etape__overline" data-r>Étape 03 · Concevoir</span>
 
       <h2 class="etape__title" data-r data-d="1">
         Vos décisions<br>prises au bon moment.
       </h2>
 
       <p class="etape__body" data-r data-d="2">
-        Construire la solution adaptée aux enjeux métier. Conception fonctionnelle, formalisation des règles métier, spécifications. Chaque livrable est conçu pour être utilisé directement — sans réinterprétation, sans reformulation. L'équipe de développement démarre sans avoir besoin de deviner.
+        Construire la solution adaptée aux enjeux métier. Conception fonctionnelle, formalisation des règles métier, spécifications. Chaque livrable est conçu pour être utilisé directement : sans réinterprétation, sans reformulation. L'équipe de développement démarre sans avoir besoin de deviner.
       </p>
 
       <div class="etape__livrables" data-r data-d="3">
@@ -1308,7 +1309,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     <div class="etape__right" data-r data-d="2">
       <div class="etape__artifact">
         <div class="artifact__watermark" aria-hidden="true">03</div>
-        <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" aria-label="Exemple de User Story Enterprise Grade">
+        <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Exemple de User Story Enterprise Grade">
           <text x="24" y="36" font-family="'JetBrains Mono', monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.5">USER STORY · ENTERPRISE GRADE</text>
 
           <!-- Header carte US -->
@@ -1328,20 +1329,23 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
           <text x="40" y="186" font-family="'JetBrains Mono', monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">CRITÈRES D'ACCEPTATION</text>
 
           <!-- Critère 1 -->
-          <rect x="40" y="198" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
-          <text x="58" y="209" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 1 : La validation échoue si le collaborateur a déjà un congé validé sur la même période.</text>
+          <rect x="40" y="196" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="58" y="206" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 1 : La validation échoue si le collaborateur a déjà</text>
+          <text x="58" y="221" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">un congé validé sur la même période.</text>
 
           <!-- Critère 2 -->
-          <rect x="40" y="220" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
-          <text x="58" y="231" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 2 : Un email de confirmation est envoyé dans les 60 secondes suivant la validation.</text>
+          <rect x="40" y="234" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="58" y="244" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 2 : Un email de confirmation est envoyé dans les 60</text>
+          <text x="58" y="259" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">secondes suivant la validation.</text>
 
           <!-- Critère 3 -->
-          <rect x="40" y="242" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
-          <text x="58" y="253" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 3 : Si le solde de congés est insuffisant, la demande est rejetée avec code #ERR-SOLDE.</text>
+          <rect x="40" y="272" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="58" y="282" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 3 : Si le solde de congés est insuffisant, la demande</text>
+          <text x="58" y="297" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">est rejetée avec le code #ERR-SOLDE.</text>
 
           <!-- Métadonnées -->
-          <rect x="24" y="272" width="472" height="32" rx="4" fill="var(--bg2,#EDE9E1)" stroke="#D6D0C8" stroke-width="1"/>
-          <text x="40" y="292" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#9CA3AF">Épic : Gestion congés  ·  Sprint : 2  ·  Complexité : 5 pts  ·  Lié : #US-012, #US-015</text>
+          <rect x="24" y="316" width="472" height="32" rx="4" fill="var(--bg2,#EDE9E1)" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="40" y="336" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#9CA3AF">Épic : Gestion congés  ·  Sprint : 2  ·  Complexité : 5 pts  ·  Lié : #US-012, #US-015</text>
         </svg>
         <div class="artifact__legend" aria-hidden="true">
           <div class="artifact__legend-item">
@@ -1367,7 +1371,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </div><!-- /etapes -->
 
 <!-- ══════════════════════════════════════════════════════════
-     S5 — FLUX DE TRANSFORMATION INTERACTIF
+     S5, FLUX DE TRANSFORMATION INTERACTIF
      Les 3 étapes comme un système · Hover = détail
 ════════════════════════════════════════════════════════════ -->
 <section class="flux" aria-label="Flux de transformation AYTIS">
@@ -1447,7 +1451,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S6 — PREUVE CONCRÈTE
+     S6, PREUVE CONCRÈTE
      Ce qu'une spec AYTIS permet vs une spec standard
 ════════════════════════════════════════════════════════════ -->
 <section class="preuve" aria-label="Preuve concrète — la différence d'un livrable AYTIS">
@@ -1543,7 +1547,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S7 — ENGAGEMENTS TRANSVERSAUX
+     S7, ENGAGEMENTS TRANSVERSAUX
      3 piliers qui traversent les 3 étapes
 ════════════════════════════════════════════════════════════ -->
 <section class="engagements" aria-label="Engagements transversaux AYTIS">
@@ -1561,7 +1565,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="engagement-card__num">01</span>
         <h3 class="engagement-card__title">Alignement tout au long</h3>
         <p class="engagement-card__body">
-          Décisions tracées, arbitrages documentés, cohérence maintenue entre toutes les parties prenantes — du premier atelier à la livraison. Six mois après, les choix restent retrouvables et leur logique demeure lisible.
+          Décisions tracées, arbitrages documentés, cohérence maintenue entre toutes les parties prenantes, du premier atelier à la livraison. Six mois après, les choix restent retrouvables et leur logique demeure lisible.
         </p>
       </div>
 
@@ -1569,7 +1573,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="engagement-card__num">02</span>
         <h3 class="engagement-card__title">Exploitabilité garantie</h3>
         <p class="engagement-card__body">
-          Chaque livrable est conçu pour être utilisé directement — sans réinterprétation, sans reformulation, sans réunion de clarification supplémentaire. L'équipe de développement reçoit un outil, pas un document à lire.
+          Chaque livrable est conçu pour être utilisé directement : sans réinterprétation, sans reformulation, sans réunion de clarification supplémentaire. L'équipe de développement reçoit un outil, pas un document à lire.
         </p>
       </div>
 
@@ -1577,7 +1581,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="engagement-card__num">03</span>
         <h3 class="engagement-card__title">Approche augmentée par l'IA</h3>
         <p class="engagement-card__body">
-          AYTIS combine expertise métier, méthodes éprouvées et intelligence artificielle pour améliorer la qualité et la cohérence des travaux. L'IA est un levier de rigueur — jamais un argument de vente, jamais un raccourci.
+          AYTIS combine expertise métier, méthodes éprouvées et intelligence artificielle pour améliorer la qualité et la cohérence des travaux. L'IA est un levier de rigueur, jamais un argument de vente, jamais un raccourci.
         </p>
       </div>
 
@@ -1586,7 +1590,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S8 — CTA FINAL
+     S8, CTA FINAL
 ════════════════════════════════════════════════════════════ -->
 <section class="cta-final" aria-label="Contact AYTIS">
   <div class="cta-final__inner">
@@ -1624,7 +1628,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="footer__col footer__col--brand">
         <span class="footer__brand">AYTIS</span>
-        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+        <p class="footer__brand-text">Conseil en structuration de projets IT : comprendre, structurer et concevoir des solutions réellement exploitables.</p>
       </div>
 
       <nav class="footer__col" aria-label="Navigation secondaire">
@@ -1935,7 +1939,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <p class="cookie-banner__text">
         Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
         Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
-        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        pour mémoriser votre navigation. Aucun consentement n'est requis pour cet usage.
         <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
       </p>
     </div>
