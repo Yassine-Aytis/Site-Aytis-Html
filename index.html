@@ -18,8 +18,10 @@
   <meta name="twitter:title" content="AYTIS — Comprendre, Structurer, Concevoir">
   <meta name="twitter:description" content="AYTIS aide les organisations à comprendre, structurer et concevoir des solutions IT réellement exploitables. Conseil en structuration de projets — Yassine BOURRI.">
   <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
-  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -133,9 +135,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
    ═══════════════════════════════════════════════════════════ */
 .nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
 .nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
-.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
 .nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
-.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 
 .nav__link:hover{color:var(--char)}
 .nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
@@ -198,7 +200,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .hero__mn span{color:var(--gold)}
 .hero__ml{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);letter-spacing:.08em;text-transform:uppercase}
 
-.hero__scroll{position:absolute;bottom:108px;right:60px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.17);letter-spacing:.1em;text-transform:uppercase;animation:fade-up .6s var(--ease-out) 2s both}
+.hero__scroll{position:absolute;bottom:108px;right:60px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.17);letter-spacing:.1em;text-transform:uppercase;animation:fade-up .6s var(--ease-out) 2s both}
 .hero__scroll-line{width:1px;height:48px;background:linear-gradient(to bottom,rgba(255,255,255,.14),transparent);animation:scroll-pulse 2.5s ease-in-out infinite}
 @keyframes scroll-pulse{0%,100%{opacity:.3;transform:scaleY(.8)}50%{opacity:.8;transform:scaleY(1)}}
 
@@ -209,7 +211,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .ctx-layout{display:grid;grid-template-columns:300px 1fr;gap:88px;align-items:start}
 .ctx-left{position:sticky;top:100px}
 .ctx-title{font-family:var(--f-d);font-size:clamp(24px,2.4vw,34px);font-weight:600;line-height:1.25;letter-spacing:-.015em;color:var(--char);margin-top:14px;margin-bottom:20px}
-.ctx-sub{font-size:14px;color:var(--steel);line-height:1.65;max-width:240px}.ctx-sub__mobile{display:none}@media(max-width:768px){.ctx-sub__desktop{display:none}.ctx-sub__mobile{display:inline}.ctx-sub{max-width:none}}
+.ctx-sub{font-size:15px;color:var(--steel);line-height:1.65;max-width:240px}.ctx-sub__mobile{display:none}@media(max-width:768px){.ctx-sub__desktop{display:none}.ctx-sub__mobile{display:inline}.ctx-sub{max-width:none}}
 .ctx-wrap{display:flex;flex-direction:column}
 .ctx-item{font-size:18px;line-height:1.65;color:var(--char);padding:18px 0;border-bottom:1px solid var(--line);cursor:default;letter-spacing:.005em;display:flex;align-items:flex-start;gap:14px;transition:opacity .15s,color .12s,padding-left .15s}
 .ctx-item:last-child{border-bottom:none}
@@ -298,7 +300,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   line-height:1.3;letter-spacing:-.01em;color:var(--char);
 }
 .constat__consequence{
-  font-size:14px;line-height:1.72;color:var(--steel);
+  font-size:15px;line-height:1.72;color:var(--steel);
 }
 .constat__tag{
   margin-top:auto;padding-top:16px;
@@ -430,28 +432,27 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .mv-word--2{
   top:50%;left:50%;transform:translate(-50%,-50%) rotate(0deg);
-  font-family:var(--f-d);font-size:11px;font-style:italic;
-  color:rgba(255,255,255,.35);font-weight:400;
+  font-family:var(--f-d);font-size:11px;font-style:italic;color:rgba(255,255,255,.35);font-weight:400;
   white-space:nowrap;
 }
 .mv-word--3{
   top:14%; left:4%; transform:rotate(-5deg);
-  font-family:var(--f-d);font-size:22px;
+  font-family:var(--f-d);font-size:21px;
   color:rgba(255,255,255,.88);font-weight:600;letter-spacing:-.01em;
 }
 .mv-word--4{
   top:10%; right:2%;transform:rotate(6deg);
-  font-family:var(--f-m);font-size:14px;
+  font-family:var(--f-m);font-size:15px;
   color:rgba(255,255,255,.7);
 }
 .mv-word--5{
   top:35%; left:2%; transform:rotate(-3deg);
-  font-family:var(--f-d);font-size:20px;
+  font-family:var(--f-d);font-size:21px;
   color:rgba(255,255,255,.8);font-weight:600;
 }
 .mv-word--6{
   top:32%; right:0;transform:rotate(-8deg);
-  font-family:var(--f-m);font-size:12px;
+  font-family:var(--f-m);font-size:13px;
   color:rgba(255,255,255,.55);
 }
 .mv-word--7{
@@ -471,7 +472,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .mv-word--10{
   top:70%; right:2%;transform:rotate(7deg);
-  font-family:var(--f-m);font-size:14px;
+  font-family:var(--f-m);font-size:15px;
   color:rgba(255,255,255,.68);
 }
 .mv-word--11{
@@ -481,7 +482,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .mv-word--12{
   top:88%; right:3%;transform:rotate(8deg);
-  font-family:var(--f-m);font-size:12px;
+  font-family:var(--f-m);font-size:13px;
   color:rgba(255,255,255,.52);
 }
 
@@ -582,7 +583,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .mv-step--stru.mv-step--lit::before{transform:scaleY(1)}
 .mv-step--conc.mv-step--lit::before{transform:scaleY(1)}
 .mv-step__seq{
-  font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.3);
+  font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);
   letter-spacing:.1em;margin-bottom:10px;display:block;
   position:relative;z-index:1;
 }
@@ -597,7 +598,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   position:relative;z-index:1;
 }
 .mv-step__memory{
-  font-family:var(--f-m);font-size:9px;color:var(--gold);
+  font-family:var(--f-m);font-size:10px;color:var(--gold);
   letter-spacing:.07em;text-transform:uppercase;
   opacity:0;transition:opacity .3s;margin-top:8px;
   position:relative;z-index:1;
@@ -642,7 +643,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
 .mv-output__tag{
   display:flex;align-items:center;gap:8px;
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:rgba(255,255,255,.48);letter-spacing:.1em;text-transform:uppercase;
 }
 .mv-output__dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
@@ -689,7 +690,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .mv-scene.is-active .mv-badge{opacity:1;transition-delay:3.0s}
 .mv-outputs__label{
   text-align:center;margin-top:10px;
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:rgba(15,76,53,.55);letter-spacing:.1em;text-transform:uppercase;
 }
 
@@ -715,7 +716,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 @media(max-width:1024px){
   .mv-scene{grid-template-columns:200px 52px 1fr 52px 260px;min-height:460px}
-  .mv-step__name{font-size:19px}
+  .mv-step__name{font-size:18px}
   .constat__blocks{grid-template-columns:repeat(2,1fr)}
   .constat__block:nth-child(2){border-right:none}
   .constat__block:nth-child(3){border-top:1px solid rgba(255,255,255,.07)}
@@ -760,7 +761,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   font-style:italic;font-weight:400;color:var(--steel);
 }
 .diff-intro__body{
-  font-size:17px;line-height:1.7;
+  font-size:16px;line-height:1.7;
   color:var(--steel);max-width:480px;
 }
 
@@ -824,7 +825,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   background:rgba(15,76,53,.018);
 }
 .diff-cell__phase{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   letter-spacing:.1em;text-transform:uppercase;
   color:var(--faint);margin-bottom:10px;display:block;
 }
@@ -903,7 +904,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   margin-top:14px;margin-bottom:14px;max-width:640px;
 }
 .cas-header__sub{
-  font-size:17px;color:var(--steel);
+  font-size:16px;color:var(--steel);
   line-height:1.65;max-width:580px;
 }
 .cas-header__link{
@@ -965,11 +966,11 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   display:flex;flex-direction:column;gap:7px;
 }
 .cas-dossier__diff-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:var(--faint);letter-spacing:.1em;text-transform:uppercase;
 }
 .cas-dossier__diff-text{
-  font-size:14px;line-height:1.65;color:var(--steel);
+  font-size:15px;line-height:1.65;color:var(--steel);
 }
 
 /* Ce qu'AYTIS a produit */
@@ -982,7 +983,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   display:flex;flex-direction:column;gap:5px;
 }
 .cas-dossier__livrable-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:var(--forest);letter-spacing:.1em;text-transform:uppercase;
 }
 .cas-dossier__livrable-text{
@@ -1026,7 +1027,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   margin-top:14px;margin-bottom:16px;
 }
 .autorite__sub{
-  font-size:17px;color:var(--steel);line-height:1.65;
+  font-size:16px;color:var(--steel);line-height:1.65;
   max-width:520px;margin:0 auto;
 }
 
@@ -1078,7 +1079,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .autorite__col--besoin .autorite__item:hover{background:rgba(27,58,92,.04)}
 
 .autorite__item-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:var(--faint);letter-spacing:.1em;text-transform:uppercase;
 }
 .autorite__col--besoin .autorite__item-label{color:rgba(27,58,92,.5)}
@@ -1248,12 +1249,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
 .footer__col{display:flex;flex-direction:column;gap:13px}
 .footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
-.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
-.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
-.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
 .footer__link:hover{color:#fff;padding-left:6px}
 .footer__link.current{color:var(--gold);font-weight:600}
-.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
 
 .footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
 .footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -1364,7 +1365,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 @media(max-width:768px){
   .contrepoint{padding:64px 0}
-  .contrepoint__phrase{font-size:22px}
+  .contrepoint__phrase{font-size:21px}
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -1484,8 +1485,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
 /* Question sans réponse — registre DSI */
 .demarche__station-question{
-  font-family:var(--f-d);font-style:italic;
-  font-size:14px;color:rgba(255,255,255,.42);
+  font-family:var(--f-d);font-size:15px;color:rgba(255,255,255,.42);
   line-height:1.5;margin-bottom:18px;transition:color .25s;
 }
 .demarche__station:hover .demarche__station-question,
@@ -1508,7 +1508,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   display:flex;flex-direction:column;gap:4px;margin-bottom:12px;
 }
 .demarche__station-decision-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:var(--gold);letter-spacing:.1em;text-transform:uppercase;
 }
 .demarche__station-decision-value{
@@ -1525,11 +1525,11 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   display:flex;flex-direction:column;gap:4px;margin-top:auto;
 }
 .demarche__station-risque-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:rgba(192,57,43,.45);letter-spacing:.1em;text-transform:uppercase;
 }
 .demarche__station-risque-value{
-  font-size:12px;line-height:1.5;color:rgba(255,255,255,.38);
+  font-size:13px;line-height:1.5;color:rgba(255,255,255,.38);
   transition:color .25s;
 }
 .demarche__station:hover .demarche__station-risque-value,
@@ -1555,10 +1555,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 }
 .demarche__detail-col{display:flex;flex-direction:column;gap:8px}
 .demarche__detail-col-label{
-  font-family:var(--f-m);font-size:9px;font-weight:500;
+  font-family:var(--f-m);font-size:10px;font-weight:500;
   color:rgba(255,255,255,.25);letter-spacing:.12em;text-transform:uppercase;
 }
-.demarche__detail-col-text{font-size:14px;line-height:1.7;color:rgba(255,255,255,.62)}
+.demarche__detail-col-text{font-size:15px;line-height:1.7;color:rgba(255,255,255,.62)}
 .demarche__detail-col-text strong{color:#fff;font-weight:600}
 /* Colonne risque — fond légèrement rouge */
 .demarche__detail-col--risque .demarche__detail-col-label{color:rgba(192,57,43,.55)}
@@ -1623,7 +1623,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .autorite-v2__item:last-child{border-bottom:none}
 .autorite-v2__col--pensez .autorite-v2__item:hover{background:rgba(0,0,0,.02)}
 .autorite-v2__col--besoin .autorite-v2__item:hover{background:rgba(27,58,92,.04)}
-.autorite-v2__item-lbl{font-family:var(--f-m);font-size:9px;font-weight:500;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;}
+.autorite-v2__item-lbl{font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;}
 .autorite-v2__col--besoin .autorite-v2__item-lbl{color:rgba(27,58,92,.5)}
 .autorite-v2__item-title{font-family:var(--f-d);font-size:clamp(14px,1.3vw,17px);font-weight:600;line-height:1.25;letter-spacing:-.01em;color:var(--char);}
 .autorite-v2__col--besoin .autorite-v2__item-title{color:var(--navy)}
@@ -1650,7 +1650,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .fondateur-v2__obs-num{font-family:var(--f-m);font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.1em;padding-top:3px;}
 .fondateur-v2__obs-body{display:flex;flex-direction:column;gap:10px}
 .fondateur-v2__obs-titre{font-family:var(--f-d);font-size:clamp(16px,1.5vw,20px);font-weight:600;line-height:1.25;letter-spacing:-.01em;color:var(--char);}
-.fondateur-v2__obs-detail{font-size:14px;line-height:1.72;color:var(--steel);}
+.fondateur-v2__obs-detail{font-size:15px;line-height:1.72;color:var(--steel);}
 .fondateur-v2__obs-tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--gold);letter-spacing:.07em;text-transform:uppercase;margin-top:2px;}
 .fondateur-v2__sm{margin-top:56px;padding:44px;background:var(--dark);border-radius:var(--r);position:relative;overflow:hidden;}
 .fondateur-v2__sm::before{content:'';position:absolute;top:-60px;right:-60px;width:280px;height:280px;background:radial-gradient(circle,rgba(140,109,63,.08) 0%,transparent 65%);pointer-events:none;}
@@ -1683,7 +1683,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   .diff-cell--sans{background:#FEF2F2}
   .diff-cell--avec{background:rgba(15,76,53,.05)}
   .diff-cell--sans::before,.diff-cell--avec::before{
-    display:block;font-family:var(--f-m);font-size:9px;font-weight:500;
+    display:block;font-family:var(--f-m);font-size:10px;font-weight:500;
     letter-spacing:.1em;text-transform:uppercase;
     margin-bottom:14px;padding-bottom:10px;
   }
@@ -1879,10 +1879,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <main id="main-content">
 
 <!-- ══════════════════════════════════════════════════════════
-     S1 — HERO
+     S1, HERO
      Décision : version 2 lignes conservée.
      Raison : pivot court = impact maximum.
-     "Ils échouent bien avant." — 4 mots. Incontestable.
+     "Ils échouent bien avant.", 4 mots. Incontestable.
 ════════════════════════════════════════════════════════════ -->
 <main id="main-content">
 <section class="hero" data-component="Hero" aria-label="Introduction AYTIS">
@@ -1931,7 +1931,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S1b — CONTREPOINT
+     S1b, CONTREPOINT
      Court · Élégant · Vision positive après le constat du Hero
      Transition naturelle vers la démarche AYTIS
 ════════════════════════════════════════════════════════════ -->
@@ -1952,7 +1952,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S2 — CONTEXTES
+     S2, CONTEXTES
 ════════════════════════════════════════════════════════════ -->
 <section class="ctx-section" data-component="ContextLines">
   <div class="container">
@@ -1976,8 +1976,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S3 — CONSTAT v1.8
-     Fond NS_BLACK — rupture totale avec sections claires
+     S3, CONSTAT v1.8
+     Fond NS_BLACK, rupture totale avec sections claires
      4 blocs horizontaux : stat dramatique + voix intérieure DSI
 ════════════════════════════════════════════════════════════ -->
 <section class="constat" data-component="ConstatSection">
@@ -1997,7 +1997,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="constat__block" data-r data-d="1">
           <div class="constat__stat" aria-hidden="true">01</div>
           <p class="constat__q">Tout le monde est d'accord sur le projet. Mais chacun s'en fait une image différente.</p>
-          <p class="constat__consequence">Les attentes implicites ne sont jamais formulées. Le malentendu s'installe en cadrage, se révèle en recette — trop tard pour être corrigé sans coût.</p>
+          <p class="constat__consequence">Les attentes implicites ne sont jamais formulées. Le malentendu s'installe en cadrage et se révèle en recette, trop tard pour être corrigé sans coût.</p>
           <span class="constat__tag">Compréhension incomplète du besoin</span>
         </div>
 
@@ -2011,7 +2011,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="constat__block" data-r data-d="2">
           <div class="constat__stat" aria-hidden="true">03</div>
           <p class="constat__q">Les règles existent. Mais personne ne sait exactement lesquelles ni où elles sont.</p>
-          <p class="constat__consequence">Non documentées, non partagées, non vérifiables — elles vivent dans des mails et des têtes. Et se reproduisent sous forme de bugs.</p>
+          <p class="constat__consequence">Non documentées, non partagées, non vérifiables, elles vivent dans des mails et dans des têtes. Puis se reproduisent sous forme de bugs.</p>
           <span class="constat__tag">Règles métier dispersées</span>
         </div>
 
@@ -2028,8 +2028,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S4 — MACHINE VISIBLE v1.8 POLISH
-     Fond #0A0E1A — rupture perceptuelle avec le Constat noir chaud
+     S4, MACHINE VISIBLE v1.8 POLISH
+     Fond #0A0E1A, rupture perceptuelle avec le Constat noir chaud
      Nuage grand + lisible (16–22px) → Étapes → Livrables premium
      Séquence : nuage s'estompe (0.05–0.25s) → traits → livrables (0.9/1.6/2.3s)
 ════════════════════════════════════════════════════════════ -->
@@ -2214,14 +2214,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     </button>
 
     <div class="mv-ia" data-r data-d="3">
-      Qualité · Cohérence · Traçabilité · Exploitabilité — approche augmentée par l'intelligence artificielle
+      Qualité · Cohérence · Traçabilité · Exploitabilité · Approche augmentée par l'intelligence artificielle
     </div>
 
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S4b — DÉMARCHE v2 — Questions → Décisions → Risques éliminés
+     S4b, DÉMARCHE v2, Questions → Décisions → Risques éliminés
      Chaque étape = une question résolue + une décision débloquée
      + un risque éliminé + un bénéfice business concret
 ════════════════════════════════════════════════════════════ -->
@@ -2361,9 +2361,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S5 — CE QUI REND L'APPROCHE DIFFÉRENTE
+     S5, CE QUI REND L'APPROCHE DIFFÉRENTE
      Comparaison documentaire 2 colonnes : Sans / Avec
-     HTML corrigé — structure diff-table avec 2 colonnes réelles
+     HTML corrigé, structure diff-table avec 2 colonnes réelles
 ════════════════════════════════════════════════════════════ -->
 <section class="diff-section" data-component="DiffSection">
   <div class="container">
@@ -2374,7 +2374,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         Ce qui échoue dans un projet
         <em>n'est presque jamais ce qu'on pensait.</em>
       </h2>
-      <p class="diff-intro__body">Les difficultés ne viennent pas du développement. Elles viennent de ce qui n'a pas été compris, formalisé ou décidé au bon moment — bien avant le premier sprint.</p>
+      <p class="diff-intro__body">Les difficultés ne viennent pas du développement. Elles viennent de ce qui n'a pas été compris, formalisé ou décidé au bon moment, bien avant le premier sprint.</p>
     </div>
 
     <!-- Tableau comparatif — 2 vraies colonnes parallèles -->
@@ -2446,13 +2446,13 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S7 — AUTORITÉ
+     S7, AUTORITÉ
 ════════════════════════════════════════════════════════════ -->
 <section class="autorite-v2" data-component="AutoriteSection">
   <div class="container">
     <div class="autorite-v2__header" data-r>
       <span class="overline">La différence AYTIS</span>
-      <h2 class="autorite-v2__title">Ce que les organisations demandent — et ce dont leurs projets ont réellement besoin.</h2>
+      <h2 class="autorite-v2__title">Ce que les organisations demandent, et ce dont leurs projets ont réellement besoin.</h2>
       <p class="autorite-v2__sub">L'écart entre les deux est précisément là où les projets perdent du temps, du budget et de la clarté.</p>
     </div>
     <div class="autorite-v2__cols" data-r data-d="1">
@@ -2469,9 +2469,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="autorite-v2__col-head"><div class="autorite-v2__dot"></div><span class="autorite-v2__col-lbl">Ce dont vous avez réellement besoin</span></div>
         <div class="autorite-v2__items">
           <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Une compréhension vérifiée du besoin</p><p class="autorite-v2__item-detail">S'assurer que le besoin est correctement formulé et partagé avant de rédiger quoi que ce soit.</p></div>
-          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Une structure exploitable par les équipes</p><p class="autorite-v2__item-detail">Pas un document à lire — des livrables que l'équipe de développement peut utiliser directement.</p></div>
-          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Un alignement documenté entre métier et IT</p><p class="autorite-v2__item-detail">Pas une coordination — une construction commune de la même réalité produit.</p></div>
-          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Des décisions tracées au bon moment</p><p class="autorite-v2__item-detail">Les décisions critiques prises avant le développement — et retrouvables 6 mois après.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Une structure exploitable par les équipes</p><p class="autorite-v2__item-detail">Pas un document à lire, mais des livrables que l'équipe de développement peut utiliser directement.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Un alignement documenté entre métier et IT</p><p class="autorite-v2__item-detail">Pas une coordination, mais une construction commune de la même réalité produit.</p></div>
+          <div class="autorite-v2__item"><span class="autorite-v2__item-lbl">Besoin réel</span><p class="autorite-v2__item-title">Des décisions tracées au bon moment</p><p class="autorite-v2__item-detail">Les décisions critiques prises avant le développement, et retrouvables six mois après.</p></div>
         </div>
       </div>
     </div>
@@ -2479,8 +2479,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S6 — CAS CLIENTS
-     Fond NS_WARM — narration par la situation et la complexité
+     S6, CAS CLIENTS
+     Fond NS_WARM, narration par la situation et la complexité
      Pas de chiffres comme éléments narratifs principaux
      Chaque cas : organisation → situation → difficulté réelle → livrable
 ════════════════════════════════════════════════════════════ -->
@@ -2510,19 +2510,19 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas-dossier__body">
 
           <p class="cas-dossier__situation">
-            Moderniser de bout en bout le système d'information ODA/CARPA — un front avocat et un back-office gestionnaire — pour dématérialiser et standardiser des démarches encore administratives.
+            Moderniser de bout en bout le système d'information ODA/CARPA, composé d'un front avocat et d'un back-office gestionnaire, pour dématérialiser et standardiser des démarches encore administratives.
           </p>
 
           <div class="cas-dossier__sep"></div>
 
           <div class="cas-dossier__diff">
             <span class="cas-dossier__diff-label">La difficulté</span>
-            <p class="cas-dossier__diff-text">Un périmètre métier d'une ampleur rare — front avocat et back-office gestionnaire confondus. Cartographier l'ensemble des processus et parcours existants a exigé une phase de conception et de spécification approfondie, menée au plus près des utilisateurs, pour viser un système d'information moderne et totalement dématérialisé.</p>
+            <p class="cas-dossier__diff-text">Un périmètre métier d'une ampleur rare, front avocat et back-office gestionnaire confondus. Cartographier l'ensemble des processus et des parcours existants a exigé une phase de conception et de spécification approfondie. Elle a été menée au plus près des utilisateurs, pour viser un système d'information moderne et totalement dématérialisé.</p>
           </div>
 
           <div class="cas-dossier__livrable">
             <span class="cas-dossier__livrable-label">Ce qu'AYTIS a produit</span>
-            <p class="cas-dossier__livrable-text">Story Mapping et règles métier formalisées domaine par domaine, User Stories Enterprise Grade avec critères d'acceptation vérifiables — un référentiel unique directement exploitable par les équipes de développement.</p>
+            <p class="cas-dossier__livrable-text">Story Mapping et règles métier formalisées domaine par domaine, User Stories Enterprise Grade avec critères d'acceptation vérifiables. Un référentiel unique, directement exploitable par les équipes de développement.</p>
           </div>
 
         </div>
@@ -2564,7 +2564,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="cas-dossier__body">
 
           <p class="cas-dossier__situation">
-            Produire des spécifications réellement exploitables par des équipes de développement — pas seulement conformes sur le papier.
+            Produire des spécifications réellement exploitables par des équipes de développement, et pas seulement conformes sur le papier.
           </p>
 
           <div class="cas-dossier__sep"></div>
@@ -2588,7 +2588,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S8 — FONDATEUR REDESIGNÉ
+     S8, FONDATEUR REDESIGNÉ
 ════════════════════════════════════════════════════════════ -->
 <section class="fondateur-v2" data-component="FondateurSection">
   <div class="container">
@@ -2606,7 +2606,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
           <span class="fondateur-v2__domain">Gouvernance de programme</span>
           <span class="fondateur-v2__domain">Programmes nationaux</span>
         </div>
-        <a href="fondateur.html" class="fondateur-v2__cta">15 ans de terrain — lire le parcours <svg width="14" height="10" fill="none" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h10M6 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="fondateur.html" class="fondateur-v2__cta">15 ans de terrain, lire le parcours <svg width="14" height="10" fill="none" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h10M6 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="fondateur-v2__observations" data-r data-d="1">
         <div class="fondateur-v2__obs">
@@ -2621,15 +2621,15 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
           <span class="fondateur-v2__obs-num">02</span>
           <div class="fondateur-v2__obs-body">
             <h3 class="fondateur-v2__obs-titre">Une spécification parfaitement rédigée sur un besoin mal compris produit le même résultat qu'une spécification mal rédigée.</h3>
-            <p class="fondateur-v2__obs-detail">Le problème n'est jamais la qualité de l'écriture. C'est la qualité de la compréhension en amont. J'ai vu des specs irréprochables produire un système inutilisable — parce que les règles métier implicites n'avaient jamais été extraites. Ce que l'équipe ne voit pas dans le document, elle l'invente.</p>
+            <p class="fondateur-v2__obs-detail">Le problème n'est jamais la qualité de l'écriture. C'est la qualité de la compréhension en amont. J'ai vu des specs irréprochables produire un système inutilisable, parce que les règles métier implicites n'avaient jamais été extraites. Ce que l'équipe ne voit pas dans le document, elle l'invente.</p>
             <span class="fondateur-v2__obs-tag">→ Compréhension du besoin · Règles métier</span>
           </div>
         </div>
         <div class="fondateur-v2__obs">
           <span class="fondateur-v2__obs-num">03</span>
           <div class="fondateur-v2__obs-body">
-            <h3 class="fondateur-v2__obs-titre">Le moment où un projet se joue est rarement identifié comme tel — même par les équipes qui le traversent.</h3>
-            <p class="fondateur-v2__obs-detail">Dans chaque projet complexe, il y a un moment précis où le cadrage se solidifie ou se fragilise. Ce n'est pas la revue de specs. Ce n'est pas le COPIL. C'est souvent un atelier à mi-cadrage, une décision prise par défaut. Identifier ce moment et le structurer — c'est ce qui distingue un projet qui tient d'un projet qui dérive.</p>
+            <h3 class="fondateur-v2__obs-titre">Le moment où un projet se joue est rarement identifié comme tel, même par les équipes qui le traversent.</h3>
+            <p class="fondateur-v2__obs-detail">Dans chaque projet complexe, il y a un moment précis où le cadrage se solidifie ou se fragilise. Ce n'est pas la revue de specs. Ce n'est pas le COPIL. C'est souvent un atelier à mi-cadrage, une décision prise par défaut. Identifier ce moment et le structurer, c'est ce qui distingue un projet qui tient d'un projet qui dérive.</p>
             <span class="fondateur-v2__obs-tag">→ Cadrage · Vision produit · Alignement</span>
           </div>
         </div>
@@ -2643,7 +2643,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S9 — CTA FINAL
+     S9, CTA FINAL
 ════════════════════════════════════════════════════════════ -->
 <section class="cta-final" data-component="CTAFinal">
   <div class="container">
@@ -2669,7 +2669,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="footer__col footer__col--brand">
         <span class="footer__brand">AYTIS</span>
-        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+        <p class="footer__brand-text">Conseil en structuration de projets IT : comprendre, structurer et concevoir des solutions réellement exploitables.</p>
       </div>
 
       <nav class="footer__col" aria-label="Navigation secondaire">
@@ -2977,7 +2977,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <p class="cookie-banner__text">
         Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
         Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
-        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        pour mémoriser votre navigation. Aucun consentement n'est requis pour cet usage.
         <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
       </p>
     </div>
