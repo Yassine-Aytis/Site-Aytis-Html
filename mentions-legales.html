@@ -18,8 +18,10 @@
   <meta name="twitter:title" content="Mentions légales — AYTIS">
   <meta name="twitter:description" content="AYTIS — Mentions légales. Informations relatives à l'éditeur du site.">
   <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
-  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -88,9 +90,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
    ═══════════════════════════════════════════════════════════ */
 .nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
 .nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
-.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
 .nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
-.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 
 .nav__link:hover{color:var(--char)}
 .nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
@@ -128,30 +130,30 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .legal-section{padding-bottom:64px;margin-bottom:64px;border-bottom:1px solid var(--line);scroll-margin-top:90px}
 .legal-section:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
 .legal-section__title{font-family:var(--f-d);font-size:clamp(21px,2.2vw,26px);font-weight:600;letter-spacing:-.01em;color:var(--char);margin-bottom:22px}
-.legal-section__body p{font-size:15.5px;line-height:1.75;color:var(--steel);margin-bottom:14px}
+.legal-section__body p{font-size:15px;line-height:1.75;color:var(--steel);margin-bottom:14px}
 .legal-section__body p:last-child{margin-bottom:0}
 
 .legal-list{margin:18px 0;padding-left:0;list-style:none}
 .legal-list li{position:relative;padding-left:20px;margin-bottom:10px;color:var(--char);font-size:15px;line-height:1.6}
-.legal-list li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+.legal-list li::before{content:'·';position:absolute;left:0;color:var(--gold);font-weight:700}
 
 /* ── fiche d'identité éditeur ──────────────────────────── */
 .legal-id{border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);padding:8px 28px;margin-top:8px}
 .legal-id__row{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
 .legal-id__row:last-child{border-bottom:none}
-.legal-id__label{font-family:var(--f-m);font-size:10.5px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.legal-id__label{font-family:var(--f-m);font-size:11px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
 .legal-id__value{font-size:15px;color:var(--char);line-height:1.6}
 .legal-id__value a{color:var(--char);text-decoration:underline;text-decoration-color:var(--line)}
 
 /* ── callout placeholder (hébergement) ───────────────────── */
 .legal-callout{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--bg2);padding:24px 28px;margin-top:8px}
-.legal-callout__text{font-family:var(--f-d);font-style:italic;font-size:15.5px;color:var(--char);line-height:1.55;margin-bottom:18px}
+.legal-callout__text{font-family:var(--f-d);font-size:15px;color:var(--char);line-height:1.55;margin-bottom:18px}
 .legal-callout__future{display:flex;flex-wrap:wrap;gap:10px}
-.legal-callout__tag{font-family:var(--f-m);font-size:10.5px;color:var(--faint);letter-spacing:.04em;border:1px solid var(--line);border-radius:2px;padding:6px 12px;background:var(--bg)}
+.legal-callout__tag{font-family:var(--f-m);font-size:11px;color:var(--faint);letter-spacing:.04em;border:1px solid var(--line);border-radius:2px;padding:6px 12px;background:var(--bg)}
 
 /* ── bloc clôture contact ─────────────────────────────────── */
 .legal-closing{border:1px solid var(--line);border-radius:var(--r);padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--bg2)}
-.legal-closing__text{font-size:15.5px;color:var(--steel)}
+.legal-closing__text{font-size:15px;color:var(--steel)}.legal-closing__actions{display:flex;flex-direction:column;align-items:flex-end;gap:10px}.legal-closing__alt{font-size:13px;color:var(--faint)}.legal-closing__alt a{color:var(--char);text-decoration:underline;text-decoration-color:var(--line)}@media(max-width:768px){.legal-closing__actions{align-items:flex-start}}
 .legal-closing__text strong{color:var(--char);font-weight:600}
 
 /* ═══════════════════════════════════════════════════════════
@@ -172,12 +174,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
 .footer__col{display:flex;flex-direction:column;gap:13px}
 .footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
-.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
-.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
-.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
 .footer__link:hover{color:#fff;padding-left:6px}
 .footer__link.current{color:var(--gold);font-weight:600}
-.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
 
 .footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
 .footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -391,7 +393,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <div class="legal-content">
 
   <section class="legal-section" id="editeur" data-r>
-    <span class="overline">01 — Identification</span>
+    <span class="overline">01 · Identification</span>
     <h2 class="legal-section__title">Éditeur du site</h2>
     <div class="legal-section__body">
       <p>Le site AYTIS est édité par la société suivante :</p>
@@ -423,35 +425,44 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       </div>
       <div class="legal-id__row">
         <span class="legal-id__label">Contact</span>
-        <span class="legal-id__value"><a href="mailto:contact@aytis.fr">contact@aytis.fr</a> — pour toute demande relative au site</span>
+        <span class="legal-id__value"><a href="mailto:contact@aytis.fr">contact@aytis.fr</a>, pour toute demande relative au site</span>
       </div>
     </div>
   </section>
 
   <section class="legal-section" id="hebergement" data-r>
-    <span class="overline">02 — Hébergement</span>
+    <span class="overline">02 · Hébergement</span>
     <h2 class="legal-section__title">Hébergement</h2>
-    <div class="legal-callout">
-      <p class="legal-callout__text">L'hébergeur du site sera précisé lors de la mise en production.</p>
-      <div class="legal-callout__future">
-        <span class="legal-callout__tag">Nom de l'hébergeur — à venir</span>
-        <span class="legal-callout__tag">Adresse — à venir</span>
-        <span class="legal-callout__tag">Site web — à venir</span>
+    <div class="legal-section__body">
+      <p>Ce site est hébergé par :</p>
+    </div>
+    <div class="legal-id">
+      <div class="legal-id__row">
+        <span class="legal-id__key">Hébergeur</span>
+        <span class="legal-id__value">Hostinger International Ltd.</span>
+      </div>
+      <div class="legal-id__row">
+        <span class="legal-id__key">Adresse</span>
+        <span class="legal-id__value">61 Lordou Vironos Street, 6023 Larnaca, Chypre</span>
+      </div>
+      <div class="legal-id__row">
+        <span class="legal-id__key">Site web</span>
+        <span class="legal-id__value"><a href="https://www.hostinger.fr" target="_blank" rel="noopener noreferrer" style="color:var(--char);text-decoration:underline;text-decoration-color:var(--line)">www.hostinger.fr</a></span>
       </div>
     </div>
   </section>
 
   <section class="legal-section" id="propriete" data-r>
-    <span class="overline">03 — Propriété intellectuelle</span>
+    <span class="overline">03 · Propriété intellectuelle</span>
     <h2 class="legal-section__title">Propriété intellectuelle</h2>
     <div class="legal-section__body">
-      <p>L'ensemble des contenus présents sur ce site — textes, éléments graphiques, visuels et mise en forme — est protégé au titre de la propriété intellectuelle.</p>
+      <p>L'ensemble des contenus présents sur ce site (textes, éléments graphiques, visuels et mise en forme) est protégé au titre de la propriété intellectuelle.</p>
       <p>Sauf mention contraire, ces contenus sont la propriété d'AYTIS. Toute reproduction, représentation ou réutilisation, totale ou partielle, est soumise à autorisation préalable.</p>
     </div>
   </section>
 
   <section class="legal-section" id="responsabilite" data-r>
-    <span class="overline">04 — Responsabilité</span>
+    <span class="overline">04 · Responsabilité</span>
     <h2 class="legal-section__title">Limitation de responsabilité</h2>
     <div class="legal-section__body">
       <p>AYTIS s'efforce d'assurer l'exactitude et la mise à jour des informations diffusées sur ce site, sans pouvoir garantir l'absence totale d'erreurs ou d'omissions.</p>
@@ -460,7 +471,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="liens" data-r>
-    <span class="overline">05 — Liens externes</span>
+    <span class="overline">05 · Liens externes</span>
     <h2 class="legal-section__title">Liens externes</h2>
     <div class="legal-section__body">
       <p>Ce site peut contenir des liens vers des sites tiers. AYTIS n'exerce aucun contrôle sur ces sites et ne peut être tenu responsable de leur contenu, de leur disponibilité ou des pratiques qu'ils mettent en œuvre.</p>
@@ -468,10 +479,13 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   </section>
 
   <section class="legal-section" id="contact" data-r>
-    <span class="overline">06 — Contact</span>
+    <span class="overline">06 · Contact</span>
     <div class="legal-closing">
-      <p class="legal-closing__text">Pour toute question relative au site ou à son contenu : <strong>contact@aytis.fr</strong></p>
-      <a href="mailto:contact@aytis.fr" class="btn btn--ghost">Écrire un email</a>
+      <p class="legal-closing__text">Pour toute question relative au site ou à son contenu : <a href="mailto:contact@aytis.fr" style="color:var(--char);font-weight:600;text-decoration:underline;text-decoration-color:var(--line)">contact@aytis.fr</a></p>
+      <div class="legal-closing__actions">
+        <a href="mailto:contact@aytis.fr" class="btn btn--ghost">Écrire un email</a>
+        <span class="legal-closing__alt">ou passer par le <a href="contact.html">formulaire de contact</a></span>
+      </div>
     </div>
   </section>
 
@@ -496,7 +510,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="footer__col footer__col--brand">
         <span class="footer__brand">AYTIS</span>
-        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+        <p class="footer__brand-text">Conseil en structuration de projets IT : comprendre, structurer et concevoir des solutions réellement exploitables.</p>
       </div>
 
       <nav class="footer__col" aria-label="Navigation secondaire">
@@ -627,7 +641,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <p class="cookie-banner__text">
         Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
         Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
-        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        pour mémoriser votre navigation. Aucun consentement n'est requis pour cet usage.
         <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
       </p>
     </div>
