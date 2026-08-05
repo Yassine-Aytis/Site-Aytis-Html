@@ -18,8 +18,10 @@
   <meta name="twitter:title" content="Fondateur — AYTIS · Yassine Bourri">
   <meta name="twitter:description" content="AYTIS — Yassine Bourri, fondateur. 15 ans de projets à forts enjeux, une conviction construite sur le terrain.">
   <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
-  <link rel="icon" href="/favicon.ico"><!-- À FOURNIR : favicon.ico, apple-touch-icon.png à la racine -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -95,9 +97,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
    ═══════════════════════════════════════════════════════════ */
 .nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
 .nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
-.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:23px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
 .nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
-.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:9px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 
 .nav__link:hover,.nav__link.current{color:var(--char)}
 .nav__link.current{font-weight:600}
@@ -138,8 +140,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .hero-f__name{font-family:var(--f-d);font-size:clamp(38px,6.2vw,88px);font-weight:600;line-height:1.02;letter-spacing:-.03em;color:#fff;margin-bottom:22px;white-space:nowrap;opacity:0;animation:blurIn 1s .5s var(--ease-out) forwards}
 .hero-f__role{font-size:16px;color:rgba(255,255,255,.45);margin-bottom:36px;max-width:520px;opacity:0;animation:blurIn .8s .78s var(--ease-out) forwards}
 .hero-f__conviction{
-  font-family:var(--f-d);font-size:clamp(19px,2.1vw,26px);font-style:italic;font-weight:400;
-  line-height:1.5;color:rgba(255,255,255,.82);max-width:520px;
+  font-family:var(--f-d);font-size:clamp(19px,2.1vw,26px);font-weight:400;
+  line-height:1.55;color:rgba(255,255,255,.78);max-width:520px;
   opacity:0;animation:blurIn .9s 1.02s var(--ease-out) forwards;
 }
 .hero-f__conviction em{font-style:normal;font-weight:600;color:#fff}
@@ -210,7 +212,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .declic__left{position:relative;padding-left:28px;border-left:2px solid var(--gold)}
 .declic__left h2{font-family:var(--f-d);font-size:clamp(28px,3vw,42px);font-weight:600;line-height:1.22;letter-spacing:-.02em;color:var(--char);margin-bottom:24px}
 .declic__left h2 em{font-style:italic;color:var(--steel);font-weight:400}
-.declic__body{font-size:17px;line-height:1.78;color:var(--steel)}
+.declic__body{font-size:16px;line-height:1.78;color:var(--steel)}
 .declic__body p{margin-bottom:18px;padding-left:0}
 .declic__body p:last-child{
   margin-bottom:0;font-family:var(--f-d);font-style:italic;font-size:18px;
@@ -220,7 +222,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .declic__right{padding-top:8px}
 .declic__artifact{border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);overflow:hidden}
 .declic__artifact svg{display:block;width:100%}
-.declic__artifact-cap{padding:12px 20px;border-top:1px solid var(--line);font-family:var(--f-m);font-size:9px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+.declic__artifact-cap{padding:12px 20px;border-top:1px solid var(--line);font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
 
 /* ── POV BLOCK — native HTML/CSS, reflows at any font-size/zoom ── */
 .pov{padding:28px 28px 24px;position:relative}
@@ -283,7 +285,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .jalon--3 .jalon__org-dot{background:var(--gold)}
 .jalon__org{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--char)}
 .jalon__period{font-family:var(--f-m);font-size:11px;color:var(--faint);letter-spacing:.04em;margin-bottom:20px;display:block}
-.jalon__role{font-size:14px;color:var(--steel);line-height:1.55}
+.jalon__role{font-size:15px;color:var(--steel);line-height:1.55}
 
 .jalon__content{}
 .jalon__arc{display:flex;align-items:center;gap:9px;margin-bottom:14px;font-family:var(--f-m);font-size:11px;letter-spacing:.04em;color:var(--steel)}
@@ -299,11 +301,11 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .jalon--1 .jalon__learned{border-color:var(--forest);background:var(--forest-light)}
 .jalon--2 .jalon__learned{border-color:var(--navy);background:rgba(27,58,92,.05)}
 .jalon--3 .jalon__learned{border-color:var(--gold);background:rgba(140,109,63,.05)}
-.jalon__learned-label{font-family:var(--f-m);font-size:9px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:8px}
+.jalon__learned-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:8px}
 .jalon--1 .jalon__learned-label{color:var(--forest)}
 .jalon--2 .jalon__learned-label{color:var(--navy)}
 .jalon--3 .jalon__learned-label{color:var(--gold)}
-.jalon__learned-text{font-family:var(--f-d);font-size:15px;font-style:italic;line-height:1.6;color:var(--char)}
+.jalon__learned-text{font-family:var(--f-d);font-size:15px;line-height:1.6;color:var(--char)}
 
 .jalon__tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}
 .jalon__tag{font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--steel);background:var(--bg);border:1px solid var(--line);border-radius:2px;padding:5px 12px;letter-spacing:.04em;transition:border-color .2s,color .2s}
@@ -341,7 +343,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .mission-actuelle__body p:last-child{margin-bottom:0}
 
 .mission-actuelle__flow{border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:40px 36px;background:rgba(255,255,255,.02);position:relative}
-.mission-actuelle__flow-label{font-family:var(--f-m);font-size:9px;color:rgba(255,255,255,.3);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:28px}
+.mission-actuelle__flow-label{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:28px}
 .mission-actuelle__flow-steps{display:flex;flex-direction:column;gap:0;position:relative}
 .mission-actuelle__flow-steps::before{
   content:'';position:absolute;left:10px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.1);z-index:0;
@@ -350,7 +352,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .mission-actuelle__flow-step:hover{padding-left:6px}
 .mission-actuelle__flow-step:last-child{border-bottom:none}
 .mission-actuelle__flow-num{font-family:var(--f-m);font-size:11px;color:var(--gold);letter-spacing:.04em;flex-shrink:0;width:22px;background:var(--dark)}
-.mission-actuelle__flow-text{font-size:15.5px;color:rgba(255,255,255,.78);font-weight:500}
+.mission-actuelle__flow-text{font-size:15px;color:rgba(255,255,255,.78);font-weight:500}
 
 .mission-actuelle__tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:36px}
 .mission-actuelle__tag{font-family:var(--f-m);font-size:10px;font-weight:500;color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.12);border-radius:2px;padding:5px 12px;letter-spacing:.04em;transition:border-color .2s,color .2s}
@@ -364,7 +366,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   content:'"';position:absolute;left:-4px;top:18px;font-family:var(--f-d);font-size:96px;
   line-height:1;color:var(--gold);opacity:.22;pointer-events:none;
 }
-.mission-actuelle__quote-text{font-family:var(--f-d);font-size:clamp(19px,2vw,25px);font-style:italic;line-height:1.55;color:rgba(255,255,255,.92);max-width:780px;position:relative;z-index:1}
+.mission-actuelle__quote-text{font-family:var(--f-d);font-size:clamp(19px,2vw,25px);line-height:1.6;color:rgba(255,255,255,.9);max-width:780px;position:relative;z-index:1}
 .mission-actuelle__quote-text em{font-style:normal;font-weight:600;color:#6EE7B7}
 
 /* ═══════════════════════════════════════════════════════════
@@ -380,7 +382,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .conviction__inner .overline{display:inline-block}
 .conviction__title{font-family:var(--f-d);font-size:clamp(26px,2.8vw,38px);font-weight:600;line-height:1.28;letter-spacing:-.015em;color:var(--char);margin-bottom:32px}
 .conviction__title em{font-style:italic;color:var(--navy)}
-.conviction__body{font-size:17px;line-height:1.8;color:var(--steel);max-width:680px;margin:0 auto}
+.conviction__body{font-size:16px;line-height:1.8;color:var(--steel);max-width:680px;margin:0 auto}
 .conviction__body p{margin-bottom:18px}
 .conviction__body p:last-child{margin-bottom:0}
 
@@ -400,9 +402,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .cta-final__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
 .cta-final__overline{font-family:var(--f-m);font-size:11px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:24px}
 .cta-final__title{font-family:var(--f-d);font-size:clamp(28px,3.4vw,46px);font-weight:600;line-height:1.2;letter-spacing:-.02em;color:#fff;max-width:600px;margin:0 auto 16px}
-.cta-final__sub{font-size:17px;color:rgba(255,255,255,.42);margin-bottom:48px;max-width:460px;margin-left:auto;margin-right:auto}
+.cta-final__sub{font-size:16px;color:rgba(255,255,255,.42);margin-bottom:48px;max-width:460px;margin-left:auto;margin-right:auto}
 .cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:64px}
-.cta-final__sig{font-family:var(--f-d);font-size:13px;font-style:italic;color:rgba(255,255,255,.18);letter-spacing:.04em}
+.cta-final__sig{font-family:var(--f-d);font-size:13px;color:rgba(255,255,255,.18);letter-spacing:.04em}
 .cta-final__sig-dot{color:var(--gold);margin:0 6px}
 
 /* ═══════════════════════════════════════════════════════════
@@ -423,12 +425,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
 .footer__col{display:flex;flex-direction:column;gap:13px}
 .footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
-.footer__brand{font-family:var(--f-d);font-style:italic;font-size:22px;color:#fff;letter-spacing:.01em}
-.footer__brand-text{font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
-.footer__link{font-size:14px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
 .footer__link:hover{color:#fff;padding-left:6px}
 .footer__link.current{color:var(--gold);font-weight:600}
-.footer__static-text{font-size:12.5px;color:rgba(255,255,255,.32);margin-top:2px}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
 
 .footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
 .footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -647,7 +649,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 <main id="main-content">
 
 <!-- ══════════════════════════════════════════════════════════
-     S1 — HERO FONDATEUR
+     S1, HERO FONDATEUR
 ════════════════════════════════════════════════════════════ -->
 <section class="hero-f" aria-label="Fondateur — Introduction">
   <div class="hero-f__parallax" data-parallax="0.06"><div class="hero-f__orb hero-f__orb--1" aria-hidden="true"></div></div>
@@ -678,7 +680,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S2 — RÉVÉLATION MOT PAR MOT
+     S2, RÉVÉLATION MOT PAR MOT
 ════════════════════════════════════════════════════════════ -->
 <section class="sm05" aria-label="Conviction fondatrice">
   <div class="sm05__inner">
@@ -687,7 +689,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S3 — LE DÉCLIC
+     S3, LE DÉCLIC
 ════════════════════════════════════════════════════════════ -->
 <section class="declic" aria-label="Le déclic">
   <div class="declic__inner">
@@ -697,8 +699,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <span class="overline">Le déclic</span>
         <h2>Ce n'est pas une intuition.<br><em>C'est un schéma observé pendant quinze ans.</em></h2>
         <div class="declic__body">
-          <p>Chef de projet, consultant AMOA, parfois développeur — chaque rôle a montré la même chose depuis un point de vue différent. Les projets ne se grippent pas pendant le développement. Ils se grippent avant, quand le besoin n'a pas été suffisamment compris, quand les décisions ne sont pas tracées, quand les acteurs avancent sans partager la même vision.</p>
-          <p>Avoir été du côté du développement, puis du côté de la structuration, puis du côté du pilotage transverse, donne une perspective rare : celle de voir où l'imprécision d'un cadrage se paie réellement — six mois plus tard, dans le code, dans les retards, dans les arbitrages refaits deux fois.</p>
+          <p>Chef de projet, consultant AMOA, parfois développeur : chaque rôle a montré la même chose depuis un point de vue différent. Les projets ne se grippent pas pendant le développement. Ils se grippent avant, quand le besoin n'a pas été suffisamment compris, quand les décisions ne sont pas tracées, quand les acteurs avancent sans partager la même vision.</p>
+          <p>Avoir été du côté du développement, puis du côté de la structuration, puis du côté du pilotage transverse, donne une perspective rare : celle de voir où l'imprécision d'un cadrage se paie réellement, six mois plus tard, dans le code, dans les retards, dans les arbitrages refaits deux fois.</p>
           <p>AYTIS n'est pas né d'une intuition. Il est né de cette accumulation.</p>
         </div>
       </div>
@@ -739,7 +741,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S4 — TROIS JALONS STRUCTURANTS
+     S4, TROIS JALONS STRUCTURANTS
 ════════════════════════════════════════════════════════════ -->
 <div class="jalons" aria-label="Trois jalons structurants du parcours">
 
@@ -758,18 +760,18 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
           <div class="jalon__org-dot"></div>
           <span class="jalon__org">Bouygues Immobilier</span>
         </div>
-        <span class="jalon__period">2009 — 2014</span>
-        <p class="jalon__role">Ingénieur développement, puis chef de projet back-office, puis chef de projet — trois rôles sur le même périmètre applicatif.</p>
+        <span class="jalon__period">2009 – 2014</span>
+        <p class="jalon__role">Ingénieur développement, puis chef de projet back-office, puis chef de projet : trois rôles sur le même périmètre applicatif.</p>
       </div>
       <div class="jalon__content">
         <p class="jalon__arc"><span class="jalon__arc-arrow">→</span> Comprendre comment les logiciels sont réellement construits.</p>
         <h3 class="jalon__title">Apprendre le delivery, de l'intérieur.</h3>
         <p class="jalon__body">
-          Avant de structurer un besoin, il a fallu d'abord le recevoir tel qu'il arrivait — flou, incomplet — et le transformer en code malgré tout. Développeur .NET sur les outils de gestion commerciale, puis chef de projet back-office, puis chef de projet sur la commercialisation en ligne : ce parcours ascendant à l'intérieur d'un même environnement a montré très concrètement ce que devient une spécification une fois confiée à une équipe de développement. Ce que les contraintes réelles — délais, dette technique, arbitrages de dernière minute — forcent à interpréter plutôt qu'à exécuter à la lettre.
+          Avant de structurer un besoin, il a fallu d'abord le recevoir tel qu'il arrivait, flou et incomplet, puis le transformer en code malgré tout. Développeur .NET sur les outils de gestion commerciale, puis chef de projet back-office, puis chef de projet sur la commercialisation en ligne. Ce parcours ascendant à l'intérieur d'un même environnement a montré très concrètement ce que devient une spécification une fois confiée à une équipe de développement. Les contraintes réelles, délais, dette technique, arbitrages de dernière minute, forcent à interpréter plutôt qu'à exécuter à la lettre.
         </p>
         <div class="jalon__learned" data-r data-d="2">
           <span class="jalon__learned-label">Ce qui a été retenu</span>
-          <p class="jalon__learned-text">Une spécification n'a de valeur que si elle a été pensée pour celui qui va la construire — pas seulement pour celui qui la rédige.</p>
+          <p class="jalon__learned-text">Une spécification n'a de valeur que si elle a été pensée pour celui qui va la construire, pas seulement pour celui qui la rédige.</p>
         </div>
         <div class="jalon__tags" data-r data-d="3">
           <span class="jalon__tag">Développement .NET</span>
@@ -790,18 +792,18 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
           <div class="jalon__org-dot"></div>
           <span class="jalon__org">UCF puis CIBTP France</span>
         </div>
-        <span class="jalon__period">2014 — 2024</span>
+        <span class="jalon__period">2014 – 2024</span>
         <p class="jalon__role">Responsable de portefeuille, puis chef de projet transverse sur la transformation nationale du réseau.</p>
       </div>
       <div class="jalon__content">
         <p class="jalon__arc"><span class="jalon__arc-arrow">→</span> Comprendre comment transformer un système d'information à grande échelle.</p>
         <h3 class="jalon__title">Dix ans au cœur d'une transformation nationale.</h3>
         <p class="jalon__body">
-          Dix années qui ne se résument pas à un projet de migration. Le portefeuille couvrait simultanément plusieurs programmes — la convergence du réseau vers un système d'information unique (SIU Sirius) et la mise en conformité avec la DSN, projet réglementaire national distinct mais embarqué dans la même trajectoire — et mobilisait des responsabilités multiples : gestion de portefeuille, delivery, pilotage transverse, coordination entre métiers et DSI, homologation fonctionnelle et VSR, accompagnement des équipes dans l'adoption d'approches agiles. Cette diversité de rôles et de programmes, exercée sans jamais interrompre l'activité d'un réseau national, a construit une conviction sur la gouvernance.
+          Dix années qui ne se résument pas à un projet de migration. Le portefeuille couvrait simultanément plusieurs programmes : la convergence du réseau vers un système d'information unique (SIU Sirius), et la mise en conformité avec la DSN, projet réglementaire national distinct mais embarqué dans la même trajectoire. Il mobilisait des responsabilités multiples : gestion de portefeuille, delivery, pilotage transverse, coordination entre métiers et DSI, homologation fonctionnelle et VSR, accompagnement des équipes dans l'adoption d'approches agiles. Cette diversité de rôles et de programmes, exercée sans jamais interrompre l'activité d'un réseau national, a construit une conviction sur la gouvernance.
         </p>
         <div class="jalon__learned" data-r data-d="2">
           <span class="jalon__learned-label">Ce qui a été retenu</span>
-          <p class="jalon__learned-text">Sur un programme de cette ampleur, la gouvernance n'est pas une formalité administrative — c'est ce qui empêche un arbitrage non documenté de devenir une incohérence six mois plus tard.</p>
+          <p class="jalon__learned-text">Sur un programme de cette ampleur, la gouvernance n'est pas une formalité administrative. C'est ce qui empêche un arbitrage non documenté de devenir une incohérence six mois plus tard.</p>
         </div>
         <div class="jalon__tags" data-r data-d="3">
           <span class="jalon__tag">Migration & fusion SI</span>
@@ -833,11 +835,11 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <p class="jalon__arc"><span class="jalon__arc-arrow">→</span> Comprendre que cadrer précède toujours consulter.</p>
         <h3 class="jalon__title">Cadrer avant de consulter le marché.</h3>
         <p class="jalon__body">
-          Une refonte de système d'information ne commence pas par un appel d'offres réussi. Elle commence par un cahier des charges qui dit vraiment ce dont l'organisation a besoin. Ce projet a consisté à structurer ce cadrage avec la direction et les utilisateurs avant même de solliciter des candidats — puis à organiser la sélection elle-même, ateliers et grilles d'évaluation compris.
+          Une refonte de système d'information ne commence pas par un appel d'offres réussi. Elle commence par un cahier des charges qui dit vraiment ce dont l'organisation a besoin. Ce projet a consisté à structurer ce cadrage avec la direction et les utilisateurs avant même de solliciter des candidats, puis à organiser la sélection elle-même, ateliers et grilles d'évaluation compris.
         </p>
         <div class="jalon__learned" data-r data-d="2">
           <span class="jalon__learned-label">Ce qui a été retenu</span>
-          <p class="jalon__learned-text">Le temps gagné en sautant l'étape de cadrage se paie toujours plus cher à la phase suivante — sous une autre forme.</p>
+          <p class="jalon__learned-text">Le temps gagné en sautant l'étape de cadrage se paie toujours plus cher à la phase suivante, sous une autre forme.</p>
         </div>
         <div class="jalon__tags" data-r data-d="3">
           <span class="jalon__tag">Cadrage fonctionnel</span>
@@ -851,7 +853,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </div>
 
 <!-- ══════════════════════════════════════════════════════════
-     S5 — MISSION EN COURS — ORDRE DES AVOCATS DE PARIS
+     S5, MISSION EN COURS, ORDRE DES AVOCATS DE PARIS
 ════════════════════════════════════════════════════════════ -->
 <section class="mission-actuelle" aria-label="Mission en cours — Ordre des Avocats">
   <div class="mission-actuelle__inner">
@@ -862,17 +864,17 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     </div>
 
     <p class="jalon__arc" style="color:rgba(255,255,255,.55)" data-r>
-      <span class="jalon__arc-arrow">→</span> Comprendre que les difficultés majeures sont rarement techniques — mais liées à la compréhension, aux arbitrages et à la structuration.
+      <span class="jalon__arc-arrow">→</span> Comprendre que les difficultés majeures sont rarement techniques, mais liées à la compréhension, aux arbitrages et à la structuration.
     </p>
 
     <h2 class="mission-actuelle__title" data-r data-d="1">
-      Ordre des Avocats de Paris (ODA / CARPA) — refonte d'un produit métier complet.
+      Ordre des Avocats de Paris (ODA / CARPA) : refonte d'un produit métier complet.
     </h2>
 
     <div class="mission-actuelle__stats" data-r data-d="2">
       <div class="mission-actuelle__stat">
         <span class="mission-actuelle__stat-num">01</span>
-        <span class="mission-actuelle__stat-label">Système d'information unique — front avocat &amp; back-office gestionnaire</span>
+        <span class="mission-actuelle__stat-label">Système d'information unique · front avocat &amp; back-office gestionnaire</span>
       </div>
       <div class="mission-actuelle__stat">
         <span class="mission-actuelle__stat-num">05</span>
@@ -880,16 +882,16 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       </div>
       <div class="mission-actuelle__stat">
         <span class="mission-actuelle__stat-num">Senior</span>
-        <span class="mission-actuelle__stat-label">Consultant en structuration — mission de terrain, en cours</span>
+        <span class="mission-actuelle__stat-label">Consultant en structuration · mission de terrain, en cours</span>
       </div>
     </div>
 
     <div class="mission-actuelle__layout">
       <div class="mission-actuelle__body" data-r data-d="2">
-        <p>L'objectif n'était pas de moderniser quelques écrans existants. L'objectif était de repenser un produit métier complet, utilisé quotidiennement par des populations aux attentes très différentes — un front-office avocat, un back-office gestionnaire, des dispositifs réglementaires, une forte densité de règles de gestion accumulées sur plusieurs années.</p>
+        <p>L'objectif n'était pas de moderniser quelques écrans existants. L'objectif était de repenser un produit métier complet, utilisé quotidiennement par des populations aux attentes très différentes : un front-office avocat, un back-office gestionnaire, des dispositifs réglementaires, une forte densité de règles de gestion accumulées sur plusieurs années.</p>
         <p>La difficulté n'était pas technique. Elle se situait, comme souvent, bien avant le développement : des pratiques historiques, des règles parfois implicites, des acteurs ayant chacun leur propre vision du besoin.</p>
-        <p>L'intervention, en tant que consultant senior en structuration, a porté sur la structuration du produit cible dans son ensemble — animation des ateliers métier, cartographie des processus, Story Mapping, conception détaillée, arbitrages fonctionnels, production des User Stories, coordination des parties prenantes jusqu'à la décision produit.</p>
-        <p>Ce n'est pas un projet applicatif. C'est une transformation produit et métier — la refonte couvre un système d'information unique mais très vaste, articulé autour d'un front-office et d'un back-office étroitement imbriqués, une forte densité de parcours et de domaines métier, et une gouvernance des arbitrages qui engage l'ensemble de l'organisation.</p>
+        <p>L'intervention, en tant que consultant senior en structuration, a porté sur la structuration du produit cible dans son ensemble : animation des ateliers métier, cartographie des processus, Story Mapping, conception détaillée, arbitrages fonctionnels, production des User Stories, coordination des parties prenantes jusqu'à la décision produit.</p>
+        <p>Ce n'est pas un projet applicatif, mais une transformation produit et métier. La refonte couvre un système d'information unique et très vaste, articulé autour d'un front-office et d'un back-office étroitement imbriqués. Elle implique une forte densité de parcours et de domaines métier, ainsi qu'une gouvernance des arbitrages qui engage l'ensemble de l'organisation.</p>
 
         <div class="mission-actuelle__tags">
           <span class="mission-actuelle__tag">Refonte globale du SI</span>
@@ -906,23 +908,23 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <div class="mission-actuelle__flow-steps">
           <div class="mission-actuelle__flow-step" data-r data-d="1">
             <span class="mission-actuelle__flow-num">01</span>
-            <span class="mission-actuelle__flow-text">Comprendre — reconstituer la vision métier</span>
+            <span class="mission-actuelle__flow-text">Comprendre · reconstituer la vision métier</span>
           </div>
           <div class="mission-actuelle__flow-step" data-r data-d="2">
             <span class="mission-actuelle__flow-num">02</span>
-            <span class="mission-actuelle__flow-text">Structurer — organiser les parcours et les irritants</span>
+            <span class="mission-actuelle__flow-text">Structurer · organiser les parcours et les irritants</span>
           </div>
           <div class="mission-actuelle__flow-step" data-r data-d="3">
             <span class="mission-actuelle__flow-num">03</span>
-            <span class="mission-actuelle__flow-text">Aligner — faire émerger les arbitrages structurants</span>
+            <span class="mission-actuelle__flow-text">Aligner · faire émerger les arbitrages structurants</span>
           </div>
           <div class="mission-actuelle__flow-step" data-r data-d="4">
             <span class="mission-actuelle__flow-num">04</span>
-            <span class="mission-actuelle__flow-text">Concevoir — produire les User Stories exploitables</span>
+            <span class="mission-actuelle__flow-text">Concevoir · produire les User Stories exploitables</span>
           </div>
           <div class="mission-actuelle__flow-step" data-r data-d="4">
             <span class="mission-actuelle__flow-num">05</span>
-            <span class="mission-actuelle__flow-text">Faire développer — sur une base déjà partagée</span>
+            <span class="mission-actuelle__flow-text">Faire développer · sur une base déjà partagée</span>
           </div>
         </div>
       </div>
@@ -938,7 +940,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S6 — LA CONVICTION AYTIS
+     S6, LA CONVICTION AYTIS
 ════════════════════════════════════════════════════════════ -->
 <section class="conviction" aria-label="La conviction qui fonde AYTIS">
   <div class="conviction__inner" data-r>
@@ -948,9 +950,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       Structurer avant que la complexité<br>ne devienne irréversible.
     </h2>
     <div class="conviction__body">
-      <p>Quinze ans de programmes de transformation, de projets stratégiques et de delivery ont montré une même réalité, observée depuis des angles différents : un projet ne dérape pas pendant le développement — il dérape avant, lorsque le besoin reste implicite, lorsque les décisions ne sont pas tracées, lorsque les acteurs n'avancent pas alignés sur une même compréhension.</p>
-      <p>AYTIS est la structure que j'ai créée pour porter cette discipline — pas une méthode de plus à celles qui existent déjà. Elle structure ce qui précède le développement — la compréhension du besoin, l'alignement des parties prenantes, la conception de la cible — pour que le code exécute une décision claire plutôt que de la découvrir en cours de route.</p>
-      <p>C'est cette discipline, et non une intuition, qui fonde AYTIS : <em style="font-style:italic;color:var(--char);font-weight:500">comprendre, structurer, concevoir</em> — avant que la difficulté ne s'installe.</p>
+      <p>Quinze ans de programmes de transformation, de projets stratégiques et de delivery ont montré une même réalité, observée depuis des angles différents : un projet ne dérape pas pendant le développement, il dérape avant, lorsque le besoin reste implicite, lorsque les décisions ne sont pas tracées, lorsque les acteurs n'avancent pas alignés sur une même compréhension.</p>
+      <p>AYTIS est la structure que j'ai créée pour porter cette discipline, pas une méthode de plus à celles qui existent déjà. Elle structure ce qui précède le développement : la compréhension du besoin, l'alignement des parties prenantes, la conception de la cible, pour que le code exécute une décision claire plutôt que de la découvrir en cours de route.</p>
+      <p>C'est cette discipline, et non une intuition, qui fonde AYTIS : <em style="font-style:italic;color:var(--char);font-weight:500">comprendre, structurer, concevoir</em>, avant que la difficulté ne s'installe.</p>
     </div>
     <div class="conviction__sig">
       <span class="conviction__sig-name">Yassine Bourri</span>
@@ -960,7 +962,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════
-     S7 — CTA FINAL
+     S7, CTA FINAL
 ════════════════════════════════════════════════════════════ -->
 <section class="cta-final" aria-label="Contact AYTIS">
   <div class="cta-final__inner">
@@ -996,7 +998,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       <div class="footer__col footer__col--brand">
         <span class="footer__brand">AYTIS</span>
-        <p class="footer__brand-text">Conseil en structuration de projets IT — comprendre, structurer et concevoir des solutions réellement exploitables.</p>
+        <p class="footer__brand-text">Conseil en structuration de projets IT : comprendre, structurer et concevoir des solutions réellement exploitables.</p>
       </div>
 
       <nav class="footer__col" aria-label="Navigation secondaire">
@@ -1204,7 +1206,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       <p class="cookie-banner__text">
         Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
         Il utilise uniquement le stockage de session de votre navigateur (effacé à la fermeture de l'onglet) 
-        pour mémoriser votre navigation — aucun consentement n'est requis pour cet usage.
+        pour mémoriser votre navigation. Aucun consentement n'est requis pour cet usage.
         <a href="politique-confidentialite.html#cookies" class="cookie-banner__link">En savoir plus</a>
       </p>
     </div>
