@@ -152,8 +152,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .legal-highlight p{font-family:var(--f-d);font-style:italic;font-size:15px;color:var(--char);font-weight:500;line-height:1.55}
 
 /* ── bloc clôture contact ─────────────────────────────────── */
-.legal-closing{border:1px solid var(--line);border-radius:var(--r);padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--bg2)}
-.legal-closing__text{font-size:15px;color:var(--steel)}.legal-closing__actions{display:flex;flex-direction:column;align-items:flex-end;gap:10px}.legal-closing__alt{font-size:13px;color:var(--faint)}.legal-closing__alt a{color:var(--char);text-decoration:underline;text-decoration-color:var(--line)}@media(max-width:768px){.legal-closing__actions{align-items:flex-start}}
+.legal-closing{border:1px solid var(--line);border-radius:var(--r);padding:32px 36px;background:var(--bg2)}
+.legal-closing__text{font-size:15px;color:var(--steel);margin-bottom:20px}.legal-closing__actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.legal-closing__alt{font-size:13px;color:var(--faint)}.legal-closing__alt a{color:var(--char);text-decoration:underline;text-decoration-color:var(--line)}
 .legal-closing__text strong{color:var(--char);font-weight:600}
 
 /* ═══════════════════════════════════════════════════════════
@@ -162,6 +162,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 /* ═══════════════════════════════════════════════════════════
    FOOTER — signature
    ═══════════════════════════════════════════════════════════ */
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
 .footer{background:var(--dark);position:relative;overflow:hidden}
 
 .footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
@@ -225,8 +226,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   .legal-section{padding-bottom:40px;margin-bottom:40px}
   .legal-right{flex-direction:column;gap:4px}
   .legal-right__name{width:auto}
-  .legal-closing{flex-direction:column;align-items:flex-start}
-  .footer__inner{padding:0 24px}
+    .footer__inner{padding:0 24px}
 }
 
 /* ═══════════════════════════════════════════════════════════
