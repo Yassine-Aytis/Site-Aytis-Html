@@ -1038,7 +1038,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
           throw new Error('Réponse serveur invalide');
         }
       }).catch(function(){
-        btn.textContent = 'Échec — réessayez ou écrivez-nous';
+        btn.textContent = 'Échec, réessayez ou écrivez-nous';
         btn.disabled = false;
         setTimeout(function(){ btn.textContent = original; }, 3500);
       });
