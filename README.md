@@ -2,7 +2,7 @@
 
 Site officiel d'AYTIS — Comprendre · Structurer · Concevoir.
 
-**Domaine de production :** https://www.aytis.fr
+**Domaine de production :** https://www.aytis.fr *(en ligne, déployé et fonctionnel)*
 
 ## Structure
 
@@ -19,30 +19,59 @@ mentions-legales.html           Mentions légales
 politique-confidentialite.html  Politique de confidentialité (RGPD)
 sitemap.xml                     Plan du site pour les moteurs de recherche
 robots.txt                      Directives d'indexation
+assets/                         Favicon, icône Apple, image de partage Open Graph
 ```
 
 ## Déploiement
 
-Ce dépôt est connecté à Hostinger via hPanel → Sites web → Gérer → Git.
-Chaque `push` sur la branche principale redéploie automatiquement le site
-dans `public_html` — aucune étape de build n'est nécessaire (site 100% statique).
+Ce dépôt est connecté à Hostinger via hPanel → Sites web → Gérer → Git,
+avec déploiement automatique activé : chaque `push` sur la branche `main`
+redéploie le site dans `public_html` en quelques secondes. Aucune étape
+de build n'est nécessaire (site 100 % statique).
 
 ## Domaines
 
-- **Principal :** aytis.fr (ce dépôt)
-- **cabinet-aytis.fr** et **cabinet-aytis.com** : redirections 301 vers aytis.fr
-  (protection de marque, pas de contenu propre)
+- **Principal :** aytis.fr → redirection 301 vers **www.aytis.fr** (version canonique)
+- **cabinet-aytis.fr** et **cabinet-aytis.com** : redirections 301 vers www.aytis.fr
+  (protection de marque, aucun contenu propre)
+- SSL actif et forcé sur l'ensemble des domaines
 
-## Éléments à compléter après déploiement
+## E-mail
 
-- [ ] Favicon et logo définitifs (`/assets/`)
-- [ ] Image Open Graph finale 1200×630px (`/assets/og-image.jpg`)
-- [ ] Numéro de téléphone et URL LinkedIn dans les données structurées JSON-LD
-  (pages `index.html` et `fondateur.html`)
-- [ ] Redirection e-mail contact@aytis.fr vers la boîte de réception réelle
+`contact@aytis.fr` est actif, avec enregistrements DNS MX / SPF / DKIM / DMARC
+correctement configurés. Une règle de transfert redirige automatiquement
+chaque message vers la boîte de réception réelle.
+
+## Formulaire de contact
+
+Le formulaire de la page `contact.html` est connecté à Formspree
+(endpoint `https://formspree.io/f/mljrerpr`) via un envoi asynchrone (`fetch`).
+Les soumissions sont fonctionnelles et livrées par e-mail.
+
+## SEO
+
+- Balises `title`, `meta description`, `canonical`, Open Graph et Twitter Card
+  en place et uniques sur les 8 pages
+- Données structurées JSON-LD :
+  - `ProfessionalService` + `WebSite` sur `index.html`
+  - `Person` sur `fondateur.html`
+- `sitemap.xml` soumis à Google Search Console, propriété vérifiée,
+  indexation demandée page par page
+- Favicon et image Open Graph (`assets/og-image.jpg`) en place et fonctionnels
+
+## Éléments encore ouverts (non bloquants)
+
+- [ ] URL LinkedIn à ajouter dans le champ `sameAs` des données structurées
+  (`index.html` et `fondateur.html`) — en attente pour le prochain chantier
+  de SEO de positionnement
+- [ ] Page 404 personnalisée (actuellement la page d'erreur générique
+  de l'hébergeur s'affiche)
+- [ ] reCAPTCHA sur le formulaire de contact, à ajouter uniquement si du
+  spam réel devait apparaître (Formspree filtre déjà automatiquement)
 
 ## Historique
 
-Site conçu et développé avec Claude (Anthropic). Documentation complète du
-projet (cadrage, design system, développement, tests, SEO, recette) disponible
+Site conçu, développé et déployé avec Claude (Anthropic), du cadrage initial
+jusqu'à la mise en production. Documentation complète du projet (cadrage,
+design system, développement, tests, SEO, recette, déploiement) disponible
 dans la synthèse globale du projet fournie séparément.
