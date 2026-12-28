@@ -1,0 +1,9 @@
+# AYTIS : affiche les pages à leur adresse officielle, sans .html
+# Exemple : /expertises affiche expertises.html
+# Les adresses en .html restent accessibles.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(?!index$)([a-z0-9-]+)$ $1.html [L]
+</IfModule>
