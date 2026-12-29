@@ -17,7 +17,7 @@ const formatDate = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'lo
 export const dateLisible = (iso) => formatDate.format(new Date(`${iso}T00:00:00Z`)).replace(/^1 /, '1er ');
 
 const EDITEUR = {
-  '@type': 'Organization', name: 'AYTIS', url: `${SITE}/`,
+  '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'AYTIS', url: `${SITE}/`,
   logo: { '@type': 'ImageObject', url: `${SITE}/assets/apple-touch-icon.png` },
 };
 
@@ -143,7 +143,7 @@ ${modifie && html`  <meta property="article:modified_time" content="${a.mise_a_j
         datePublished: a.date, dateModified: a.mise_a_jour || a.date,
         inLanguage: 'fr-FR', url, mainEntityOfPage: url,
         image: `${SITE}${a.image || IMAGE_PARTAGE}`,
-        ...(a.auteur && { author: { '@type': 'Person', name: a.auteur, ...(PAGES_AUTEURS[a.auteur] && { url: `${SITE}${PAGES_AUTEURS[a.auteur]}` }) } }),
+        ...(a.auteur && { author: { '@type': 'Person', name: a.auteur, ...(PAGES_AUTEURS[a.auteur] && { '@id': `${SITE}${PAGES_AUTEURS[a.auteur]}#personne`, url: `${SITE}${PAGES_AUTEURS[a.auteur]}` }) } }),
         publisher: EDITEUR,
       },
       {
