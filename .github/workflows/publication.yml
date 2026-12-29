@@ -1,0 +1,35 @@
+# redaction  → branche « main », lue par le vrai site : tout envoi sur redaction met aytis.fr à jour.
+# essai-blog → branche « essai-site », lue par le site d'essai seulement.
+# Pour relancer une publication : onglet Actions de GitHub, « Re-run jobs ».
+name: Publication du site
+on:
+  push:
+    branches: [redaction, essai-blog]
+concurrency:
+  group: publication-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Facultatif : un relecteur obligatoire sur cet environnement impose un second accord avant la mise en ligne.
+    environment: ${{ github.ref == 'refs/heads/redaction' && 'production' || 'essai' }}
+    env:
+      OPTION: ${{ github.ref == 'refs/heads/redaction' && ' ' || '--essai' }}
+      CIBLE: ${{ github.ref == 'refs/heads/redaction' && 'main' || 'essai-site' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # l'historique complet sert à repérer une modification faite directement dans la branche publiée
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+        working-directory: outils/blog
+      - run: node outils/blog/outils/generer.mjs $OPTION
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash outils/blog/publier-branche.sh dist "$CIBLE"

@@ -6,7 +6,8 @@ Site officiel d'AYTIS — Comprendre · Structurer · Concevoir.
 
 ## Structure
 
-Site statique : 8 pages HTML autonomes (HTML/CSS/JS inline, sans framework ni dépendance externe, sans étape de build).
+Site statique : 8 pages HTML autonomes (HTML/CSS/JS inline, sans framework) et un Blog dont les pages sont
+générées à partir de textes Markdown.
 
 ```
 index.html                      Accueil
@@ -20,14 +21,24 @@ politique-confidentialite.html  Politique de confidentialité (RGPD)
 sitemap.xml                     Plan du site pour les moteurs de recherche
 robots.txt                      Directives d'indexation
 assets/                         Favicon, icône Apple, image de partage Open Graph
+content/blog/                   Textes des articles
+admin/                          Outil de rédaction (https://www.aytis.fr/admin/)
+outils/blog/                    Générateur et contrôles du Blog
 ```
 
 ## Déploiement
 
 Ce dépôt est connecté à Hostinger via hPanel → Sites web → Gérer → Git,
-avec déploiement automatique activé : chaque `push` sur la branche `main`
-redéploie le site dans `public_html` en quelques secondes. Aucune étape
-de build n'est nécessaire (site 100 % statique).
+avec déploiement automatique activé : chaque mise à jour de la branche `main`
+redéploie le site dans `public_html`.
+
+- **`redaction`** : la branche de travail (pages, textes des articles, générateur).
+  Toute modification du site se fait ici.
+- **`main`** : le site fini, écrit par GitHub Actions après contrôle. **Ne pas la modifier
+  à la main** : la publication suivante s'arrêterait pour ne rien effacer.
+- **`essai-blog`** et **`essai-site`** : même mécanisme pour le site d'essai.
+
+Tout envoi sur `redaction` met donc le vrai site à jour.
 
 ## Domaines
 
@@ -64,8 +75,6 @@ Les soumissions sont fonctionnelles et livrées par e-mail.
 - [ ] URL LinkedIn à ajouter dans le champ `sameAs` des données structurées
   (`index.html` et `fondateur.html`) — en attente pour le prochain chantier
   de SEO de positionnement
-- [ ] Page 404 personnalisée (actuellement la page d'erreur générique
-  de l'hébergeur s'affiche)
 - [ ] reCAPTCHA sur le formulaire de contact, à ajouter uniquement si du
   spam réel devait apparaître (Formspree filtre déjà automatiquement)
 
