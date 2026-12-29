@@ -7,7 +7,7 @@ RewriteEngine On
 
 # Fichiers cachés et documents de travail : jamais servis (.well-known reste ouvert pour le certificat)
 RewriteRule (^|/)\.(?!well-known(/|$)) - [F]
-RewriteRule ^(README\.md|docs|discovery|deliverables|prototypes)(/|$) - [F,NC]
+RewriteRule ^(README\.md|docs|discovery|deliverables|prototypes|outils|content)(/|$) - [F,NC]
 
 # aytis.fr vers www.aytis.fr
 RewriteCond %{HTTP_HOST} ^aytis\.fr$ [NC]
@@ -22,8 +22,22 @@ RewriteCond %{THE_REQUEST} \s/[a-z0-9-]+\.html[\s?]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^(?!404\.html$|google)([a-z0-9-]+)\.html$ /$1 [R=301,L]
 
+# Blog : une seule adresse par article, sans .html ni barre finale
+RewriteCond %{THE_REQUEST} \s/blog-articles/
+RewriteRule ^blog-articles/([a-z0-9-]+)(\.html)?/?$ /blog/$1 [R=301,L]
+RewriteRule ^blog/([a-z0-9-]+)(\.html|/)$ /blog/$1 [R=301,L]
+RewriteRule ^blog/$ /blog [R=301,L]
+
+# /blog/mon-article affiche blog-articles/mon-article.html
+RewriteRule ^blog/([a-z0-9-]+)$ blog-articles/$1.html [L]
+
 # /approche affiche approche.html
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(?!index$|404$)([a-z0-9-]+)$ $1.html [L]
+</IfModule>
+
+# Empêche l'affichage du site, donc de /admin/, dans le cadre d'un autre site
+<IfModule mod_headers.c>
+Header set X-Frame-Options "SAMEORIGIN"
 </IfModule>

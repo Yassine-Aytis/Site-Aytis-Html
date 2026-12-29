@@ -1,0 +1,52 @@
+# Administration du Blog AYTIS (https://www.aytis.fr/admin/).
+# Connexion avec une clé d'accès GitHub personnelle, jamais enregistrée dans ce dépôt.
+backend:
+  name: github
+  repo: Yassine-Aytis/Site-Aytis-Html
+  branch: redaction
+
+# Chaque enregistrement crée une branche et une demande de fusion ; la fusion dans redaction déclenche la publication.
+publish_mode:
+  type: editorial_workflow
+  stages: [draft, pending_review, pending_publish]
+  direct_publish: false
+  direct_asset_changes: false
+
+site_url: https://www.aytis.fr
+display_url: https://www.aytis.fr/blog
+
+media_folder: assets/blog/images
+public_folder: /assets/blog/images
+slug:
+  encoding: ascii
+  clean_accents: true
+  maxlength: 80
+
+collections:
+  - name: articles
+    label: Articles
+    label_singular: article
+    folder: content/blog
+    create: true
+    identifier_field: titre
+    slug: "{{titre}}"
+    preview_path: /blog/{{slug}}
+    summary: "{{titre}} ({{date}})"
+    sortable_fields: [date, titre]
+    fields:
+      - { name: titre, label: Titre, widget: string, hint: "Affiché en haut de l'article. L'adresse de la page en est déduite à la création." }
+      - { name: description, label: Résumé, widget: text, pattern: ['^[\s\S]{50,170}$', "Entre 50 et 170 caractères"], hint: "Une ou deux phrases, affichées dans la liste et dans les résultats de recherche (50 à 170 caractères)." }
+      - { name: date, label: Date de publication, widget: datetime, type: date, format: YYYY-MM-DD, default: "{{now}}" }
+      - { name: mise_a_jour, label: Date de mise à jour, widget: datetime, type: date, format: YYYY-MM-DD, default: "", required: false, hint: "À remplir quand le fond d'un article déjà en ligne change." }
+      - { name: en_ligne, label: En ligne, widget: boolean, default: true, required: false, hint: "Désactiver pour dépublier : la page disparaît du site, le texte est conservé ici." }
+      - { name: position, label: Position dans la liste, widget: number, value_type: int, min: 1, required: false, hint: "Facultatif. 1 pour afficher l'article en premier, 2 en deuxième… Sans numéro, l'article se place après, du plus récent au plus ancien." }
+      - { name: image, label: Image, widget: image, required: false, accept: ".jpg,.jpeg,.png,.webp", hint: "Facultative. Uniquement une image dont AYTIS a les droits." }
+      - { name: image_alt, label: Description de l'image, widget: string, required: false, hint: "Obligatoire si une image est choisie : ce que montre l'image, en une phrase." }
+      - { name: auteur, label: Auteur, widget: string, default: Yassine Bourri, required: false, hint: "Le nom Yassine Bourri renvoie alors vers la page Fondateur." }
+      - { name: titre_seo, label: Titre pour les moteurs, widget: string, required: false, hint: "Facultatif. Remplace le titre dans l'onglet et les résultats de recherche." }
+      - name: body
+        label: Texte
+        widget: richtext
+        hint: "Donnez à chaque partie un « Titre 2 » : le sommaire se crée tout seul à partir de trois parties. « Titre 3 » sert aux sous-parties, qui n'y figurent pas."
+        buttons: [bold, italic, code, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: [image, code-block, table]
