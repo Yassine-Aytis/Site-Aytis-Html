@@ -5,7 +5,7 @@ import { join, basename } from 'node:path';
 import { load, CORE_SCHEMA } from 'js-yaml';
 import MarkdownIt from 'markdown-it';
 
-const CHAMPS = { titre: 'string', titre_seo: 'string', description: 'string', date: 'string', mise_a_jour: 'string', auteur: 'string', image: 'string', image_alt: 'string', en_ligne: 'boolean', demonstration: 'boolean' };
+const CHAMPS = { titre: 'string', titre_seo: 'string', description: 'string', date: 'string', mise_a_jour: 'string', auteur: 'string', image: 'string', image_alt: 'string', position: 'number', en_ligne: 'boolean', demonstration: 'boolean' };
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const DOSSIER_IMAGES = '/assets/blog/images/';
 const IMAGE = /^\/assets\/blog\/images\/[a-z0-9][a-z0-9._-]*\.(?:jpe?g|png|webp)$/;
@@ -93,8 +93,9 @@ export function analyser(nomFichier, source, { tailleImage = () => null, imageEx
   for (const [cle, valeur] of Object.entries(fiche)) {
     if (!Object.hasOwn(CHAMPS, cle)) erreurs.push(`champ inconnu « ${cle} »`);
     else if (valeur === null || valeur === '') delete fiche[cle];
-    else if (typeof valeur !== CHAMPS[cle]) erreurs.push(`champ « ${cle} » : ${CHAMPS[cle] === 'boolean' ? 'true ou false' : 'texte'} attendu`);
+    else if (typeof valeur !== CHAMPS[cle]) erreurs.push(`champ « ${cle} » : ${{ boolean: 'true ou false', number: 'nombre' }[CHAMPS[cle]] || 'texte'} attendu`);
   }
+  if (typeof fiche.position === 'number' && !(Number.isInteger(fiche.position) && fiche.position > 0)) erreurs.push('« position » doit être un nombre entier : 1, 2, 3…');
   for (const cle of ['titre', 'description', 'date']) if (!fiche[cle]) erreurs.push(`champ obligatoire absent : « ${cle} »`);
   for (const cle of ['date', 'mise_a_jour']) if (fiche[cle] && !dateValide(fiche[cle])) erreurs.push(`« ${cle} » doit être une date réelle au format AAAA-MM-JJ`);
   if (fiche.en_ligne && fiche.date > aujourdhui()) erreurs.push('« date » est dans le futur : la publication programmée n’est pas gérée');
@@ -116,6 +117,9 @@ export function analyser(nomFichier, source, { tailleImage = () => null, imageEx
   }
   return { ...fiche, slug, corps: rendu.corps, sommaire: rendu.sommaire, liens: rendu.liens, images: rendu.images.map((i) => i.src), dimensions: fiche.image && tailleImage(fiche.image), erreurs, avertissements };
 }
+
+// Les articles numérotés viennent en tête, dans l'ordre choisi ; les autres suivent, du plus récent au plus ancien.
+export const trier = (a, b) => (a.position ?? Infinity) - (b.position ?? Infinity) || b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug);
 
 export async function lireArticles(dossier, dossierImages) {
   const fichiers = existsSync(dossier) ? (await readdir(dossier)).filter((f) => f.endsWith('.md')).sort() : [];

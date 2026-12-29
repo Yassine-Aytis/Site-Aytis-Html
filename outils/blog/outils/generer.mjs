@@ -8,7 +8,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import { dirname, join, relative, resolve, isAbsolute } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { lireCoquille, ajouterLienBlog, elargirMenuCompact } from './coquille.mjs';
-import { lireArticles, DOSSIER_IMAGES } from './articles.mjs';
+import { lireArticles, trier, DOSSIER_IMAGES } from './articles.mjs';
 import { SITE, pageArticle, pageListe, page404 } from './gabarits.mjs';
 
 // Liste fermée : un fichier absent d'ici n'est jamais publié (docs, deliverables, discovery, README…).
@@ -42,7 +42,7 @@ const empreinte = (t) => createHash('sha256').update(t).digest('hex').slice(0, 1
 
 // 1. Lecture et contrôles. Rien n'est écrit tant qu'une erreur subsiste.
 const tous = await lireArticles(opt.contenu, dossierImages);
-const articles = tous.filter((a) => a.en_ligne === true && (opt.demo || !a.demonstration)).sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.slug.localeCompare(b.slug));
+const articles = tous.filter((a) => a.en_ligne === true && (opt.demo || !a.demonstration)).sort(trier);
 const cibles = new Set(['/', '/blog', ...PAGES.filter((p) => p !== 'index').map((p) => `/${p}`), ...articles.map((a) => `/blog/${a.slug}`)]);
 for (const a of articles) for (const lien of a.liens ?? []) {
   const chemin = lien.split(/[?#]/)[0];

@@ -169,7 +169,7 @@ test('l’administration propose exactement les champs connus du générateur et
   const { load } = await import('js-yaml');
   const config = load(readFileSync(join(racine, 'admin/config.yml'), 'utf8'));
   const champs = config.collections[0].fields.map((f) => f.name).filter((n) => n !== 'body').sort();
-  assert.deepEqual(champs, ['auteur', 'date', 'description', 'en_ligne', 'image', 'image_alt', 'mise_a_jour', 'titre', 'titre_seo']);
+  assert.deepEqual(champs, ['auteur', 'date', 'description', 'en_ligne', 'image', 'image_alt', 'mise_a_jour', 'position', 'titre', 'titre_seo']);
   assert.equal(config.collections[0].folder, 'content/blog');
   assert.equal(config.publish_mode.type, 'editorial_workflow');
   assert.equal(config.publish_mode.direct_publish, false);
@@ -184,6 +184,14 @@ test('le site d’essai est invisible des moteurs et n’écrit jamais dans main
   assert.doesNotMatch(vrai.lire('.htaccess'), /noindex/);
   assert.match(vrai.lire('admin/config.yml'), /^  branch: main$/m);
   essai.nettoyer(); vrai.nettoyer();
+});
+
+test('les articles numérotés viennent d’abord, les autres suivent du plus récent au plus ancien', () => {
+  const g = generer({ 'c.md': fiche('T', { date: '2026-01-03' }), 'b.md': fiche('T', { date: '2026-01-01', position: 2 }), 'd.md': fiche('T', { date: '2026-01-04' }), 'a.md': fiche('T', { date: '2026-01-02', position: 1 }) });
+  assert.equal(g.status, 0, g.stderr);
+  assert.deepEqual([...g.lire('blog.html').matchAll(/blog-item__titre"><a href="\/blog\/(\w)"/g)].map((m) => m[1]), ['a', 'b', 'd', 'c']);
+  assert.match(analyser('a.md', fiche('T', { position: 0 })).erreurs.join(), /nombre entier/);
+  g.nettoyer();
 });
 
 test('un auteur qui a une page sur le site y renvoie', () => {

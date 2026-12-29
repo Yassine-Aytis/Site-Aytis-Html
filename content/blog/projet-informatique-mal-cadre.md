@@ -4,6 +4,7 @@ titre_seo: "Projet informatique validé, mais est-il vraiment compris ?"
 description: "Un cahier des charges validé ne prouve pas que tout le monde a compris le même projet. La méthode, un cas d’usage et les questions à poser en réunion."
 date: 2026-12-28
 auteur: "Yassine Bourri"
+position: 1
 en_ligne: true
 ---
 

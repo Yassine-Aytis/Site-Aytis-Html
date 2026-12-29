@@ -68,11 +68,14 @@ ${brut(coquille.bandeau)}
 `.toString();
 }
 
-const heros = ({ fil, surtitre, titre, chapo, pied }) => html`<section class="blog-hero" aria-labelledby="titre-page">
+// « est-il » ne doit pas être coupé en fin de ligne : le mot composé reste d'un seul tenant à l'affichage.
+const solidaire = (texte) => texte.split(/([\p{L}]+-(?:t-)?(?:il|elle|on|ils|elles|vous|nous|je|tu|ce)(?![\p{L}]))/u).map((m, i) => (i % 2 ? html`<span class="insecable">${m}</span>` : html`${m}`));
+
+const heros = ({ fil, surtitre, titre, chapo, pied, liste }) => html`<section class="blog-hero${liste ? ' blog-hero--liste' : ''}" aria-labelledby="titre-page">
   <div class="blog-hero__inner">
     ${fil}
     ${surtitre && html`<span class="blog-hero__overline">${surtitre}</span>`}
-    <h1 class="blog-hero__title" id="titre-page">${titre}</h1>
+    <h1 class="blog-hero__title" id="titre-page">${typeof titre === 'string' ? solidaire(titre) : titre}</h1>
     <p class="blog-hero__sub">${chapo}</p>
     ${pied}
   </div>
@@ -90,6 +93,7 @@ export function pageListe({ articles, ...ctx }) {
     donnees: articles.length ? [{ '@context': 'https://schema.org', '@type': 'Blog', name: 'Blog AYTIS', url: `${SITE}/blog`, inLanguage: 'fr-FR', publisher: EDITEUR }] : [],
     contenu: html`${heros({
       surtitre: 'Blog',
+      liste: true,
       titre: html`Comprendre, structurer,<br><em>concevoir.</em>`,
       chapo: 'Articles sur l’AMOA, l’IA et la conduite des projets informatiques.',
     })}
@@ -99,7 +103,7 @@ ${articles.length ? html`  <ul class="blog-liste__items">
 ${articles.map((a) => html`    <li class="blog-item" data-r>
       <time class="blog-item__date" datetime="${a.date}">${dateLisible(a.date)}</time>
       <div>
-        <h3 class="blog-item__titre"><a href="/blog/${a.slug}">${a.titre}</a></h3>
+        <h3 class="blog-item__titre"><a href="/blog/${a.slug}">${solidaire(a.titre)}</a></h3>
         <p class="blog-item__texte">${a.description}</p>
       </div>
       <span class="blog-item__fleche" aria-hidden="true">→</span>
@@ -159,19 +163,19 @@ ${heros({
       chapo: a.description,
       pied: html`<p class="blog-hero__meta">Publié le <time datetime="${a.date}">${dateLisible(a.date)}</time>${modifie && html` · Mis à jour le <time datetime="${a.mise_a_jour}">${dateLisible(a.mise_a_jour)}</time>`}${a.auteur && html` · Par ${PAGES_AUTEURS[a.auteur] ? html`<a href="${PAGES_AUTEURS[a.auteur]}">${a.auteur}</a>` : a.auteur}`}</p>`,
     })}
+<div class="blog-article${parties.length >= 3 ? ' blog-article--sommaire' : ''}">
 ${parties.length >= 3 && html`<nav class="blog-sommaire" aria-labelledby="titre-sommaire">
-  <div class="blog-sommaire__inner">
     <p class="blog-sommaire__titre" id="titre-sommaire">Dans cet article</p>
     <ol class="blog-sommaire__liste">
 ${parties.map((s) => html`      <li><a href="#${s.id}">${s.texte}</a></li>
 `)}    </ol>
-  </div>
 </nav>
 `}
 <div class="blog-corps">
 ${a.image && html`<figure class="blog-corps__visuel"><img src="${a.image}" alt="${a.image_alt || ''}"${a.dimensions && html` width="${a.dimensions.l}" height="${a.dimensions.h}"`}></figure>
 `}${brut(a.corps)}
 <p class="blog-retour"><a href="/blog"><span aria-hidden="true">←</span> Tous les articles</a></p>
+</div>
 </div>
 </article>
 <section class="cta-final" aria-label="Contact AYTIS">
