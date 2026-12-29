@@ -3,7 +3,7 @@ titre: Test
 description: Cet article sert uniquement à vérifier la publication depuis l'outil de rédaction
 date: 2026-12-29
 mise_a_jour: ''
-en_ligne: true
+en_ligne: false
 position: null
 image: ''
 image_alt: ''
