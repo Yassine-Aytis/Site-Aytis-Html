@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="blog">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent IA : que lui confier après une démonstration réussie ?</title>
+  <meta name="description" content="Avant de confier un processus à un agent IA, fixez son rôle, ses limites et le moment où il s’arrête. La méthode, avec un cas d’usage sur les factures.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/blog/agent-ia-poc-processus-metier-fiable">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Agent IA : que lui confier après une démonstration réussie ?">
+  <meta property="og:description" content="Avant de confier un processus à un agent IA, fixez son rôle, ses limites et le moment où il s’arrête. La méthode, avec un cas d’usage sur les factures.">
+  <meta property="og:url" content="https://www.aytis.fr/blog/agent-ia-poc-processus-metier-fiable">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agent IA : que lui confier après une démonstration réussie ?">
+  <meta name="twitter:description" content="Avant de confier un processus à un agent IA, fixez son rôle, ses limites et le moment où il s’arrête. La méthode, avec un cas d’usage sur les factures.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta property="article:published_time" content="2026-12-28">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/blog/blog.css?v=4d2f6afeb7">
+  <noscript><style>[data-r]{opacity:1;filter:none;transform:none}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "L’agent IA a réussi sa démonstration. Que peut-on vraiment lui confier ?",
+  "description": "Avant de confier un processus à un agent IA, fixez son rôle, ses limites et le moment où il s’arrête. La méthode, avec un cas d’usage sur les factures.",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "inLanguage": "fr-FR",
+  "url": "https://www.aytis.fr/blog/agent-ia-poc-processus-metier-fiable",
+  "mainEntityOfPage": "https://www.aytis.fr/blog/agent-ia-poc-processus-metier-fiable",
+  "image": "https://www.aytis.fr/assets/og-image.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Yassine Bourri",
+    "url": "https://www.aytis.fr/fondateur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AYTIS",
+    "url": "https://www.aytis.fr/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aytis.fr/assets/apple-touch-icon.png"
+    }
+  }
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.aytis.fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.aytis.fr/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "L’agent IA a réussi sa démonstration. Que peut-on vraiment lui confier ?",
+      "item": "https://www.aytis.fr/blog/agent-ia-poc-processus-metier-fiable"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+<header class="nav">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="/approche"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="/expertises"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="/cas-clients" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="/fondateur"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="/blog" class="nav__link current" data-label="Lire">Blog</a>
+      <a href="/contact"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="/contact#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="/approche"    class="nav__mobile-link">Approche</a>
+    <a href="/expertises"  class="nav__mobile-link">Expertises</a>
+    <a href="/cas-clients" class="nav__mobile-link">Cas clients</a>
+    <a href="/fondateur"   class="nav__mobile-link">Fondateur</a>
+    <a href="/blog" class="nav__mobile-link">Blog</a>
+    <a href="/contact"     class="nav__mobile-link">Contact</a>
+    <a href="/contact#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+<main id="main-content" tabindex="-1">
+
+<article>
+<section class="blog-hero" aria-labelledby="titre-page">
+  <div class="blog-hero__inner">
+    <nav class="blog-fil" aria-label="Fil d’Ariane"><ol>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li aria-current="page">L’agent IA a réussi sa démonstration. Que peut-on vraiment lui confier ?</li>
+    </ol></nav>
+    
+    <h1 class="blog-hero__title" id="titre-page">L’agent IA a réussi sa démonstration. Que <span class="insecable">peut-on</span> vraiment lui confier ?</h1>
+    <p class="blog-hero__sub">Avant de confier un processus à un agent IA, fixez son rôle, ses limites et le moment où il s’arrête. La méthode, avec un cas d’usage sur les factures.</p>
+    <p class="blog-hero__meta">Publié le <time datetime="2026-12-28">28 décembre 2026</time> · Par <a href="/fondateur">Yassine Bourri</a></p>
+  </div>
+</section>
+<div class="blog-article blog-article--sommaire">
+<nav class="blog-sommaire" aria-labelledby="titre-sommaire">
+    <p class="blog-sommaire__titre" id="titre-sommaire">Dans cet article</p>
+    <ol class="blog-sommaire__liste">
+      <li><a href="#une-demonstration-ne-suffit-pas">Une démonstration ne suffit pas</a></li>
+      <li><a href="#l-amoa-encore-plus-essentielle">L’AMOA, encore plus essentielle</a></li>
+      <li><a href="#commencer-par-le-besoin">Commencer par le besoin</a></li>
+      <li><a href="#fixer-ce-que-l-agent-peut-faire">Fixer ce que l’agent peut faire</a></li>
+      <li><a href="#donner-les-moyens-de-controler">Donner les moyens de contrôler</a></li>
+      <li><a href="#cas-d-usage-controler-les-factures">Cas d’usage : contrôler les factures</a></li>
+      <li><a href="#ce-qu-il-faut-retenir">Ce qu’il faut retenir</a></li>
+    </ol>
+</nav>
+
+<div class="blog-corps">
+<p>En démonstration, un agent IA impressionne facilement. Il lit des documents, consulte un logiciel, prépare une réponse et semble prêt à travailler dès le lendemain. Mais avant de l’utiliser tous les jours, il faut répondre à plusieurs questions. Que peut-il faire seul ? Que se passe-t-il s’il se trompe ? Qui est responsable du résultat ?</p>
+<p>Un agent IA est un programme qui s’appuie sur l’intelligence artificielle pour <a href="https://www.conseil-ia-numerique.fr/files/uploads/2026/IA%20agentique%20CIANum_all.pdf">choisir des actions et les enchaîner</a>, avec ou sans validation humaine. Un assistant répond à une question. Un agent, lui, peut agir directement dans vos logiciels. Son rôle doit donc être défini avec autant de soin que celui d’un nouveau collaborateur.</p>
+<p>Voici les décisions à prendre avant de lui confier une partie de votre activité, puis un cas d’usage pour les illustrer.</p>
+<h2 id="une-demonstration-ne-suffit-pas">Une démonstration ne suffit pas</h2>
+<p>Une démonstration, souvent appelée POC, prouve que l’agent peut réussir une tâche dans des conditions favorables. Au quotidien, il recevra aussi des documents incomplets, des demandes mal formulées et des informations contradictoires.</p>
+<p>Il peut même <a href="https://www.cyber.gc.ca/fr/orientation/adoption-prudente-lia-agentive">agir différemment face à deux demandes identiques</a>, comme le rappellent les agences de cybersécurité de cinq pays, dont le Canada, les États-Unis et le Royaume-Uni. Une <a href="https://arxiv.org/abs/2602.16666">étude de l’université de Princeton</a>, menée sur quinze modèles d’IA, montre d’ailleurs que leur fiabilité progresse moins vite que leurs capacités.</p>
+<p>Avant de confier un vrai travail à un agent, il faut donc vérifier qu’il réussit régulièrement et qu’il réagit bien lorsque la situation sort de l’ordinaire.</p>
+<h2 id="l-amoa-encore-plus-essentielle">L’AMOA, encore plus essentielle</h2>
+<p>Dans un projet classique, le logiciel applique les règles prévues. Avec un agent IA, une partie des choix se fait pendant l’utilisation. Un oubli dans le besoin peut donc devenir une action bien réelle : un message envoyé, une donnée modifiée, une commande passée.</p>
+<p>C’est pourquoi le rôle de l’AMOA (assistance à maîtrise d’ouvrage), qui fait le lien entre les métiers et les équipes informatiques, grandit sur trois points décisifs :</p>
+<ul>
+<li><strong>Le périmètre.</strong> Elle précise avec le métier ce que l’agent prend en charge et ce qui reste en dehors.</li>
+<li><strong>Les responsabilités.</strong> Elle s’assure que l’on sait qui valide, qui surveille et qui répond en cas d’erreur.</li>
+<li><strong>Les risques.</strong> Elle cherche avec les équipes ce qui peut mal se passer, puis traduit chaque risque en règle, en limite ou en cas de test.</li>
+</ul>
+<p>Elle ne travaille pas seule. Le métier apporte sa connaissance du terrain, le responsable produit fixe les priorités, la sécurité informatique évalue les menaces et les développeurs mettent en place les protections. L’AMOA relie ces expertises et veille à ce qu’aucune question importante ne reste sans réponse.</p>
+<h2 id="commencer-par-le-besoin">Commencer par le besoin</h2>
+<p>« Mettre en place un agent IA » n’est pas un objectif. Il faut d’abord savoir quel problème on veut résoudre, pour qui, et comment on mesurera l’amélioration.</p>
+<p>Pour y répondre, l’AMOA observe le <a href="/approche#etape-structurer">processus actuel</a>, échange avec les personnes qui le réalisent et comprend ce qui leur fait perdre du temps. Elle vérifie ensuite qu’un agent est bien la bonne réponse :</p>
+<ul>
+<li><strong>Une règle automatique suffit</strong> lorsque les conditions sont connues et que le résultat doit toujours être le même.</li>
+<li><strong>Un assistant IA convient</strong> lorsqu’une personne pose une question, lit la réponse et décide elle-même de la suite.</li>
+<li><strong>Un agent IA devient utile</strong> lorsqu’il faut lire des informations variées, consulter plusieurs logiciels et choisir l’étape suivante selon la situation.</li>
+</ul>
+<p>La solution la plus simple est souvent la meilleure, car elle est plus facile à comprendre et à contrôler.</p>
+<h2 id="fixer-ce-que-l-agent-peut-faire">Fixer ce que l’agent peut faire</h2>
+<p>L’ANSSI, l’agence française de cybersécurité, recommande de <a href="https://messervices.cyber.gouv.fr/documents-guides/anssi_essentiels_ia-agentique_v1.0.pdf">classer les actions de l’agent en trois catégories</a> : celles qu’il réalise seul, celles qui demandent l’accord d’une personne et celles qui lui sont interdites.</p>
+<p>Pour les répartir, deux questions suffisent. Quelles seraient les conséquences d’une erreur ? Peut-on facilement revenir en arrière ? Lire une commande présente peu de risques. Effectuer un paiement est beaucoup plus difficile à corriger.</p>
+<p>Il faut aussi prévoir le moment où l’agent doit s’arrêter. Lorsqu’une information manque ou paraît incohérente, il doit le signaler et passer la main à une personne, plutôt que de donner une réponse qui semble juste.</p>
+<p>L’AMOA décrit ces règles dans les <a href="/expertises#exp-3">User Stories</a>, avec les contrôles et les critères d’acceptation. L’équipe technique les applique ensuite dans les logiciels, en limitant réellement les accès de l’agent. Lui écrire « ne modifie jamais ce montant » ne suffit pas : il faut que le logiciel l’en empêche.</p>
+<h2 id="donner-les-moyens-de-controler">Donner les moyens de contrôler</h2>
+<p>Un agent bien préparé fait gagner du temps et améliore la qualité du travail, car il réunit les informations et signale les écarts. Les décisions importantes restent confiées à une personne, qui connaît le contexte et sait en mesurer les conséquences.</p>
+<p>Encore faut-il qu’elle puisse vraiment contrôler. Elle doit voir les documents utilisés, comprendre ce que l’agent propose et avoir le temps de le vérifier. Elle doit surtout pouvoir refuser. À propos des décisions automatisées qui touchent des personnes, la CNIL et le Conseil de l’IA et du numérique rappellent qu’<a href="https://www.cnil.fr/sites/default/files/2026-07/ia-cianum-cnil.pdf">une validation de pure forme ne suffit pas</a>.</p>
+<p>L’arrivée d’un agent change également les habitudes de travail. L’AMOA et les managers prennent donc le temps d’expliquer son rôle, d’écouter les inquiétudes et d’adapter l’organisation avec les équipes.</p>
+<p>Enfin, un responsable doit être désigné. Il suit les résultats, décide d’élargir ou de réduire le rôle de l’agent et peut l’arrêter à tout moment. L’historique des actions est conservé, afin de comprendre après coup ce que l’agent a fait et qui a validé.</p>
+<h2 id="cas-d-usage-controler-les-factures">Cas d’usage : contrôler les factures</h2>
+<p><em>Cet exemple est fictif.</em></p>
+<p><strong>Le besoin.</strong> Une entreprise reçoit chaque mois plusieurs centaines de factures de ses fournisseurs, dans des formats différents. Avant de les payer, l’équipe comptable compare chaque facture à la commande et à la livraison. En cas d’écart, elle cherche l’explication dans les échanges avec le fournisseur. Ce travail est long et retarde certains paiements.</p>
+<p><strong>Le travail de l’AMOA.</strong> Avant de construire l’agent, le consultant AMOA réunit la comptabilité, les achats et la sécurité informatique. Il leur pose une question simple : « Quelle erreur aurait les conséquences les plus graves ? » La réponse est immédiate : payer un fraudeur. La règle la plus importante du projet est née : tout changement de coordonnées bancaires bloque le dossier.</p>
+<p><strong>Le rôle de l’agent.</strong> L’agent réunit les documents, les compare et prépare le dossier. Si tout correspond, il le transmet à la comptable pour validation. S’il trouve un écart, il le signale et propose une explication. Il ne peut ni payer une facture, ni modifier les coordonnées bancaires d’un fournisseur.</p>
+<p><strong>Les tests.</strong> Avant la mise en service, l’équipe comptable prépare des factures correctes, incomplètes, reçues en double ou volontairement modifiées. Chaque cas est essayé plusieurs fois, pour s’assurer que l’agent réagit toujours comme prévu.</p>
+<p><strong>Le moment où il s’arrête.</strong> Quelques semaines plus tard, une facture arrive. Le montant est exact et la commande existe, mais les coordonnées bancaires ont changé. L’agent applique la règle : il bloque le dossier et alerte la comptable.</p>
+<p><strong>La décision humaine.</strong> La comptable appelle le fournisseur au numéro qu’elle connaît déjà, et non à celui inscrit sur la facture. Son interlocuteur est formel : il n’a pas changé de banque. Il s’agissait d’une tentative de fraude, et le paiement n’est pas effectué.</p>
+<p>L’agent a repéré l’anomalie et la comptable a pris la bonne décision. Mais l’agent ne s’est arrêté que parce que cette règle avait été posée dès le départ, avec l’AMOA et le métier.</p>
+<h2 id="ce-qu-il-faut-retenir">Ce qu’il faut retenir</h2>
+<p>Une démonstration montre ce qu’un agent sait faire. Pour l’utiliser au quotidien, il faut aussi décider de ce qu’il a le droit de faire, du moment où il s’arrête et de la personne qui répond du résultat.</p>
+<p>Avant de le mettre en service, vérifiez ces cinq points :</p>
+<ul>
+<li>le problème à résoudre est clair et l’amélioration attendue est mesurable ;</li>
+<li>les actions permises, soumises à un accord ou interdites sont écrites ;</li>
+<li>les cas difficiles ont été testés plusieurs fois ;</li>
+<li>la personne qui contrôle a le temps et le droit de refuser ;</li>
+<li>un responsable suit l’agent et peut l’arrêter.</li>
+</ul>
+<p>Pensez également au cadre juridique. Le RGPD s’applique dès que l’agent traite des données personnelles, et le règlement européen sur l’IA peut ajouter des obligations selon l’usage. Faites vérifier votre projet par un juriste.</p>
+<p>La construction de l’agent revient à votre équipe technique ou à votre intégrateur. AYTIS sait mener la partie AMOA de ces projets : cadrer le besoin, définir le rôle et les limites de l’agent, rédiger les User Stories et organiser les tests avec le métier. Si une démonstration vous a convaincu, <a href="/contact">parlons de la suite</a>.</p>
+<h2 id="sources">Sources</h2>
+<p>Sources consultées le 28 décembre 2026.</p>
+<ol>
+<li>Conseil de l’IA et du numérique, <em>Les intelligences artificielles à l’heure de la vague agentique</em>, février 2026. <a href="https://www.conseil-ia-numerique.fr/files/uploads/2026/IA%20agentique%20CIANum_all.pdf">Note</a></li>
+<li>Centre canadien pour la cybersécurité et agences partenaires, <em>Adoption prudente de l’IA agentive</em>, 2026. <a href="https://www.cyber.gc.ca/fr/orientation/adoption-prudente-lia-agentive">Guide</a></li>
+<li>S. Rabanser et al., <em>Towards a Science of AI Agent Reliability</em>, version du 2 juin 2026. <a href="https://arxiv.org/abs/2602.16666">Article</a></li>
+<li>ANSSI, <em>Les Essentiels : Sécuriser un système IA agentique</em>, octobre 2026. <a href="https://messervices.cyber.gouv.fr/documents-guides/anssi_essentiels_ia-agentique_v1.0.pdf">Guide</a></li>
+<li>CNIL et Conseil de l’IA et du numérique, <em>IA agentique et protection des données personnelles</em>, juillet 2026. <a href="https://www.cnil.fr/sites/default/files/2026-07/ia-cianum-cnil.pdf">Note</a></li>
+</ol>
+<p class="blog-retour"><a href="/blog"><span aria-hidden="true">←</span> Tous les articles</a></p>
+</div>
+</div>
+</article>
+<section class="cta-final" aria-label="Contact AYTIS">
+  <div class="cta-final__inner">
+    <h2 class="cta-final__title">Votre projet a ses propres complexités.<br>Parlons-en.</h2>
+    <p class="cta-final__sub">Prenons le temps de comprendre votre contexte avant d’envisager quoi que ce soit.</p>
+    <div class="cta-final__actions">
+      <a href="/contact" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="/approche" class="btn btn--s">Découvrir notre approche</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Cabinet de conseil et d'AMOA : comprendre, structurer et concevoir des projets informatiques réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="/approche" class="footer__link">Approche</a>
+        <a href="/expertises" class="footer__link">Expertises</a>
+        <a href="/cas-clients" class="footer__link">Cas clients</a>
+        <a href="/fondateur" class="footer__link">Fondateur</a>
+        <a href="/blog" class="footer__link">Blog</a>
+        <a href="/contact" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Île-de-France · sur site ou à distance</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="/mentions-legales" class="footer__link">Mentions légales</a>
+        <a href="/politique-confidentialite" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Votre navigateur retient les pages visitées, jusqu'à la fermeture de l'onglet, 
+        et votre clic sur « Compris ». Aucun consentement n'est requis pour cet usage.
+        <a href="/politique-confidentialite#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+<script src="/assets/blog/blog.js?v=ed02aff43b"></script>
+</body>
+</html>

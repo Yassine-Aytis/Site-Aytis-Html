@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="blog">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avec l’IA, essayez votre logiciel avant de le développer</title>
+  <meta name="description" content="Un prototype interactif permet de voir et d’essayer un logiciel avant de le développer. Ce que l’IA change dans l’AMOA, avec un cas d’usage concret.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/blog/ia-amoa-besoin-user-stories-recette">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Avec l’IA, essayez votre logiciel avant de le développer">
+  <meta property="og:description" content="Un prototype interactif permet de voir et d’essayer un logiciel avant de le développer. Ce que l’IA change dans l’AMOA, avec un cas d’usage concret.">
+  <meta property="og:url" content="https://www.aytis.fr/blog/ia-amoa-besoin-user-stories-recette">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Avec l’IA, essayez votre logiciel avant de le développer">
+  <meta name="twitter:description" content="Un prototype interactif permet de voir et d’essayer un logiciel avant de le développer. Ce que l’IA change dans l’AMOA, avec un cas d’usage concret.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta property="article:published_time" content="2026-12-28">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/blog/blog.css?v=4d2f6afeb7">
+  <noscript><style>[data-r]{opacity:1;filter:none;transform:none}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Et si vous pouviez essayer votre futur logiciel avant de le développer ?",
+  "description": "Un prototype interactif permet de voir et d’essayer un logiciel avant de le développer. Ce que l’IA change dans l’AMOA, avec un cas d’usage concret.",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "inLanguage": "fr-FR",
+  "url": "https://www.aytis.fr/blog/ia-amoa-besoin-user-stories-recette",
+  "mainEntityOfPage": "https://www.aytis.fr/blog/ia-amoa-besoin-user-stories-recette",
+  "image": "https://www.aytis.fr/assets/og-image.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Yassine Bourri",
+    "url": "https://www.aytis.fr/fondateur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AYTIS",
+    "url": "https://www.aytis.fr/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aytis.fr/assets/apple-touch-icon.png"
+    }
+  }
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.aytis.fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.aytis.fr/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Et si vous pouviez essayer votre futur logiciel avant de le développer ?",
+      "item": "https://www.aytis.fr/blog/ia-amoa-besoin-user-stories-recette"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+<header class="nav">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="/approche"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="/expertises"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="/cas-clients" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="/fondateur"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="/blog" class="nav__link current" data-label="Lire">Blog</a>
+      <a href="/contact"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="/contact#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="/approche"    class="nav__mobile-link">Approche</a>
+    <a href="/expertises"  class="nav__mobile-link">Expertises</a>
+    <a href="/cas-clients" class="nav__mobile-link">Cas clients</a>
+    <a href="/fondateur"   class="nav__mobile-link">Fondateur</a>
+    <a href="/blog" class="nav__mobile-link">Blog</a>
+    <a href="/contact"     class="nav__mobile-link">Contact</a>
+    <a href="/contact#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+<main id="main-content" tabindex="-1">
+
+<article>
+<section class="blog-hero" aria-labelledby="titre-page">
+  <div class="blog-hero__inner">
+    <nav class="blog-fil" aria-label="Fil d’Ariane"><ol>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li aria-current="page">Et si vous pouviez essayer votre futur logiciel avant de le développer ?</li>
+    </ol></nav>
+    
+    <h1 class="blog-hero__title" id="titre-page">Et si vous pouviez essayer votre futur logiciel avant de le développer ?</h1>
+    <p class="blog-hero__sub">Un prototype interactif permet de voir et d’essayer un logiciel avant de le développer. Ce que l’IA change dans l’AMOA, avec un cas d’usage concret.</p>
+    <p class="blog-hero__meta">Publié le <time datetime="2026-12-28">28 décembre 2026</time> · Par <a href="/fondateur">Yassine Bourri</a></p>
+  </div>
+</section>
+<div class="blog-article blog-article--sommaire">
+<nav class="blog-sommaire" aria-labelledby="titre-sommaire">
+    <p class="blog-sommaire__titre" id="titre-sommaire">Dans cet article</p>
+    <ol class="blog-sommaire__liste">
+      <li><a href="#relire-un-document-ne-suffit-pas">Relire un document ne suffit pas</a></li>
+      <li><a href="#voir-l-ecran-et-s-en-servir">Voir l’écran et s’en servir</a></li>
+      <li><a href="#ce-que-l-ia-change-dans-l-amoa">Ce que l’IA change dans l’AMOA</a></li>
+      <li><a href="#le-role-de-chacun">Le rôle de chacun</a></li>
+      <li><a href="#cas-d-usage-declarer-un-sinistre">Cas d’usage : déclarer un sinistre</a></li>
+      <li><a href="#ce-qu-il-faut-retenir">Ce qu’il faut retenir</a></li>
+    </ol>
+</nav>
+
+<div class="blog-corps">
+<p>Dans beaucoup de projets, les utilisateurs découvrent leur logiciel au moment de la recette, c’est-à-dire pendant les tests qui précèdent la mise en service. Ils ont pourtant relu et validé les spécifications plusieurs mois auparavant. Si un écran ne correspond pas à leur travail, il faut alors revenir sur un développement déjà terminé.</p>
+<p>L’intelligence artificielle permet de procéder autrement. Avec son aide, l’AMOA (assistance à maîtrise d’ouvrage), qui fait le lien entre les métiers et les équipes informatiques, peut produire un prototype que les utilisateurs voient et manipulent avant le début des développements.</p>
+<p>Voici ce que cette démarche apporte, le rôle que chacun y joue et un cas d’usage pour la comprendre.</p>
+<h2 id="relire-un-document-ne-suffit-pas">Relire un document ne suffit pas</h2>
+<p>Les spécifications restent indispensables : elles fixent les décisions et servent de référence à toute l’équipe. Elles demandent cependant un effort d’imagination. À partir d’un même texte, chacun se représente un écran différent, et personne ne s’en aperçoit avant de voir le résultat.</p>
+<p>La maquette améliore déjà les choses, puisqu’elle montre l’organisation de l’écran. Mais elle reste une image figée. On y voit un bouton sans savoir ce qui se passe quand on appuie dessus, ou un champ à remplir sans connaître le message affiché en cas d’erreur. C’est pourtant souvent dans ces détails que se cachent les règles oubliées.</p>
+<h2 id="voir-l-ecran-et-s-en-servir">Voir l’écran et s’en servir</h2>
+<p>C’est le premier intérêt du prototype : il permet de visualiser l’écran tel qu’il fonctionnera, et non une simple maquette. L’utilisateur saisit des informations, choisit une option, passe à l’étape suivante et voit l’écran réagir. Il n’a plus besoin d’imaginer le futur logiciel, car il peut déjà s’en servir.</p>
+<p>Trois autres bénéfices en découlent :</p>
+<ul>
+<li><strong>Des retours plus précis.</strong> L’utilisateur ne se contente plus de dire que l’écran lui convient. Il explique ce qui lui manque, ce qui le ralentit ou ce qu’il ne comprend pas.</li>
+<li><strong>Des règles vérifiées en situation.</strong> Les contrôles, les messages et les cas particuliers sont essayés avec des exemples proches du travail quotidien.</li>
+<li><strong>Une compréhension commune.</strong> Le métier, l’AMOA et les développeurs regardent le même écran et parlent enfin de la même chose.</li>
+</ul>
+<p>Le prototype ne remplace pas pour autant les spécifications. La <a href="/expertises#exp-3">User Story</a> décrit le besoin, les règles, les contrôles et les critères d’acceptation. Le prototype les rend visibles et permet de les vérifier.</p>
+<h2 id="ce-que-l-ia-change-dans-l-amoa">Ce que l’IA change dans l’AMOA</h2>
+<p>Créer un prototype interactif demandait beaucoup de temps et des compétences en développement. On le réservait donc souvent à quelques écrans. Aujourd’hui, à partir de User Stories bien rédigées, l’IA peut en produire une première version bien plus rapidement.</p>
+<p>Son apport ne s’arrête pas là. Dans notre pratique, nous l’utilisons tout au long de la <a href="/approche#etape-concevoir">conception</a> : pour synthétiser les ateliers, préparer les User Stories, repérer les cas oubliés ou présenter les fonctionnalités sur une carte interactive, qui aide à choisir la première version du logiciel. À chaque étape, elle fait gagner du temps et améliore la qualité des livrables.</p>
+<p>Ces résultats dépendent toutefois de ce qu’on lui confie. Lorsqu’une information manque, l’IA peut inventer une règle qui semble logique, mais que personne n’a décidée. Il faut donc lui fournir des informations fiables et relire attentivement ce qu’elle produit.</p>
+<p>Une <a href="https://arxiv.org/abs/2606.24060">petite expérience publiée en 2026</a> va dans ce sens. Les documents les mieux notés partaient d’une discussion entre plusieurs personnes, que l’IA mettait ensuite en forme. L’étude ne portait que sur six participants, mais elle rappelle l’essentiel : un bon résultat commence par un bon échange.</p>
+<h2 id="le-role-de-chacun">Le rôle de chacun</h2>
+<p>L’IA prépare et propose, mais ce sont les personnes qui donnent au prototype sa valeur. Selon l’organisation, une même personne peut tenir plusieurs rôles.</p>
+<ul>
+<li><strong>Le métier</strong> connaît la réalité du travail. Il essaie les écrans avec ses propres situations et confirme les règles.</li>
+<li><strong>Le Product Owner, ou responsable produit,</strong> fixe les priorités et décide de ce qui entre dans la première version.</li>
+<li><strong>L’AMOA</strong> écoute, pose les bonnes questions et aide les participants à se mettre d’accord. Elle contrôle aussi ce que l’IA produit et tient les spécifications à jour.</li>
+<li><strong>L’équipe de développement</strong> vérifie le code, et surtout le respect du dossier d’architecture technique (DAT), qui fixe les choix techniques du projet.</li>
+</ul>
+<p>L’ordre est important. Le métier valide d’abord le fonctionnement avec l’AMOA. Les développeurs contrôlent ensuite le code, puis reprennent le prototype avec ses composants et ses comportements.</p>
+<p>Cette reprise demande de la rigueur. Un guide du gouvernement britannique déconseille de <a href="https://www.gov.uk/service-manual/design/making-prototypes">copier simplement le code d’un prototype</a> dans le logiciel final. Les agences française et allemande de cybersécurité rappellent, elles aussi, que <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/ANSSI_BSI_AI_Coding_Assistants.pdf?__blob=publicationFile&amp;v=7">l’IA ne remplace pas des développeurs expérimentés</a>.</p>
+<p>Nous recommandons donc de respecter le DAT dès la création du prototype, de n’y utiliser que des données fictives et de contrôler la sécurité du code avant de le reprendre.</p>
+<h2 id="cas-d-usage-declarer-un-sinistre">Cas d’usage : déclarer un sinistre</h2>
+<p><em>Cet exemple est fictif.</em></p>
+<p><strong>Le besoin.</strong> Un assureur souhaite que ses clients puissent déclarer un dégât des eaux depuis leur téléphone. Il veut simplifier leur démarche et recevoir des dossiers complets.</p>
+<p><strong>La règle prévue.</strong> L’équipe décide de rendre obligatoires les photos des dégâts et le devis de réparation. À la relecture, cette règle paraît logique et tout le monde l’approuve.</p>
+<p><strong>Ce que le prototype révèle.</strong> Pendant un atelier, une gestionnaire de sinistres se met à la place d’un client qui vient de découvrir une fuite. Elle décrit les dégâts et ajoute ses photos. L’écran lui demande ensuite un devis et l’empêche de continuer. Elle réagit aussitôt : quelques heures après une fuite, le client n’a pas encore vu d’artisan. Il ne pourrait donc pas déclarer son sinistre.</p>
+<p><strong>La décision.</strong> Les participants choisissent de rendre le devis facultatif au moment de la déclaration. Le client pourra l’ajouter plus tard et recevra un rappel. Le prototype est modifié pendant l’atelier, puis la gestionnaire refait l’essai jusqu’au bout.</p>
+<p><strong>La mise à jour.</strong> L’IA dresse la liste de ce qui doit évoluer : la User Story, le message affiché au client, les tests et le rappel à prévoir. Elle propose aussi une nouvelle version de la User Story. Le consultant AMOA la contrôle, la valide et la reporte dans l’outil de suivi du projet.</p>
+<p>La règle a ainsi été corrigée avant le début des développements. L’IA a permis d’aller vite, mais c’est l’expérience de la gestionnaire qui a révélé le problème.</p>
+<h2 id="ce-qu-il-faut-retenir">Ce qu’il faut retenir</h2>
+<p>Un prototype interactif permet de voir l’écran, de l’utiliser et de corriger les règles pendant qu’il est encore facile de le faire. L’IA rend cette démarche accessible à davantage de projets. Sa réussite repose sur l’écoute du métier, l’expérience de l’AMOA et le contrôle des développeurs.</p>
+<p>Les effets se retrouvent dans l’équilibre du projet. À budget constant, nous constatons un périmètre plus large, une meilleure qualité avant le développement et des livrables produits plus vite.</p>
+<p>Pour commencer, choisissez un seul processus et deux ou trois écrans importants. Faites-les essayer par les personnes qui les utiliseront, puis notez chaque question à laquelle vos documents ne répondent pas. Vous saurez ce qu’il reste à clarifier avant de développer.</p>
+<p>Si le besoin lui-même reste flou, commencez par vérifier que votre projet est <a href="/blog/projet-informatique-mal-cadre">vraiment compris de tous</a>. Et si vous souhaitez essayer cette démarche sur l’un de vos projets, <a href="/contact">parlons-en</a>.</p>
+<h2 id="sources">Sources</h2>
+<p>Sources consultées le 28 décembre 2026.</p>
+<ol>
+<li>M. Salgado Neto et al., <em>Collaborative and AI-Supported Requirements Elicitation: An Empirical Study</em>, 23 juin 2026. <a href="https://arxiv.org/abs/2606.24060">Article</a></li>
+<li>GOV.UK, <em>Making prototypes</em>, 18 octobre 2016. <a href="https://www.gov.uk/service-manual/design/making-prototypes">Guide</a></li>
+<li>ANSSI et BSI, <em>AI Coding Assistants</em>, septembre 2024. <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/ANSSI_BSI_AI_Coding_Assistants.pdf?__blob=publicationFile&amp;v=7">Guide</a></li>
+</ol>
+<p class="blog-retour"><a href="/blog"><span aria-hidden="true">←</span> Tous les articles</a></p>
+</div>
+</div>
+</article>
+<section class="cta-final" aria-label="Contact AYTIS">
+  <div class="cta-final__inner">
+    <h2 class="cta-final__title">Votre projet a ses propres complexités.<br>Parlons-en.</h2>
+    <p class="cta-final__sub">Prenons le temps de comprendre votre contexte avant d’envisager quoi que ce soit.</p>
+    <div class="cta-final__actions">
+      <a href="/contact" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="/approche" class="btn btn--s">Découvrir notre approche</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Cabinet de conseil et d'AMOA : comprendre, structurer et concevoir des projets informatiques réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="/approche" class="footer__link">Approche</a>
+        <a href="/expertises" class="footer__link">Expertises</a>
+        <a href="/cas-clients" class="footer__link">Cas clients</a>
+        <a href="/fondateur" class="footer__link">Fondateur</a>
+        <a href="/blog" class="footer__link">Blog</a>
+        <a href="/contact" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Île-de-France · sur site ou à distance</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="/mentions-legales" class="footer__link">Mentions légales</a>
+        <a href="/politique-confidentialite" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Votre navigateur retient les pages visitées, jusqu'à la fermeture de l'onglet, 
+        et votre clic sur « Compris ». Aucun consentement n'est requis pour cet usage.
+        <a href="/politique-confidentialite#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+<script src="/assets/blog/blog.js?v=ed02aff43b"></script>
+</body>
+</html>
