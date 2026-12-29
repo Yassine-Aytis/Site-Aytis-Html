@@ -48,6 +48,22 @@ export function ajouterLienBlog(html, nomPage) {
   return html;
 }
 
+/**
+ * Le script de la page de référence s'arrête quand la page n'a aucun bloc animé, avant d'activer
+ * le menu mobile. Un article n'a pas de bloc animé : sans cette correction, son menu ne s'ouvre pas.
+ * Ajoute aussi la fermeture par la touche Échap, comme sur les pages principales.
+ */
+export function activerMenuMobile(js) {
+  const arret = /^[ \t]*if\(!els\.length\) return;\n/gm;
+  const fin = /(^[ \t]*)menu\.querySelectorAll\('a'\)\.forEach\(/gm;
+  for (const [nom, motif] of [['arrêt sans bloc animé', arret], ['liens du menu mobile', fin]]) {
+    const n = [...js.matchAll(motif)].length;
+    if (n !== 1) throw new Error(`${PAGE_REFERENCE} : script « ${nom} » trouvé ${n} fois, une seule attendue. Adaptez outils/coquille.mjs.`);
+  }
+  return js.replace(arret, '').replace(fin, (bloc, retrait) =>
+    `${retrait}document.addEventListener('keydown',function(e){ if(e.key==='Escape' && open){ burger.click(); burger.focus(); } });\n${bloc}`);
+}
+
 export async function lireCoquille(racineSite) {
   const page = (await readFile(join(racineSite, PAGE_REFERENCE), 'utf8')).replace(/\r\n/g, '\n');
   const apresPied = page.slice(page.indexOf('</footer>'));
@@ -68,7 +84,7 @@ export async function lireCoquille(racineSite) {
     pied: nettoyer(pied),
     bandeau: liensAbsolus(bandeau),
     css: elargirMenuCompact(styles.join('\n\n'), PAGE_REFERENCE),
-    js: scripts.join('\n\n'),
+    js: activerMenuMobile(scripts.join('\n\n')),
     icones: page.match(/^ {2}<link (?:rel="(?:icon|apple-touch-icon|preconnect)"|href="https:\/\/fonts)[^>]*>/gm).join('\n'),
   };
 }

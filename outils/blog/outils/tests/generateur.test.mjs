@@ -53,6 +53,15 @@ test('titre et description ne sortent ni des attributs ni du JSON-LD', () => {
   g.nettoyer();
 });
 
+test('le menu mobile fonctionne sur une page sans bloc animé', () => {
+  const g = generer({ 'simple.md': fiche('Texte') });
+  assert.doesNotMatch(g.lire('blog-articles/simple.html'), /data-r[ =>]/);
+  const js = g.lire('assets/blog/blog.js');
+  assert.doesNotMatch(js, /if\(!els\.length\) return;/);
+  assert.match(js, /e\.key==='Escape' && open/);
+  g.nettoyer();
+});
+
 test('la fiche est contrôlée', () => {
   assert.match(analyser('a.md', 'sans fiche').erreurs[0], /absente/);
   assert.match(erreursDe('x', { titre: undefined }), /obligatoire absent : « titre »/);
