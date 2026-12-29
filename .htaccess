@@ -40,4 +40,8 @@ RewriteRule ^(?!index$|404$)([a-z0-9-]+)$ $1.html [L]
 # Empêche l'affichage du site, donc de /admin/, dans le cadre d'un autre site
 <IfModule mod_headers.c>
 Header set X-Frame-Options "SAMEORIGIN"
+# Le navigateur respecte le type annoncé, transmet peu d'informations aux autres sites et refuse caméra, micro et position
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 </IfModule>
