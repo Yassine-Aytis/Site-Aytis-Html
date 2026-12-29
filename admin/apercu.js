@@ -5,8 +5,11 @@
     var d = new Date(String(valeur || '').slice(0, 10) + 'T00:00:00Z');
     return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   }
-  CMS.registerPreviewStyle('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
-  CMS.registerPreviewStyle('/assets/blog/blog.css?v=4d2f6afeb7');
+  // Police du site, comme sur les pages publiques.
+  CMS.registerPreviewStyle([[400, 'Regular'], [500, 'Medium']].map(function (p) {
+    return '@font-face{font-family:"JetBrains Mono";font-weight:' + p[0] + ';src:url("' + location.origin + '/assets/fonts/JetBrainsMono-' + p[1] + '.woff2") format("woff2")}';
+  }).join(''), { raw: true });
+  CMS.registerPreviewStyle('/assets/blog/blog.css?v=3606cd735e');
   CMS.registerPreviewTemplate('articles', function (props) {
     var a = props.data;
     var image = a.image && props.getAsset(a.image);
