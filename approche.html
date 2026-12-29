@@ -1,0 +1,2157 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="approche">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comprendre, structurer, concevoir : comment AYTIS transforme un besoin dispersé en solution directement exploitable par les équipes IT.">
+  <title>Cadrer un projet IT : notre méthode en 3 étapes | AYTIS</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/approche">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Cadrer un projet IT : notre méthode en 3 étapes | AYTIS">
+  <meta property="og:description" content="Comprendre, structurer, concevoir : comment AYTIS transforme un besoin dispersé en solution directement exploitable par les équipes IT.">
+  <meta property="og:url" content="https://www.aytis.fr/approche">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cadrer un projet IT : notre méthode en 3 étapes | AYTIS">
+  <meta name="twitter:description" content="Comprendre, structurer, concevoir : comment AYTIS transforme un besoin dispersé en solution directement exploitable par les équipes IT.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   AYTIS — APPROCHE.HTML — Production
+   ═══════════════════════════════════════════════════════════ */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:#F7F4EF;color:#2C2925;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* ── TOKENS ─────────────────────────────────────────────── */
+:root{
+  --bg:#F7F4EF;--bg2:#EDE9E1;--dark:#0D0C0A;
+  --char:#2C2925;--steel:#4A5568;--faint:#9CA3AF;
+  --navy:#1B3A5C;--gold:#8C6D3F;--forest:#0F4C35;
+  --line:#D6D0C8;--forest-light:#E8F5EE;
+  --r:4px;
+  --f-d:"Tiempos Text","Palatino Linotype",Palatino,serif;
+  --f-s:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --f-m:"JetBrains Mono","Fira Code","Courier New",monospace;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+}
+
+/* ── GRAIN ──────────────────────────────────────────────── */
+.grain{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+  opacity:.5;
+}
+
+/* ── FOCUS / SKIP ───────────────────────────────────────── */
+.skip-link{position:absolute;top:-100%;left:16px;padding:8px 16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;border-radius:var(--r);z-index:9999;transition:top .15s}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+
+/* ── UTILITAIRES ────────────────────────────────────────── */
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
+.overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+
+/* ── BOUTONS ────────────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:.01em;padding:11px 26px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:opacity .15s,transform .12s}
+@media(max-width:768px){.btn{min-height:44px}}
+.btn:hover{opacity:.86}
+.btn:active{transform:scale(.98)}
+.btn--p{background:var(--char);color:#fff}
+.btn--pd{background:#fff;color:var(--dark)}
+.btn--s{background:transparent;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);transition:border-color .15s,color .15s}
+.btn--s:hover{border-color:rgba(255,255,255,.48);color:rgba(255,255,255,.9);opacity:1}
+.btn--ghost{background:transparent;color:var(--char);border:1px solid var(--line);transition:border-color .15s,color .15s}
+.btn--ghost:hover{border-color:var(--char);opacity:1}
+
+/* ── REVEALS ────────────────────────────────────────────── */
+[data-r]{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+[data-r].on{opacity:1;transform:none}
+[data-r][data-d="1"]{transition-delay:.12s}
+[data-r][data-d="2"]{transition-delay:.24s}
+[data-r][data-d="3"]{transition-delay:.38s}
+[data-r][data-d="4"]{transition-delay:.52s}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════════════════════ */
+.nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
+.nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.nav__link:hover,.nav__link.current{color:var(--char)}
+.nav__link.current{font-weight:600}
+.nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
+.nav__progress{position:absolute;bottom:-1px;left:0;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease-out)}
+.nav__burger{display:none;flex-direction:column;gap:5.5px;width:24px;height:24px;cursor:pointer}
+.nav__bar{display:block;width:100%;height:1.5px;background:var(--char);transition:transform .2s,opacity .2s}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(2){opacity:0}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__mobile{position:fixed;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:var(--bg);z-index:200;display:flex;flex-direction:column;padding:48px 24px;gap:28px;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .25s var(--ease-out),visibility .25s}
+.nav__mobile:not([hidden]){transform:translateX(0);visibility:visible}
+.nav__mobile[hidden]{display:flex;visibility:hidden;pointer-events:none}
+.nav__mobile-link{font-family:var(--f-d);font-size:32px;font-weight:600;color:var(--char);letter-spacing:-.01em}
+@media(max-width:1023px){.nav__links,.nav__cta,.nav__divider{display:none}.nav__burger{display:flex}.nav__inner{grid-template-columns:auto 1fr}}
+
+/* ═══════════════════════════════════════════════════════════
+   S1 — HERO APPROCHE
+   Fond sombre · Orbes · Phrase Tiempos
+   ═══════════════════════════════════════════════════════════ */
+.hero-ap{
+  position:relative;min-height:72vh;background:var(--dark);
+  display:flex;flex-direction:column;justify-content:flex-end;
+  overflow:hidden;padding-bottom:96px;
+}
+.hero-ap__orb{position:absolute;border-radius:50%;pointer-events:none}
+.hero-ap__orb--1{width:600px;height:600px;background:radial-gradient(circle,rgba(27,58,92,.32) 0%,transparent 68%);top:-20%;left:-10%;animation:orb1 15s linear infinite alternate}
+.hero-ap__orb--2{width:440px;height:440px;background:radial-gradient(circle,rgba(15,76,53,.2) 0%,transparent 68%);bottom:-15%;right:-5%;animation:orb2 19s linear infinite alternate}
+.hero-ap__orb--3{width:300px;height:300px;background:radial-gradient(circle,rgba(140,109,63,.1) 0%,transparent 68%);top:40%;right:18%;animation:orb3 12s linear infinite alternate}
+@keyframes orb1{from{transform:translate(0,0)}to{transform:translate(44px,-28px)}}
+@keyframes orb2{from{transform:translate(0,0)}to{transform:translate(-38px,32px)}}
+@keyframes orb3{from{transform:translate(0,0)}to{transform:translate(24px,38px)}}
+
+.hero-ap__rule{position:absolute;left:60px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.03);z-index:1}
+.hero-ap__rule::after{content:'';position:absolute;top:-5%;left:0;width:100%;height:28%;background:linear-gradient(to bottom,transparent,rgba(140,109,63,.32),transparent);animation:rule-glow 4s ease-in-out infinite}
+@keyframes rule-glow{0%,100%{top:-5%}50%{top:72%}}
+
+.hero-ap__body{position:relative;z-index:2;padding:0 60px}
+
+.hero-ap__badge{display:inline-flex;align-items:center;gap:9px;margin-bottom:32px;opacity:0;animation:fade-in .6s .2s var(--ease-out) forwards}
+.hero-ap__badge-dot{width:6px;height:6px;border-radius:50%;background:#6EE7B7;animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}
+.hero-ap__badge-text{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.38);letter-spacing:.1em;text-transform:uppercase}
+
+.hero-ap__breadcrumb{display:flex;align-items:center;gap:8px;margin-bottom:48px;opacity:0;animation:fade-in .6s .3s var(--ease-out) forwards}
+.hero-ap__breadcrumb-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.25);letter-spacing:.06em;transition:color .15s}
+.hero-ap__breadcrumb-link:hover{color:rgba(255,255,255,.55)}
+.hero-ap__breadcrumb-sep{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.15)}
+.hero-ap__breadcrumb-current{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.06em}
+
+.hero-ap__overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:24px;opacity:0;animation:fade-in .6s .4s var(--ease-out) forwards}
+
+.hero-ap__hl{
+  font-family:var(--f-d);font-size:clamp(44px,5.5vw,76px);
+  font-weight:600;line-height:1.12;letter-spacing:-.02em;
+  color:#fff;max-width:880px;margin-bottom:28px;
+  opacity:0;animation:slide-up .8s .55s var(--ease-out) forwards;
+}
+.hero-ap__hl em{font-style:italic;font-weight:400;color:rgba(255,255,255,.65)}
+
+.hero-ap__sub{
+  font-size:16px;line-height:1.7;color:rgba(255,255,255,.52);
+  max-width:600px;opacity:0;animation:fade-in .7s .85s var(--ease-out) forwards;
+}
+
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+@keyframes slide-up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+
+/* Ligne narrative en bas du Hero */
+.hero-ap__thread{
+  position:absolute;bottom:0;left:0;right:0;height:1px;
+  background:linear-gradient(to right,transparent,rgba(140,109,63,.35),transparent);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S2 — SM05 — RÉVÉLATION
+   Surface NS_BLACK · Tiempos Italic · Mot par mot
+   ═══════════════════════════════════════════════════════════ */
+.sm05{
+  background:var(--dark);padding:120px 0;position:relative;overflow:hidden;
+}
+.sm05::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(27,58,92,.12) 0%,transparent 65%);
+  pointer-events:none;
+}
+.sm05__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1;text-align:center}
+.sm05__phrase{
+  font-family:var(--f-d);font-size:clamp(22px,3vw,36px);
+  font-style:italic;font-weight:400;line-height:1.55;
+  color:#fff;max-width:820px;margin:0 auto;
+  min-height:3em;
+}
+.sm05__word{
+  display:inline;opacity:0;
+  transition:opacity .25s ease-out;
+  white-space:pre-wrap;
+}
+.sm05__word.visible{opacity:1}
+.sm05__word.key{color:#6EE7B7;font-style:normal}
+
+/* ═══════════════════════════════════════════════════════════
+   S3 — DIAGNOSTIC INTERACTIF
+   La question fondamentale — sélection de profil
+   ═══════════════════════════════════════════════════════════ */
+.diagnostic{padding:112px 0;background:var(--bg2)}
+.diagnostic__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+.diagnostic__head{margin-bottom:64px}
+.diagnostic__head h2{
+  font-family:var(--f-d);font-size:clamp(32px,3.5vw,48px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;
+  color:var(--char);max-width:720px;margin-bottom:16px;
+}
+.diagnostic__head p{font-size:16px;line-height:1.7;color:var(--steel);max-width:560px}
+
+.diagnostic__grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  margin-bottom:56px;
+}
+.diagnostic__card{
+  border:1px solid var(--line);border-radius:var(--r);
+  padding:28px 24px;background:var(--bg);cursor:pointer;
+  transition:border-color .2s,transform .2s var(--ease-out);
+  position:relative;
+}
+.diagnostic__card:hover{border-color:var(--char);transform:translateY(-2px)}
+.diagnostic__card.selected{border-color:var(--navy);border-width:2px}
+.diagnostic__card.selected::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--navy);border-radius:var(--r) var(--r) 0 0;
+}
+.diagnostic__card-index{
+  font-family:var(--f-m);font-size:10px;color:var(--gold);
+  letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px;
+}
+.diagnostic__card-text{
+  font-family:var(--f-d);font-size:16px;font-weight:600;
+  line-height:1.35;letter-spacing:-.01em;color:var(--char);
+}
+
+.diagnostic__answer{
+  border:1px solid var(--line);border-left:3px solid var(--navy);
+  border-radius:var(--r);padding:32px 36px;background:var(--bg);
+  opacity:0;transform:translateY(12px);
+  transition:opacity .4s var(--ease-out),transform .4s var(--ease-out);
+  pointer-events:none;
+}
+.diagnostic__answer.visible{opacity:1;transform:none;pointer-events:auto}
+.diagnostic__answer-label{
+  font-family:var(--f-m);font-size:10px;color:var(--navy);
+  letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:12px;
+}
+.diagnostic__answer-text{
+  font-size:16px;line-height:1.7;color:var(--steel);max-width:760px;
+}
+.diagnostic__answer-steps{
+  display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;
+}
+.diagnostic__answer-step{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--steel);border:1px solid var(--line);border-radius:2px;
+  padding:4px 10px;letter-spacing:.06em;
+}
+.diagnostic__answer-step.active{
+  color:var(--navy);border-color:var(--navy);
+  background:rgba(27,58,92,.06);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S4 — LES TROIS ÉTAPES
+   Scroll storytelling vertical — chaque étape = panneau
+   ═══════════════════════════════════════════════════════════ */
+.etapes{padding:0;background:var(--bg)}
+
+/* Ligne de progression verticale */
+.etapes__spine{
+  position:relative;
+}
+.etapes__spine::before{
+  content:'';position:absolute;left:60px;top:0;bottom:0;
+  width:1px;background:var(--line);z-index:0;
+}
+@media(max-width:1024px){.etapes__spine::before{display:none}}
+
+/* Chaque panneau étape */
+.etape{
+  padding:112px 0;position:relative;
+  border-bottom:1px solid var(--line);
+}
+.etape:last-child{border-bottom:none}
+
+/* Variante NS_CREAM pour alternance */
+.etape--alt{background:var(--bg2)}
+
+.etape__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;
+}
+
+/* Colonne gauche : contenu éditorial */
+.etape__left{position:sticky;top:100px}
+
+.etape__step-marker{
+  display:flex;align-items:center;gap:16px;margin-bottom:40px;
+}
+.etape__step-num{
+  width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:var(--f-m);font-size:13px;font-weight:500;letter-spacing:.06em;flex-shrink:0;
+}
+.etape--comp .etape__step-num{background:rgba(27,58,92,.1);color:var(--navy);border:1.5px solid rgba(27,58,92,.25)}
+.etape--stru .etape__step-num{background:rgba(140,109,63,.1);color:var(--gold);border:1.5px solid rgba(140,109,63,.25)}
+.etape--conc .etape__step-num{background:rgba(15,76,53,.1);color:var(--forest);border:1.5px solid rgba(15,76,53,.25)}
+.etape__step-line{flex:1;height:1px;background:var(--line)}
+
+.etape__overline{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:16px;
+}
+.etape--comp .etape__overline{color:var(--navy)}
+.etape--stru .etape__overline{color:var(--gold)}
+.etape--conc .etape__overline{color:var(--forest)}
+
+.etape__title{
+  font-family:var(--f-d);font-size:clamp(28px,3.2vw,44px);
+  font-style:italic;font-weight:600;line-height:1.18;letter-spacing:-.01em;
+  color:var(--char);margin-bottom:24px;
+}
+
+.etape__body{
+  font-size:16px;line-height:1.75;color:var(--steel);
+  max-width:480px;margin-bottom:36px;
+}
+
+.etape__livrables{margin-bottom:0}
+.etape__livrables-label{
+  font-family:var(--f-m);font-size:10px;color:var(--faint);
+  letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:14px;
+}
+.etape__livrable-list{display:flex;flex-direction:column;gap:0}
+.etape__livrable-item{
+  font-size:15px;color:var(--steel);
+  padding:10px 0;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:10px;
+}
+.etape__livrable-item:first-child{border-top:1px solid var(--line)}
+.etape__livrable-arrow{
+  width:14px;height:1px;background:var(--line);flex-shrink:0;position:relative;
+}
+.etape__livrable-arrow::after{
+  content:'';position:absolute;right:0;top:-2.5px;
+  width:5px;height:5px;border-right:1px solid var(--line);border-top:1px solid var(--line);
+  transform:rotate(45deg);
+}
+
+/* Colonne droite : visualisation SVG */
+.etape__right{padding-top:8px}
+
+/* ── SVG ARTEFACTS ────────────────────────────────────────── */
+.etape__artifact{
+  position:relative;width:100%;
+  border:1px solid var(--line);border-radius:var(--r);
+  background:var(--bg);overflow:hidden;
+}
+.etape--alt .etape__artifact{background:var(--bg)}
+.etape__artifact svg{display:block;width:100%;height:auto}
+
+/* Légende parcours utilisateur */
+.artifact__legend{
+  display:flex;align-items:center;gap:20px;padding:16px 24px;
+  border-top:1px solid var(--line);
+}
+.artifact__legend-item{
+  display:flex;align-items:center;gap:7px;
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase;
+}
+.artifact__legend-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+
+/* Compteur de livrables (en filigrane sur l'artefact) */
+.artifact__watermark{
+  position:absolute;top:24px;right:24px;
+  font-family:var(--f-d);font-size:72px;font-weight:600;
+  color:rgba(27,58,92,.06);line-height:1;pointer-events:none;
+  letter-spacing:-.02em;
+}
+.etape--stru .artifact__watermark{color:rgba(140,109,63,.06)}
+.etape--conc .artifact__watermark{color:rgba(15,76,53,.06)}
+
+/* ── FRACTION RÉVÉLATRICE ─────────────────────────────────── */
+.etape__reveal{
+  margin-top:32px;padding:24px;
+  border-left:3px solid;border-radius:var(--r);
+  background:rgba(27,58,92,.04);
+}
+.etape--comp .etape__reveal{border-color:var(--navy);background:rgba(27,58,92,.04)}
+.etape--stru .etape__reveal{border-color:var(--gold);background:rgba(140,109,63,.05)}
+.etape--conc .etape__reveal{border-color:var(--forest);background:rgba(15,76,53,.04)}
+
+.etape__reveal-q{
+  font-size:13px;color:var(--faint);margin-bottom:8px;
+  font-family:var(--f-d);
+}
+.etape__reveal-a{
+  font-size:15px;line-height:1.6;color:var(--char);font-weight:500;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S5 — VISUALISATION DU FLUX DE TRANSFORMATION
+   La transformation comme schéma vivant
+   ═══════════════════════════════════════════════════════════ */
+.flux{padding:120px 0;background:var(--dark);position:relative;overflow:hidden}
+.flux::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 50% 60% at 20% 50%,rgba(27,58,92,.18) 0%,transparent 65%),
+    radial-gradient(ellipse 40% 50% at 80% 50%,rgba(15,76,53,.12) 0%,transparent 65%);
+  pointer-events:none;
+}
+.flux__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+
+.flux__header{text-align:center;margin-bottom:80px}
+.flux__overline{
+  font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px;
+}
+.flux__title{
+  font-family:var(--f-d);font-size:clamp(26px,3vw,40px);
+  font-weight:600;line-height:1.2;letter-spacing:-.015em;
+  color:#fff;max-width:680px;margin:0 auto;
+}
+.flux__title em{font-style:italic;color:rgba(255,255,255,.55)}
+
+/* Schéma de transformation */
+.flux__schema{
+  display:grid;grid-template-columns:1fr 48px 1fr 48px 1fr;
+  align-items:center;gap:0;margin-bottom:64px;
+}
+
+.flux__node{
+  border:1px solid;border-radius:var(--r);padding:28px 24px;
+  position:relative;cursor:pointer;
+  transition:border-color .25s,background .25s;
+}
+.flux__node--comp{border-color:rgba(27,58,92,.4);background:rgba(27,58,92,.12)}
+.flux__node--stru{border-color:rgba(140,109,63,.4);background:rgba(140,109,63,.08)}
+.flux__node--conc{border-color:rgba(15,76,53,.4);background:rgba(15,76,53,.12)}
+
+.flux__node:hover,.flux__node.active{
+  border-color:rgba(255,255,255,.3);
+}
+.flux__node--comp:hover,.flux__node--comp.active{background:rgba(27,58,92,.22)}
+.flux__node--stru:hover,.flux__node--stru.active{background:rgba(140,109,63,.16)}
+.flux__node--conc:hover,.flux__node--conc.active{background:rgba(15,76,53,.2)}
+
+.flux__node-label{
+  font-family:var(--f-m);font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;display:block;margin-bottom:12px;
+}
+.flux__node--comp .flux__node-label{color:rgba(110,150,200,.7)}
+.flux__node--stru .flux__node-label{color:rgba(200,165,100,.7)}
+.flux__node--conc .flux__node-label{color:rgba(100,180,140,.7)}
+
+.flux__node-title{
+  font-family:var(--f-d);font-size:21px;font-weight:600;
+  letter-spacing:-.01em;margin-bottom:10px;
+}
+.flux__node--comp .flux__node-title{color:#fff}
+.flux__node--stru .flux__node-title{color:#fff}
+.flux__node--conc .flux__node-title{color:#fff}
+
+.flux__node-sub{font-size:13px;line-height:1.55;color:rgba(255,255,255,.38)}
+
+.flux__node-deliverables{
+  margin-top:16px;display:flex;flex-direction:column;gap:5px;
+  opacity:0;max-height:0;overflow:hidden;
+  transition:opacity .3s,max-height .4s var(--ease-out);
+}
+.flux__node.active .flux__node-deliverables,
+.flux__node:hover .flux__node-deliverables{opacity:1;max-height:200px}
+.flux__node-del{
+  font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.45);
+  letter-spacing:.04em;display:flex;align-items:center;gap:6px;
+}
+.flux__node-del::before{content:'→';opacity:.5}
+
+/* Flèches entre nodes */
+.flux__arrow{
+  display:flex;align-items:center;justify-content:center;
+  padding:0 4px;
+}
+.flux__arrow svg{opacity:.3;transition:opacity .3s}
+
+/* Barre de clarté */
+.flux__clarity-wrap{
+  border:1px solid rgba(255,255,255,.08);border-radius:var(--r);
+  padding:24px 32px;display:flex;align-items:center;gap:32px;
+}
+.flux__clarity-label{
+  font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);
+  letter-spacing:.1em;text-transform:uppercase;flex-shrink:0;
+}
+.flux__clarity-track{
+  flex:1;height:3px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden;
+}
+.flux__clarity-bar{
+  height:100%;width:0;border-radius:2px;
+  background:linear-gradient(to right,rgba(27,58,92,.8),rgba(140,109,63,.9),rgba(15,76,53,.9));
+  transition:width .6s var(--ease-out);
+}
+.flux__clarity-pct{
+  font-family:var(--f-m);font-size:13px;color:rgba(255,255,255,.3);
+  flex-shrink:0;min-width:40px;text-align:right;transition:color .3s;
+}
+.flux__clarity-pct.full{color:rgba(110,231,183,.7)}
+
+/* ═══════════════════════════════════════════════════════════
+   S6 — PREUVE CONCRÈTE — USER STORY ENTERPRISE GRADE
+   Démonstration documentaire de ce que AYTIS produit réellement
+   ═══════════════════════════════════════════════════════════ */
+.preuve{padding:112px 0;background:var(--bg2);position:relative}
+.preuve__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+
+.preuve__head{margin-bottom:64px}
+.preuve__head h2{
+  font-family:var(--f-d);font-size:clamp(30px,3.2vw,44px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;
+  color:var(--char);max-width:620px;margin-bottom:16px;
+}
+.preuve__head p{font-size:16px;line-height:1.7;color:var(--steel);max-width:540px}
+
+.preuve__layout{
+  display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;
+}
+
+/* Explication gauche */
+.preuve__left{}
+.preuve__tension{
+  font-family:var(--f-d);font-size:clamp(18px,2vw,26px);
+  font-weight:600;line-height:1.3;letter-spacing:-.01em;
+  color:var(--char);margin-bottom:24px;
+}
+.preuve__tension em{font-style:italic;color:var(--steel);font-weight:400}
+.preuve__desc{font-size:16px;line-height:1.72;color:var(--steel);margin-bottom:36px}
+
+.preuve__contrast{display:flex;flex-direction:column;gap:12px}
+.preuve__contrast-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+}
+.preuve__contrast-bad,.preuve__contrast-good{padding:14px 18px;font-size:13px;line-height:1.5}
+.preuve__contrast-bad{
+  background:#fff;color:var(--steel);
+  border-right:1px solid var(--line);
+}
+.preuve__contrast-good{background:var(--forest-light);color:var(--forest)}
+.preuve__contrast-bad-label,.preuve__contrast-good-label{
+  font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.1em;
+  text-transform:uppercase;display:block;margin-bottom:6px;
+}
+.preuve__contrast-bad-label{color:var(--faint)}
+.preuve__contrast-good-label{color:var(--forest)}
+
+/* Document réel à droite */
+.preuve__right{}
+.preuve__doc{
+  border:1px solid var(--line);border-radius:var(--r);
+  background:#fff;overflow:hidden;
+  box-shadow:0 2px 16px rgba(0,0,0,.06);
+}
+.preuve__doc-header{
+  background:var(--dark);padding:16px 20px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.preuve__doc-id{
+  font-family:var(--f-m);font-size:11px;color:#6EE7B7;letter-spacing:.08em;
+}
+.preuve__doc-status{
+  font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.3);
+  letter-spacing:.1em;text-transform:uppercase;
+}
+.preuve__doc-body{padding:24px}
+.preuve__doc-role-label{
+  font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.1em;
+  text-transform:uppercase;display:block;margin-bottom:10px;
+}
+.preuve__doc-role-text{
+  font-size:15px;line-height:1.6;color:var(--char);font-weight:500;
+  margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--line);
+}
+.preuve__doc-criteria-label{
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.1em;
+  text-transform:uppercase;display:block;margin-bottom:12px;
+}
+.preuve__doc-criterion{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:10px 0;border-bottom:1px solid rgba(214,208,200,.5);
+  font-size:15px;line-height:1.55;color:var(--steel);
+}
+.preuve__doc-criterion:last-child{border-bottom:none}
+.criterion-check{
+  width:16px;height:16px;border:1.5px solid var(--line);border-radius:2px;
+  flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;
+}
+.criterion-check.done{border-color:var(--forest);background:var(--forest-light)}
+.criterion-check.done::after{
+  content:'✓';font-size:10px;color:var(--forest);font-weight:700;
+}
+.preuve__doc-meta{
+  padding:14px 20px;background:var(--bg2);border-top:1px solid var(--line);
+  display:flex;gap:20px;
+}
+.preuve__doc-meta-item{
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.preuve__doc-meta-val{color:var(--steel);font-weight:500}
+
+/* ═══════════════════════════════════════════════════════════
+   S7 — ENGAGEMENTS TRANSVERSAUX
+   3 piliers porteurs tout au long de la mission
+   ═══════════════════════════════════════════════════════════ */
+.engagements{padding:112px 0;background:var(--bg)}
+.engagements__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+.engagements__head{margin-bottom:72px;text-align:center}
+.engagements__head h2{
+  font-family:var(--f-d);font-size:clamp(28px,3vw,42px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;
+  color:var(--char);margin-bottom:12px;
+}
+.engagements__head p{font-size:16px;line-height:1.7;color:var(--steel);max-width:560px;margin:0 auto}
+
+.engagements__grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+.engagement-card{
+  border:1px solid var(--line);border-radius:var(--r);
+  padding:40px 32px;position:relative;
+  transition:border-color .2s,transform .2s var(--ease-out);
+}
+.engagement-card:hover{border-color:rgba(44,41,37,.2);transform:translateY(-3px)}
+.engagement-card::before{
+  content:'';position:absolute;top:0;left:32px;right:32px;height:2px;
+  border-radius:0 0 2px 2px;
+}
+.engagement-card--align::before{background:var(--navy)}
+.engagement-card--exploit::before{background:var(--forest)}
+.engagement-card--ia::before{background:var(--gold)}
+
+.engagement-card__num{
+  font-family:var(--f-m);font-size:10px;color:var(--faint);
+  letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:20px;
+}
+.engagement-card__title{
+  font-family:var(--f-d);font-size:clamp(18px,1.8vw,24px);
+  font-weight:600;line-height:1.25;letter-spacing:-.01em;
+  color:var(--char);margin-bottom:14px;
+}
+.engagement-card__body{
+  font-size:15px;line-height:1.72;color:var(--steel);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   S8 — CTA FINAL
+   Surface NS_BLACK · Approche complète actionnée
+   ═══════════════════════════════════════════════════════════ */
+.cta-final{
+  background:var(--dark);padding:120px 0;text-align:center;position:relative;overflow:hidden;
+}
+.cta-final::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 50% 80% at 50% 50%,rgba(27,58,92,.1) 0%,transparent 65%);
+  pointer-events:none;
+}
+.cta-final__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+.cta-final__overline{
+  font-family:var(--f-m);font-size:11px;color:var(--gold);
+  letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:24px;
+}
+.cta-final__title{
+  font-family:var(--f-d);font-size:clamp(30px,3.5vw,48px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;
+  color:#fff;max-width:640px;margin:0 auto 16px;
+}
+.cta-final__sub{
+  font-size:16px;color:rgba(255,255,255,.45);
+  margin-bottom:48px;max-width:480px;margin-left:auto;margin-right:auto;
+}
+.cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:64px}
+.cta-final__sig{
+  font-family:var(--f-d);font-size:13px;color:rgba(255,255,255,.2);letter-spacing:.04em;
+}
+.cta-final__sig-dot{color:var(--gold);margin:0 6px}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════════════
+   FOOTER — signature
+   ═══════════════════════════════════════════════════════════ */
+.footer{background:var(--dark);position:relative;overflow:hidden}
+
+.footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
+.footer__top-inner{display:flex;flex-direction:column;align-items:center;gap:14px}
+.footer__mantra-lg{font-family:var(--f-d);font-style:italic;font-size:clamp(20px,3.2vw,42px);font-weight:600;letter-spacing:-.01em;color:#fff;line-height:1.3;max-width:100%;overflow-wrap:break-word}
+.footer__dot{color:var(--gold);margin:0 6px;font-style:normal}
+.footer__tagline{font-size:15px;color:rgba(255,255,255,.45);letter-spacing:.01em}
+
+.footer__main{border-top:1px solid rgba(255,255,255,.08);padding:56px 0;position:relative;z-index:1}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
+.footer__col{display:flex;flex-direction:column;gap:13px}
+.footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__link:hover{color:#fff;padding-left:6px}
+.footer__link.current{color:var(--gold);font-weight:600}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
+
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
+.footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer__siret{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.32);letter-spacing:.04em}
+.footer__top-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em;transition:color .15s}
+.footer__top-link:hover{color:var(--gold)}
+
+.footer__watermark{
+  position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);
+  font-family:var(--f-d);font-weight:600;font-size:clamp(120px,18vw,260px);
+  letter-spacing:-.02em;color:rgba(255,255,255,.025);line-height:1;
+  pointer-events:none;user-select:none;white-space:nowrap;z-index:0;
+}
+
+@media(max-width:1024px){
+  .footer__cols{grid-template-columns:1fr 1fr;gap:40px 32px}
+  .footer__col--brand{grid-column:1 / -1}
+}
+@media(max-width:640px){
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__top{padding:64px 0 40px}
+  .footer__main{padding:40px 0}
+  .footer__bottom-inner{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__watermark{font-size:90px;bottom:-30px}
+}
+
+@media(max-width:768px){.footer__inner{flex-direction:column;align-items:flex-start;gap:24px}}
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════ */
+@media(max-width:1024px){
+  .container,.hero-ap__body,.flux__inner,.preuve__inner,.engagements__inner,.cta-final__inner,.diagnostic__inner{padding:0 40px}
+  .nav__inner{padding:0 40px}
+  .hero-ap__rule{left:40px}
+  .etapes__spine::before{left:40px}
+  .etape__inner{grid-template-columns:1fr;gap:48px}
+  .etape__left{position:static}
+  .preuve__layout{grid-template-columns:1fr}
+  .diagnostic__grid{grid-template-columns:repeat(2,1fr)}
+  .engagements__grid{grid-template-columns:1fr 1fr;gap:16px}
+  .flux__schema{grid-template-columns:1fr 32px 1fr 32px 1fr;gap:0}
+  .footer__inner{padding:0 40px}
+}
+@media(max-width:768px){
+  .nav__inner{padding:0 24px}
+  .hero-ap{min-height:60vh;padding-bottom:72px}
+  .hero-ap__body{padding:0 24px}
+  .hero-ap__rule{display:none}
+  .etape__inner{padding:0 24px}
+  .etape{padding:80px 0}
+  .flux__inner,.preuve__inner,.engagements__inner,.cta-final__inner,.diagnostic__inner,.footer__inner{padding:0 24px}
+  .diagnostic__grid{grid-template-columns:1fr}
+  .engagements__grid{grid-template-columns:1fr}
+  .flux__schema{
+    grid-template-columns:1fr;grid-template-rows:auto 28px auto 28px auto;
+  }
+  .flux__arrow{transform:rotate(90deg)}
+  .preuve__contrast-row{grid-template-columns:1fr}
+  .preuve__contrast-bad{border-right:none;border-bottom:1px solid var(--line)}
+  .cta-final__actions{flex-direction:column}
+  .sm05{padding:80px 0}
+  .sm05__inner{padding:0 24px}
+  .etape{padding:64px 0}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   REDUCED MOTION
+   ═══════════════════════════════════════════════════════════ */
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  [data-r]{opacity:1;transform:none}
+}
+
+
+/* ── RYTHME VERTICAL MOBILE (fin de feuille : priorité maximale) ── */
+@media(max-width:768px){
+  .flux,.preuve,.diagnostic,.engagements{padding:44px 0}
+  .etape{padding:44px 0}
+  .sm05{padding:44px 0}
+  .cta-final{padding:56px 0}
+}
+
+/* ── TYPOGRAPHIE MOBILE — confort de lecture et qualité du bord droit ── */
+@media(max-width:768px){
+
+  /* Paragraphes et listes : césure française douce + fin de paragraphe équilibrée.
+     hyphenate-limit-chars évite de couper les mots courts (mot ≥ 8 lettres,
+     minimum 4 caractères avant et après le tiret). */
+  p, li, blockquote, dd{
+    -webkit-hyphens:auto; -ms-hyphens:auto; hyphens:auto;
+    hyphenate-limit-chars:8 4 4;
+    text-wrap:pretty;
+    overflow-wrap:break-word;
+  }
+
+  /* Titres : répartition équilibrée des lignes, jamais de césure.
+     Un titre sur 3 lignes se découpe harmonieusement au lieu de laisser
+     un mot seul sur la dernière ligne. */
+  h1, h2, h3, h4,
+  .hero__hl, .cas-dossier__titre, .fondateur-v2__obs-titre,
+  .exp-panel__title, .constat__title, .cas-header__title{
+    text-wrap:balance;
+    -webkit-hyphens:none; hyphens:none;
+  }
+
+  /* Libellés techniques en capitales : ni césure ni équilibrage */
+  .overline, [class*="__label"], [class*="__overline"],
+  [class*="__phase"], [class*="__tag"], [class*="-lbl"]{
+    -webkit-hyphens:none; hyphens:none; text-wrap:wrap;
+  }
+}
+
+/* ── INTERLIGNE MOBILE — confort de lecture ── */
+@media(max-width:768px){
+  .sm05__phrase{line-height:1.62}
+  .diagnostic__card-text{line-height:1.5}
+  .etape__reveal-a,.preuve__doc-role-text{line-height:1.7}
+  .etape__title{line-height:1.26}
+  .flux__title{line-height:1.3}
+  .preuve__tension{line-height:1.42}
+  .engagement-card__title{line-height:1.38}
+  .cta-final__title{line-height:1.28}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   COUCHE SIGNATURE — animations, 3D, réactivité au curseur
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. Barre de progression de lecture */
+.wow-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:9998;
+  background:linear-gradient(90deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:width .1s linear;pointer-events:none}
+
+/* 2. Cartes en relief : inclinaison 3D suivant le curseur */
+.wow-tilt{transform-style:preserve-3d;will-change:transform;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.wow-tilt-inner{transform:translateZ(28px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wow-tilt.is-tilting{transition:transform .08s linear}
+
+
+/* 4. Projecteur d'ambiance sur les sections sombres */
+.wow-spot::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--sx,50%) var(--sy,50%),
+    rgba(140,109,63,.10) 0%,transparent 62%);
+  opacity:0;transition:opacity .5s}
+.wow-spot:hover::before{opacity:1}
+
+/* 5. Apparition au défilement : flou + montée */
+[data-r]{opacity:0;filter:blur(10px);transform:translateY(30px);
+  transition:opacity .85s cubic-bezier(.2,.8,.2,1),filter .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+[data-r].on{opacity:1;filter:blur(0);transform:none}
+
+/* 6. Compteurs : léger effet de calage à l'arrivée */
+.wow-counted{animation:wowPop .5s cubic-bezier(.2,1.4,.3,1)}
+@keyframes wowPop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+/* 7. Fil conducteur du parcours qui se dessine au défilement */
+.wow-spine{position:absolute;left:0;top:0;width:2px;height:100%;
+  background:rgba(255,255,255,.06);z-index:1;pointer-events:none}
+.wow-spine__fill{position:absolute;top:0;left:0;width:100%;height:0;
+  background:linear-gradient(180deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:height .15s linear;box-shadow:0 0 10px rgba(140,109,63,.5)}
+
+/* 8. Boutons magnétiques */
+
+@media(prefers-reduced-motion:reduce){
+  .wow-progress,.wow-spine{display:none}
+  .wow-tilt,.wow-tilt-inner{transform:none!important;transition:none!important}
+  [data-r]{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  .wow-counted{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="nav" role="banner">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="/approche"    class="nav__link current" data-label="Approfondir">Approche</a>
+      <a href="/expertises"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="/cas-clients" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="/fondateur"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="/blog" class="nav__link" data-label="Lire">Blog</a>
+      <a href="/contact"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="/contact#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="/approche"    class="nav__mobile-link">Approche</a>
+    <a href="/expertises"  class="nav__mobile-link">Expertises</a>
+    <a href="/cas-clients" class="nav__mobile-link">Cas clients</a>
+    <a href="/fondateur"   class="nav__mobile-link">Fondateur</a>
+    <a href="/blog" class="nav__mobile-link">Blog</a>
+    <a href="/contact"     class="nav__mobile-link">Contact</a>
+    <a href="/contact#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ══════════════════════════════════════════════════════════
+     S1, HERO APPROCHE
+     Fond sombre · La question que pose cette page
+════════════════════════════════════════════════════════════ -->
+<section class="hero-ap" aria-label="Page Approche — Introduction">
+  <div class="hero-ap__orb hero-ap__orb--1" aria-hidden="true"></div>
+  <div class="hero-ap__orb hero-ap__orb--2" aria-hidden="true"></div>
+  <div class="hero-ap__orb hero-ap__orb--3" aria-hidden="true"></div>
+  <div class="hero-ap__rule" aria-hidden="true"></div>
+
+  <div class="hero-ap__body">
+    <div class="hero-ap__badge">
+      <span class="hero-ap__badge-dot"></span>
+      <span class="hero-ap__badge-text">Notre méthode · Comment AYTIS intervient</span>
+    </div>
+
+    <span class="hero-ap__overline">Notre méthode</span>
+
+    <h1 class="hero-ap__hl">
+      Comment un besoin dispersé<br>
+      <em>devient une solution exploitable.</em>
+    </h1>
+
+    <p class="hero-ap__sub">
+      Chaque projet est différent. Les causes des difficultés rencontrées, elles, sont souvent les mêmes. AYTIS s'appuie sur une démarche structurée pour les réduire dès les premières phases.
+    </p>
+  </div>
+
+  <div class="hero-ap__thread" aria-hidden="true"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S2, SM05, RÉVÉLATION MOT PAR MOT
+     Phrase verrouillée · Tiempos Italic · NS_BLACK
+════════════════════════════════════════════════════════════ -->
+<section class="sm05" aria-label="Signature AYTIS">
+  <div class="sm05__inner">
+    <p class="sm05__phrase" id="sm05-phrase" aria-label="Les projets qui réussissent ne commencent pas par le code. Ils commencent par la clarté."></p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S3, DIAGNOSTIC INTERACTIF
+     Votre situation → Quelle étape est critique pour vous ?
+════════════════════════════════════════════════════════════ -->
+<section class="diagnostic" aria-label="Diagnostic de situation">
+  <div class="diagnostic__inner">
+
+    <div class="diagnostic__head" data-r>
+      <span class="overline">Votre situation</span>
+      <h2>Où se situe votre projet en ce moment ?</h2>
+      <p>Chaque situation appelle une entrée différente dans la démarche. Identifiez la vôtre.</p>
+    </div>
+
+    <div class="diagnostic__grid" role="list" aria-label="Situations possibles">
+
+      <div class="diagnostic__card" role="listitem" tabindex="0" data-situation="comprendre" data-r data-d="1">
+        <span class="diagnostic__card-index">Situation A</span>
+        <p class="diagnostic__card-text">Le projet démarre mais personne ne parle encore exactement du même produit.</p>
+      </div>
+
+      <div class="diagnostic__card" role="listitem" tabindex="0" data-situation="structurer" data-r data-d="2">
+        <span class="diagnostic__card-index">Situation B</span>
+        <p class="diagnostic__card-text">Le besoin est compris, mais il n'est pas encore traduisible pour les équipes IT.</p>
+      </div>
+
+      <div class="diagnostic__card" role="listitem" tabindex="0" data-situation="concevoir" data-r data-d="3">
+        <span class="diagnostic__card-index">Situation C</span>
+        <p class="diagnostic__card-text">Les spécifications existent, mais elles demandent trop d'interprétation pour être utilisées directement.</p>
+      </div>
+
+    </div>
+
+    <div class="diagnostic__answer" id="diagnostic-answer" aria-live="polite">
+      <span class="diagnostic__answer-label" id="diag-label"></span>
+      <p class="diagnostic__answer-text" id="diag-text"></p>
+      <div class="diagnostic__answer-steps" id="diag-steps"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S4, LES TROIS ÉTAPES
+     Chaque étape : texte + artefact SVG + révélation
+════════════════════════════════════════════════════════════ -->
+<div class="etapes" aria-label="Les trois étapes de la méthode AYTIS">
+<div class="etapes__spine">
+
+<!-- ÉTAPE 01 — COMPRENDRE -->
+<section class="etape etape--comp" id="etape-comprendre">
+  <div class="etape__inner container">
+
+    <div class="etape__left">
+      <div class="etape__step-marker" data-r>
+        <div class="etape__step-num">01</div>
+        <div class="etape__step-line"></div>
+      </div>
+
+      <span class="etape__overline" data-r>Étape 01 · Comprendre</span>
+
+      <h2 class="etape__title" data-r data-d="1">
+        Vos besoins<br>enfin formulables.
+      </h2>
+
+      <p class="etape__body" data-r data-d="2">
+        Comprendre le besoin réel, pas le besoin exprimé. AYTIS investit dans cette étape parce qu'un besoin mal compris se retrouve dans chaque livrable jusqu'à la fin du projet. Les attentes implicites deviennent explicites. Les désaccords silencieux deviennent visibles.
+      </p>
+
+      <div class="etape__livrables" data-r data-d="3">
+        <span class="etape__livrables-label">Ce que cette étape produit</span>
+        <div class="etape__livrable-list">
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Parcours utilisateurs documentés
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Cartographies de processus
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Synthèses d'ateliers
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Expressions de besoin formalisées
+          </div>
+        </div>
+      </div>
+
+      <div class="etape__reveal" data-r data-d="4">
+        <p class="etape__reveal-q">Ce que cette étape change :</p>
+        <p class="etape__reveal-a">Les parties prenantes cessent de décrire des solutions. Elles décrivent des besoins. La différence conditionne tout ce qui suit.</p>
+      </div>
+    </div>
+
+    <!-- Artefact : Parcours utilisateur schématique -->
+    <div class="etape__right" data-r data-d="2">
+      <div class="etape__artifact">
+        <div class="artifact__watermark" aria-hidden="true">01</div>
+        <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma de parcours utilisateur">
+          <!-- Titre interne -->
+          <text x="24" y="36" font-family="'JetBrains Mono', monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.5" text-anchor="start">PARCOURS UTILISATEUR · AVANT AYTIS</text>
+
+          <!-- Ligne de progression -->
+          <line x1="60" y1="120" x2="460" y2="120" stroke="#D6D0C8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+          <!-- Nœuds du parcours -->
+          <!-- Nœud 1 : Besoin implicite -->
+          <circle cx="80" cy="120" r="20" fill="rgba(27,58,92,.08)" stroke="#1B3A5C" stroke-width="1.5"/>
+          <text x="80" y="124" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="#1B3A5C" font-weight="500">USR</text>
+          <text x="80" y="152" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#9CA3AF">Besoin</text>
+          <text x="80" y="164" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#9CA3AF">implicite</text>
+
+          <!-- Losange friction 1 -->
+          <polygon points="158,120 172,107 186,120 172,133" fill="rgba(140,109,63,.12)" stroke="#8C6D3F" stroke-width="1.5"/>
+          <text x="172" y="148" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9" fill="#8C6D3F">friction</text>
+
+          <!-- Nœud 2 : Atelier -->
+          <circle cx="260" cy="120" r="20" fill="rgba(27,58,92,.08)" stroke="#1B3A5C" stroke-width="1.5"/>
+          <text x="260" y="124" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="#1B3A5C" font-weight="500">WRK</text>
+          <text x="260" y="152" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#9CA3AF">Atelier</text>
+          <text x="260" y="164" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#9CA3AF">cadrage</text>
+
+          <!-- Losange friction 2 -->
+          <polygon points="334,120 348,107 362,120 348,133" fill="rgba(140,109,63,.12)" stroke="#8C6D3F" stroke-width="1.5"/>
+          <text x="348" y="148" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9" fill="#8C6D3F">friction</text>
+
+          <!-- Nœud 3 : Besoin exprimé -->
+          <circle cx="440" cy="120" r="20" fill="rgba(15,76,53,.08)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="440" y="124" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="#0F4C35" font-weight="500">OUT</text>
+          <text x="440" y="152" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#9CA3AF">Besoin</text>
+          <text x="440" y="164" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#9CA3AF">documenté</text>
+
+          <!-- Zone résultat AYTIS -->
+          <rect x="24" y="196" width="472" height="80" rx="4" fill="rgba(15,76,53,.05)" stroke="rgba(15,76,53,.2)" stroke-width="1"/>
+          <text x="36" y="218" font-family="'JetBrains Mono', monospace" font-size="8" fill="#0F4C35" letter-spacing="1" text-anchor="start">SORTIE AYTIS</text>
+          <text x="36" y="238" font-family="-apple-system, sans-serif" font-size="13" fill="#2C2925" font-weight="500" text-anchor="start">Parcours documenté · Frictions identifiées · Règles implicites rendues explicites</text>
+          <text x="36" y="258" font-family="-apple-system, sans-serif" font-size="12" fill="#4A5568" text-anchor="start">Base vérifiable avant toute structuration fonctionnelle</text>
+        </svg>
+        <div class="artifact__legend" aria-hidden="true">
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--navy);opacity:.5"></div>
+            Étape utilisateur
+          </div>
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--gold);opacity:.7;border-radius:2px;transform:rotate(45deg);width:7px;height:7px"></div>
+            Point de friction
+          </div>
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--forest);opacity:.5"></div>
+            Livrable AYTIS
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ÉTAPE 02 — STRUCTURER -->
+<section class="etape etape--alt etape--stru" id="etape-structurer">
+  <div class="etape__inner container">
+
+    <div class="etape__left">
+      <div class="etape__step-marker" data-r>
+        <div class="etape__step-num">02</div>
+        <div class="etape__step-line"></div>
+      </div>
+
+      <span class="etape__overline" data-r>Étape 02 · Structurer</span>
+
+      <h2 class="etape__title" data-r data-d="1">
+        Vos équipes IT<br>travaillent du premier jour.
+      </h2>
+
+      <p class="etape__body" data-r data-d="2">
+        Transformer les besoins compris en cadre de travail exploitable. Story Mapping, architecture fonctionnelle, priorisation. Les équipes de développement reçoivent des specs utilisables sans reformulation ni réunion de clarification supplémentaire.
+      </p>
+
+      <div class="etape__livrables" data-r data-d="3">
+        <span class="etape__livrables-label">Ce que cette étape produit</span>
+        <div class="etape__livrable-list">
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Story Maps priorisées
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Vision produit partagée
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Backlog fonctionnel structuré
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Cartographies fonctionnelles
+          </div>
+        </div>
+      </div>
+
+      <div class="etape__reveal" data-r data-d="4">
+        <p class="etape__reveal-q">Ce que cette étape change :</p>
+        <p class="etape__reveal-a">Métier et IT regardent la même représentation. Les arbitrages de périmètre deviennent objectifs. Les priorités s'établissent sur une base visible, pas sous pression.</p>
+      </div>
+    </div>
+
+    <!-- Artefact : Story Map schématique -->
+    <div class="etape__right" data-r data-d="2">
+      <div class="etape__artifact">
+        <div class="artifact__watermark" aria-hidden="true">02</div>
+        <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma Story Map">
+          <text x="24" y="36" font-family="'JetBrains Mono', monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.5">STORY MAP · ARCHITECTURE FONCTIONNELLE</text>
+
+          <!-- Ligne épics -->
+          <rect x="24" y="52" width="472" height="1" fill="#D6D0C8"/>
+          <text x="24" y="48" font-family="'JetBrains Mono', monospace" font-size="8" fill="#8C6D3F" letter-spacing="1">ÉPICS</text>
+
+          <!-- Épic 1 -->
+          <rect x="24" y="56" width="136" height="36" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+          <text x="92" y="79" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Authentification</text>
+
+          <!-- Épic 2 -->
+          <rect x="172" y="56" width="136" height="36" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+          <text x="240" y="79" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Gestion</text>
+
+          <!-- Épic 3 -->
+          <rect x="320" y="56" width="176" height="36" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+          <text x="408" y="79" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Reporting</text>
+
+          <!-- Ligne user stories -->
+          <rect x="24" y="110" width="472" height="1" fill="#D6D0C8" stroke-dasharray="none"/>
+          <text x="24" y="106" font-family="'JetBrains Mono', monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">USER STORIES</text>
+
+          <!-- US sous Authentification -->
+          <rect x="24" y="116" width="60" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="54" y="134" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#4A5568">#US-001</text>
+          <rect x="94" y="116" width="66" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="127" y="134" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#4A5568">#US-002</text>
+
+          <!-- US priorité haute (bordure or) -->
+          <rect x="172" y="116" width="62" height="28" rx="4" fill="#F7F4EF" stroke="#8C6D3F" stroke-width="2"/>
+          <text x="203" y="134" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#8C6D3F" font-weight="600">#US-014</text>
+
+          <rect x="244" y="116" width="60" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="274" y="134" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#4A5568">#US-008</text>
+
+          <rect x="320" y="116" width="60" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="350" y="134" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#4A5568">#US-012</text>
+          <rect x="390" y="116" width="60" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="420" y="134" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#4A5568">#US-013</text>
+
+          <!-- Ligne MVP -->
+          <line x1="24" y1="164" x2="496" y2="164" stroke="#8C6D3F" stroke-width="1" stroke-dasharray="6 4"/>
+          <rect x="388" y="155" width="108" height="18" rx="2" fill="rgba(140,109,63,.1)"/>
+          <text x="442" y="168" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8C6D3F" letter-spacing=".5">MVP BOUNDARY</text>
+
+          <!-- US V2 (sous la ligne MVP) -->
+          <rect x="24" y="174" width="60" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" opacity=".5"/>
+          <text x="54" y="192" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#9CA3AF">#US-003</text>
+          <rect x="94" y="174" width="66" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" opacity=".5"/>
+          <text x="127" y="192" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#9CA3AF">#US-004</text>
+          <rect x="172" y="174" width="62" height="28" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" opacity=".5"/>
+          <text x="203" y="192" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="9.5" fill="#9CA3AF">#US-009</text>
+
+          <!-- Zone résultat -->
+          <rect x="24" y="220" width="472" height="72" rx="4" fill="rgba(140,109,63,.05)" stroke="rgba(140,109,63,.2)" stroke-width="1"/>
+          <text x="36" y="242" font-family="'JetBrains Mono', monospace" font-size="8" fill="#8C6D3F" letter-spacing="1">SORTIE AYTIS</text>
+          <text x="36" y="262" font-family="-apple-system, sans-serif" font-size="13" fill="#2C2925" font-weight="500">Architecture visible · MVP délimité · Priorisation arbitrable</text>
+          <text x="36" y="278" font-family="-apple-system, sans-serif" font-size="12" fill="#4A5568">Métier et IT partagent la même représentation sans interprétation</text>
+        </svg>
+        <div class="artifact__legend" aria-hidden="true">
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--navy);opacity:.5;border-radius:2px"></div>
+            Épics fonctionnels
+          </div>
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--gold);opacity:.7;border-radius:2px"></div>
+            Priorité haute
+          </div>
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--line);border-radius:2px"></div>
+            V2 post-MVP
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ÉTAPE 03 — CONCEVOIR -->
+<section class="etape etape--conc" id="etape-concevoir">
+  <div class="etape__inner container">
+
+    <div class="etape__left">
+      <div class="etape__step-marker" data-r>
+        <div class="etape__step-num">03</div>
+        <div class="etape__step-line"></div>
+      </div>
+
+      <span class="etape__overline" data-r>Étape 03 · Concevoir</span>
+
+      <h2 class="etape__title" data-r data-d="1">
+        Vos décisions<br>prises au bon moment.
+      </h2>
+
+      <p class="etape__body" data-r data-d="2">
+        Construire la solution adaptée aux enjeux métier. Conception fonctionnelle, formalisation des règles métier, spécifications. Chaque livrable est conçu pour être utilisé directement : sans réinterprétation, sans reformulation. L'équipe de développement démarre sans avoir besoin de deviner.
+      </p>
+
+      <div class="etape__livrables" data-r data-d="3">
+        <span class="etape__livrables-label">Ce que cette étape produit</span>
+        <div class="etape__livrable-list">
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            User Stories non-ambiguës
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Maquettes annotées
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Règles de gestion formalisées
+          </div>
+          <div class="etape__livrable-item">
+            <div class="etape__livrable-arrow" aria-hidden="true"></div>
+            Critères d'acceptation vérifiables
+          </div>
+        </div>
+      </div>
+
+      <div class="etape__reveal" data-r data-d="4">
+        <p class="etape__reveal-q">Ce que cette étape change :</p>
+        <p class="etape__reveal-a">Une spécification AYTIS n'est pas un document qui décrit ce qu'il faut faire. C'est un document qui permet de le faire. La différence est fondamentale. Elle conditionne la fluidité de tout le développement.</p>
+      </div>
+    </div>
+
+    <!-- Artefact : User Story Enterprise Grade -->
+    <div class="etape__right" data-r data-d="2">
+      <div class="etape__artifact">
+        <div class="artifact__watermark" aria-hidden="true">03</div>
+        <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Exemple de User Story Enterprise Grade">
+          <text x="24" y="36" font-family="'JetBrains Mono', monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.5">USER STORY · ENTERPRISE GRADE</text>
+
+          <!-- Header carte US -->
+          <rect x="24" y="48" width="472" height="44" rx="4" fill="#0D0C0A"/>
+          <text x="40" y="70" font-family="'JetBrains Mono', monospace" font-size="10" fill="#6EE7B7" letter-spacing=".5" font-weight="500">#US-014</text>
+          <text x="112" y="68" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,.3)" letter-spacing=".5">Gestion des demandes de congés</text>
+          <rect x="416" y="60" width="68" height="18" rx="2" fill="rgba(110,231,183,.1)" stroke="rgba(110,231,183,.2)" stroke-width="1"/>
+          <text x="450" y="73" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="#6EE7B7" letter-spacing=".5">VALIDÉE</text>
+
+          <!-- Corps US -->
+          <rect x="24" y="100" width="472" height="60" rx="0" fill="rgba(27,58,92,.04)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray=""/>
+          <text x="40" y="122" font-family="'JetBrains Mono', monospace" font-size="8" fill="#8C6D3F" letter-spacing="1">RÔLE</text>
+          <text x="40" y="140" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2C2925" font-weight="500">En tant que collaborateur, je souhaite soumettre une demande de congés</text>
+          <text x="40" y="155" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2C2925" font-weight="500">afin d'être désigné sur les créneaux compatibles avec mon agenda.</text>
+
+          <!-- Critères d'acceptation -->
+          <text x="40" y="186" font-family="'JetBrains Mono', monospace" font-size="8" fill="#9CA3AF" letter-spacing="1">CRITÈRES D'ACCEPTATION</text>
+
+          <!-- Critère 1 -->
+          <rect x="40" y="196" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="58" y="206" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 1 : La validation échoue si le collaborateur a déjà</text>
+          <text x="58" y="221" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">un congé validé sur la même période.</text>
+
+          <!-- Critère 2 -->
+          <rect x="40" y="234" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="58" y="244" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 2 : Un email de confirmation est envoyé dans les 60</text>
+          <text x="58" y="259" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">secondes suivant la validation.</text>
+
+          <!-- Critère 3 -->
+          <rect x="40" y="272" width="12" height="12" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+          <text x="58" y="282" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">Critère 3 : Si le solde de congés est insuffisant, la demande</text>
+          <text x="58" y="297" font-family="-apple-system, sans-serif" font-size="12" fill="#2C2925">est rejetée avec le code #ERR-SOLDE.</text>
+
+          <!-- Métadonnées -->
+          <rect x="24" y="316" width="472" height="32" rx="4" fill="var(--bg2,#EDE9E1)" stroke="#D6D0C8" stroke-width="1"/>
+          <text x="40" y="336" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#9CA3AF">Épic : Gestion congés  ·  Sprint : 2  ·  Complexité : 5 pts  ·  Lié : #US-012, #US-015</text>
+        </svg>
+        <div class="artifact__legend" aria-hidden="true">
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--dark)"></div>
+            Header tracé
+          </div>
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--forest);opacity:.5;border-radius:2px"></div>
+            Critère vérifiable
+          </div>
+          <div class="artifact__legend-item">
+            <div class="artifact__legend-dot" style="background:var(--bg2);border:1px solid var(--line)"></div>
+            Méta-données
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</div><!-- /etapes__spine -->
+</div><!-- /etapes -->
+
+<!-- ══════════════════════════════════════════════════════════
+     S5, FLUX DE TRANSFORMATION INTERACTIF
+     Les 3 étapes comme un système · Hover = détail
+════════════════════════════════════════════════════════════ -->
+<section class="flux" aria-label="Flux de transformation AYTIS">
+  <div class="flux__inner">
+
+    <div class="flux__header" data-r>
+      <span class="flux__overline">La démarche comme système</span>
+      <h2 class="flux__title">
+        D'un besoin flou à une solution<br><em>directement exploitable.</em>
+      </h2>
+    </div>
+
+    <div class="flux__schema" id="flux-schema" data-r data-d="1" role="list" aria-label="Les trois étapes du flux de transformation">
+
+      <!-- Node COMPRENDRE -->
+      <div class="flux__node flux__node--comp" data-node="comp" role="listitem" tabindex="0" aria-label="Comprendre — cliquer pour les détails">
+        <span class="flux__node-label">Étape 01</span>
+        <h3 class="flux__node-title">Comprendre</h3>
+        <p class="flux__node-sub">Ateliers · Usages · Irritants · Règles implicites</p>
+        <div class="flux__node-deliverables">
+          <span class="flux__node-del">Parcours utilisateurs</span>
+          <span class="flux__node-del">Cartographies processus</span>
+          <span class="flux__node-del">Expressions de besoin</span>
+        </div>
+      </div>
+
+      <!-- Flèche 1→2 -->
+      <div class="flux__arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M4 10h12M11 5l5 5-5 5" stroke="#8C6D3F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <!-- Node STRUCTURER -->
+      <div class="flux__node flux__node--stru" data-node="stru" role="listitem" tabindex="0" aria-label="Structurer — cliquer pour les détails">
+        <span class="flux__node-label">Étape 02</span>
+        <h3 class="flux__node-title">Structurer</h3>
+        <p class="flux__node-sub">Story Map · Vision produit · Priorisation</p>
+        <div class="flux__node-deliverables">
+          <span class="flux__node-del">Story Maps priorisées</span>
+          <span class="flux__node-del">Vision produit</span>
+          <span class="flux__node-del">Backlog structuré</span>
+        </div>
+      </div>
+
+      <!-- Flèche 2→3 -->
+      <div class="flux__arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M4 10h12M11 5l5 5-5 5" stroke="#8C6D3F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <!-- Node CONCEVOIR -->
+      <div class="flux__node flux__node--conc" data-node="conc" role="listitem" tabindex="0" aria-label="Concevoir — cliquer pour les détails">
+        <span class="flux__node-label">Étape 03</span>
+        <h3 class="flux__node-title">Concevoir</h3>
+        <p class="flux__node-sub">Specs · Maquettes · Règles métier</p>
+        <div class="flux__node-deliverables">
+          <span class="flux__node-del">User Stories</span>
+          <span class="flux__node-del">Maquettes annotées</span>
+          <span class="flux__node-del">Critères d'acceptation</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Barre de clarté progressive -->
+    <div class="flux__clarity-wrap" data-r data-d="2" aria-label="Indicateur de clarté progressive">
+      <span class="flux__clarity-label">Clarté du projet</span>
+      <div class="flux__clarity-track">
+        <div class="flux__clarity-bar" id="flux-clarity-bar"></div>
+      </div>
+      <span class="flux__clarity-pct" id="flux-clarity-pct">—</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S6, PREUVE CONCRÈTE
+     Ce qu'une spec AYTIS permet vs une spec standard
+════════════════════════════════════════════════════════════ -->
+<section class="preuve" aria-label="Preuve concrète — la différence d'un livrable AYTIS">
+  <div class="preuve__inner">
+
+    <div class="preuve__head" data-r>
+      <span class="overline">La différence visible</span>
+      <h2>Ce qu'un livrable AYTIS permet.</h2>
+      <p>Une spécification n'est pas un document qui décrit ce qu'il faut faire. C'est un document qui permet de le faire. La nuance est tout.</p>
+    </div>
+
+    <div class="preuve__layout">
+
+      <div class="preuve__left" data-r data-d="1">
+        <p class="preuve__tension">
+          Ce que l'équipe de développement fait<br>
+          <em>quand une spec est ambiguë.</em>
+        </p>
+        <p class="preuve__desc">
+          En l'absence de précision, l'équipe technique invente. Elle prend des décisions par défaut que le métier n'a pas validées. Ces décisions s'accumulent, créent des incohérences, et finissent par exiger des relivraisons coûteuses.
+        </p>
+
+        <div class="preuve__contrast">
+          <div class="preuve__contrast-row">
+            <div class="preuve__contrast-bad">
+              <span class="preuve__contrast-bad-label">Spec standard</span>
+              « Le collaborateur peut soumettre une demande. »
+            </div>
+            <div class="preuve__contrast-good">
+              <span class="preuve__contrast-good-label">Spec AYTIS</span>
+              Critère 1 : La validation échoue si le collaborateur a déjà un congé validé sur la même période.
+            </div>
+          </div>
+          <div class="preuve__contrast-row">
+            <div class="preuve__contrast-bad">
+              <span class="preuve__contrast-bad-label">Spec standard</span>
+              « Un email de confirmation est envoyé. »
+            </div>
+            <div class="preuve__contrast-good">
+              <span class="preuve__contrast-good-label">Spec AYTIS</span>
+              Critère 2 : L'email est envoyé dans les 60 secondes. Si l'envoi échoue, l'action est consignée en log.
+            </div>
+          </div>
+          <div class="preuve__contrast-row">
+            <div class="preuve__contrast-bad">
+              <span class="preuve__contrast-bad-label">Spec standard</span>
+              « Les zones géographiques sont gérées. »
+            </div>
+            <div class="preuve__contrast-good">
+              <span class="preuve__contrast-good-label">Spec AYTIS</span>
+              Critère 3 : Si le solde est insuffisant, la demande est rejetée avec le code #ERR-SOLDE.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="preuve__right" data-r data-d="2">
+        <div class="preuve__doc">
+          <div class="preuve__doc-header">
+            <span class="preuve__doc-id">#US-014 · Gestion des demandes de congés</span>
+            <span class="preuve__doc-status">Projet RH · Sprint 2</span>
+          </div>
+          <div class="preuve__doc-body">
+            <span class="preuve__doc-role-label">En tant que</span>
+            <p class="preuve__doc-role-text">
+              En tant que collaborateur, je souhaite soumettre une demande de congés afin qu'elle soit transmise à mon responsable pour validation dans les délais requis.
+            </p>
+            <span class="preuve__doc-criteria-label">Critères d'acceptation</span>
+            <div class="preuve__doc-criterion">
+              <div class="criterion-check done" aria-label="Vérifié"></div>
+              La validation échoue si le collaborateur a déjà un congé validé sur la même période. Code : #ERR-OVERLAP.
+            </div>
+            <div class="preuve__doc-criterion">
+              <div class="criterion-check done" aria-label="Vérifié"></div>
+              Une notification est envoyée au responsable dans les 60 secondes suivant la soumission. Échec → log #LOG-NOTIF.
+            </div>
+            <div class="preuve__doc-criterion">
+              <div class="criterion-check done" aria-label="Vérifié"></div>
+              Si le solde de congés disponible est insuffisant, la demande est rejetée avec code #ERR-SOLDE.
+            </div>
+          </div>
+          <div class="preuve__doc-meta">
+            <div class="preuve__doc-meta-item">Épic <span class="preuve__doc-meta-val">Disponibilités</span></div>
+            <div class="preuve__doc-meta-item">Sprint <span class="preuve__doc-meta-val">3</span></div>
+            <div class="preuve__doc-meta-item">Complexité <span class="preuve__doc-meta-val">5 pts</span></div>
+            <div class="preuve__doc-meta-item">Liée à <span class="preuve__doc-meta-val">#US-012, #US-015</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S7, ENGAGEMENTS TRANSVERSAUX
+     3 piliers qui traversent les 3 étapes
+════════════════════════════════════════════════════════════ -->
+<section class="engagements" aria-label="Engagements transversaux AYTIS">
+  <div class="engagements__inner">
+
+    <div class="engagements__head" data-r>
+      <span class="overline">Tout au long de la mission</span>
+      <h2>Trois engagements qui ne varient pas.</h2>
+      <p>Quelle que soit l'étape d'entrée, ces principes structurent chaque intervention.</p>
+    </div>
+
+    <div class="engagements__grid">
+
+      <div class="engagement-card engagement-card--align" data-r data-d="1">
+        <span class="engagement-card__num">01</span>
+        <h3 class="engagement-card__title">Alignement tout au long</h3>
+        <p class="engagement-card__body">
+          Décisions tracées, arbitrages documentés, cohérence maintenue entre toutes les parties prenantes, du premier atelier à la livraison. Six mois après, les choix restent retrouvables et leur logique demeure lisible.
+        </p>
+      </div>
+
+      <div class="engagement-card engagement-card--exploit" data-r data-d="2">
+        <span class="engagement-card__num">02</span>
+        <h3 class="engagement-card__title">Exploitabilité garantie</h3>
+        <p class="engagement-card__body">
+          Chaque livrable est conçu pour être utilisé directement : sans réinterprétation, sans reformulation, sans réunion de clarification supplémentaire. L'équipe de développement reçoit un outil, pas un document à lire.
+        </p>
+      </div>
+
+      <div class="engagement-card engagement-card--ia" data-r data-d="3">
+        <span class="engagement-card__num">03</span>
+        <h3 class="engagement-card__title">Approche augmentée par l'IA</h3>
+        <p class="engagement-card__body">
+          AYTIS combine expertise métier, méthodes éprouvées et intelligence artificielle pour améliorer la qualité et la cohérence des travaux. L'IA est un levier de rigueur, jamais un argument de vente, jamais un raccourci.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S8, CTA FINAL
+════════════════════════════════════════════════════════════ -->
+<section class="cta-final" aria-label="Contact AYTIS">
+  <div class="cta-final__inner">
+    <span class="cta-final__overline" data-r>Votre projet nécessite cette approche ?</span>
+    <h2 class="cta-final__title" data-r data-d="1">Parlons-en.</h2>
+    <p class="cta-final__sub" data-r data-d="2">
+      Prenons le temps de comprendre votre projet avant d'envisager quoi que ce soit.
+    </p>
+    <div class="cta-final__actions" data-r data-d="3">
+      <a href="/contact" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="/cas-clients" class="btn btn--s">Voir les cas clients</a>
+    </div>
+    <p class="cta-final__sig" data-r data-d="4">
+      Comprendre<span class="cta-final__sig-dot">·</span>Structurer<span class="cta-final__sig-dot">·</span>Concevoir
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Cabinet de conseil et d'AMOA : comprendre, structurer et concevoir des projets informatiques réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="/approche" class="footer__link current">Approche</a>
+        <a href="/expertises" class="footer__link">Expertises</a>
+        <a href="/cas-clients" class="footer__link">Cas clients</a>
+        <a href="/fondateur" class="footer__link">Fondateur</a>
+        <a href="/blog" class="footer__link">Blog</a>
+        <a href="/contact" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Île-de-France · sur site ou à distance</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="/mentions-legales" class="footer__link">Mentions légales</a>
+        <a href="/politique-confidentialite" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+
+<script>
+(function(A){
+  'use strict';
+
+  /* ── REVEAL ────────────────────────────────────────────── */
+  A.reveal = function(){
+    var els = document.querySelectorAll('[data-r]');
+    if(!els.length) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }
+      });
+    },{threshold:0.08,rootMargin:'0px 0px -24px 0px'});
+    els.forEach(function(el){ obs.observe(el); });
+  };
+
+  /* ── NAV ───────────────────────────────────────────────── */
+  A.nav = function(){
+    var burger = document.querySelector('.nav__burger');
+    var menu   = document.querySelector('.nav__mobile');
+    var prog   = document.querySelector('.nav__progress');
+    var open   = false;
+    if(burger && menu){
+      burger.addEventListener('click',function(){
+        open = !open;
+        burger.setAttribute('aria-expanded', String(open));burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+        if(open){ menu.hidden = false; document.body.style.overflow = 'hidden'; }
+        else    { menu.hidden = true;  document.body.style.overflow = ''; }
+      });
+      document.addEventListener('keydown',function(e){
+        if(e.key==='Escape'&&open){ open=false; menu.hidden=true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow=''; }
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click',function(){ open=false; menu.hidden=true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow=''; });
+      });
+    }
+    /* Thermomètre de progression */
+    if(prog){
+      var ORDER = ['index','approche','expertises','cas-clients','fondateur','contact'];
+      var v = [];
+      try{ v = JSON.parse(sessionStorage.getItem('aytis_v')||'[]'); } catch(e){}
+      if(v.indexOf('approche') === -1) v.push('approche');
+      try{ sessionStorage.setItem('aytis_v', JSON.stringify(v)); } catch(e){}
+      var mx = -1;
+      v.forEach(function(k){ var i = ORDER.indexOf(k); if(i>mx) mx=i; });
+      if(mx >= 0) prog.style.width = ((mx+1)/ORDER.length*100) + '%';
+    }
+    /* Scroll progress */
+    window.addEventListener('scroll',function(){
+      if(!prog) return;
+      var scrolled = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+    },{ passive:true });
+  };
+
+  /* ── SM05 — RÉVÉLATION MOT PAR MOT ─────────────────────── */
+  A.sm05 = function(){
+    var phrase = 'Les projets qui réussissent ne commencent pas par le code. Ils commencent par la clarté.';
+    var keyWords = ['clarté','code','réussissent'];
+    var el = document.getElementById('sm05-phrase');
+    if(!el) return;
+
+    var words = phrase.split(' ');
+    el.innerHTML = words.map(function(w){
+      var clean = w.replace(/[.,!?]/g,'').toLowerCase();
+      var isKey = keyWords.indexOf(clean) !== -1;
+      return '<span class="sm05__word' + (isKey ? ' key' : '') + '">' + w + ' </span>';
+    }).join('');
+
+    var spans = el.querySelectorAll('.sm05__word');
+    var triggered = false;
+
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting && !triggered){
+          triggered = true;
+          spans.forEach(function(span, i){
+            setTimeout(function(){
+              span.classList.add('visible');
+            }, i * 55);
+          });
+        }
+      });
+    },{ threshold: 0.4 });
+    obs.observe(el);
+  };
+
+  /* ── DIAGNOSTIC INTERACTIF ──────────────────────────────── */
+  A.diagnostic = function(){
+    var cards   = document.querySelectorAll('.diagnostic__card');
+    var answer  = document.getElementById('diagnostic-answer');
+    var label   = document.getElementById('diag-label');
+    var text    = document.getElementById('diag-text');
+    var steps   = document.getElementById('diag-steps');
+    if(!cards.length || !answer) return;
+
+    var DATA = {
+      comprendre: {
+        label: 'Étape 01 : Comprendre',
+        text: 'Le besoin n\'est pas encore partagé. AYTIS intervient en cadrage : ateliers, cartographies, expressions de besoin. Toutes les parties prenantes parlent enfin du même projet.',
+        actives: ['comprendre']
+      },
+      structurer: {
+        label: 'Étape 02 : Structurer',
+        text: 'La compréhension est là mais elle n\'est pas encore traduite pour les équipes IT. AYTIS construit l\'architecture fonctionnelle : Story Map, vision produit, backlog priorisé.',
+        actives: ['structurer','concevoir']
+      },
+      concevoir: {
+        label: 'Étape 03 : Concevoir',
+        text: 'La structure existe mais les spécifications sont encore trop ambiguës. AYTIS formalise les règles métier et rédige les User Stories avec critères d\'acceptation directement utilisables.',
+        actives: ['concevoir']
+      }
+    }
+
+    function activate(sit){
+      cards.forEach(function(c){ c.classList.remove('selected'); });
+      var card = document.querySelector('[data-situation="'+sit+'"]');
+      if(card) card.classList.add('selected');
+
+      var d = DATA[sit];
+      if(!d) return;
+
+      label.textContent = d.label;
+      text.textContent  = d.text;
+      steps.innerHTML = ['comprendre','structurer','concevoir'].map(function(s){
+        var isActive = d.actives.indexOf(s) !== -1;
+        var names = {'comprendre':'Comprendre','structurer':'Structurer','concevoir':'Concevoir'};
+        return '<span class="diagnostic__answer-step' + (isActive ? ' active' : '') + '">' + names[s] + '</span>';
+      }).join('');
+
+      answer.classList.add('visible');
+    }
+
+    cards.forEach(function(card){
+      card.addEventListener('click', function(){
+        activate(card.getAttribute('data-situation'));
+        if(window.matchMedia('(max-width:768px)').matches && answer){
+          answer.scrollIntoView({behavior:'smooth',block:'center'});
+        }
+      });
+      card.addEventListener('keydown', function(e){
+        if(e.key==='Enter'||e.key===' '){ e.preventDefault(); activate(card.getAttribute('data-situation')); }
+      });
+    });
+
+    /* Affichage par défaut : Situation A, dès le chargement — pas besoin de cliquer pour voir le bloc explicatif au scroll */
+    activate('comprendre');
+  };
+
+  /* ── FLUX INTERACTIF ────────────────────────────────────── */
+  A.flux = function(){
+    var nodes    = document.querySelectorAll('.flux__node');
+    var bar      = document.getElementById('flux-clarity-bar');
+    var pct      = document.getElementById('flux-clarity-pct');
+    if(!nodes.length) return;
+
+    var CLARITY = { 'comp':'33%', 'stru':'66%', 'conc':'100%' };
+
+    function activate(id){
+      nodes.forEach(function(n){ n.classList.remove('active'); });
+      var node = document.querySelector('[data-node="'+id+'"]');
+      if(node) node.classList.add('active');
+      if(bar){
+        bar.style.width = CLARITY[id] || '0%';
+        if(id==='conc'){ pct.textContent = '100%'; pct.classList.add('full'); }
+        else { pct.textContent = CLARITY[id] || '—'; pct.classList.remove('full'); }
+      }
+    }
+
+    nodes.forEach(function(node){
+      node.addEventListener('mouseenter', function(){ activate(node.getAttribute('data-node')); });
+      node.addEventListener('click', function(){ activate(node.getAttribute('data-node')); });
+      node.addEventListener('keydown', function(e){
+        if(e.key==='Enter'||e.key===' '){ e.preventDefault(); activate(node.getAttribute('data-node')); }
+      });
+    });
+
+    /* Auto-animation au scroll */
+    var schema = document.getElementById('flux-schema');
+    if(schema){
+      var obs = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){
+            var seq = ['comp','stru','conc'];
+            var i = 0;
+            function step(){
+              if(i < seq.length){ activate(seq[i]); i++; setTimeout(step, 900); }
+            }
+            setTimeout(step, 400);
+            obs.unobserve(schema);
+          }
+        });
+      },{ threshold:0.3 });
+      obs.observe(schema);
+    }
+  };
+
+  /* ── INIT ───────────────────────────────────────────────── */
+  document.addEventListener('DOMContentLoaded', function(){
+    A.reveal();
+    A.nav();
+    A.sm05();
+    A.diagnostic();
+    A.flux();
+  });
+
+})(window.AYTIS = window.AYTIS || {});
+</script>
+
+<script>
+(function(){
+  var linksWrap = document.querySelector('.nav__links');
+  if(!linksWrap) return;
+  var highlight = linksWrap.querySelector('.nav__highlight');
+  var links = Array.prototype.slice.call(linksWrap.querySelectorAll('.nav__link'));
+  var current = linksWrap.querySelector('.nav__link.current');
+
+  function moveTo(el){
+    if(!el || !highlight) return;
+    highlight.style.left = el.offsetLeft + 'px';
+    highlight.style.width = el.offsetWidth + 'px';
+  }
+  function showCurrentOrHide(){
+    if(current){ moveTo(current); linksWrap.classList.add('is-ready'); }
+    else { linksWrap.classList.remove('is-ready'); }
+  }
+
+  if(links.length){
+    showCurrentOrHide();
+    links.forEach(function(link){
+      link.addEventListener('mouseenter', function(){
+        moveTo(link);
+        linksWrap.classList.add('is-ready');
+      });
+    });
+    linksWrap.addEventListener('mouseleave', showCurrentOrHide);
+    window.addEventListener('resize', showCurrentOrHide);
+  }
+
+})();
+</script>
+<script>
+(function(){
+  var navEl = document.querySelector('.nav');
+  if(!navEl) return;
+  var lastY = window.scrollY, ticking = false;
+  function isMenuOpen(){ return document.body.style.overflow === 'hidden'; }
+  var root = document.documentElement;
+  function onScroll(){
+    var y = window.scrollY;
+    var scrolled = y > 40;
+    navEl.classList.toggle('nav--scrolled', scrolled);
+    root.classList.toggle('is-nav-scrolled', scrolled);
+    if(!isMenuOpen()){
+      var hidden = (y > lastY && y > 140);
+      navEl.classList.toggle('nav--hidden', hidden);
+      /* La barre d'onglets sticky s'appuie sur cet état pour recaler sa position */
+      root.classList.toggle('is-nav-hidden', hidden);
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+})();
+</script>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Votre navigateur retient les pages visitées, jusqu'à la fermeture de l'onglet, 
+        et votre clic sur « Compris ». Aucun consentement n'est requis pour cet usage.
+        <a href="/politique-confidentialite#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+
+<style>
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9999;
+  background:var(--dark,#0D0C0A);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:16px 0;
+  animation:cb-slide .35s cubic-bezier(.4,0,.2,1);
+}
+@keyframes cb-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.cookie-banner[hidden]{display:none}
+.cookie-banner__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+}
+.cookie-banner__content{flex:1;min-width:0}
+.cookie-banner__text{
+  font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.55);margin:0;
+}
+.cookie-banner__link{
+  color:var(--gold,#8C6D3F);text-decoration:underline;text-underline-offset:2px;
+  white-space:nowrap;margin-left:6px;
+}
+.cookie-banner__close{
+  flex-shrink:0;
+  background:transparent;color:rgba(255,255,255,.7);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:4px;padding:8px 20px;
+  font-size:12px;font-family:inherit;font-weight:500;letter-spacing:.04em;
+  cursor:pointer;white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.cookie-banner__close:hover{border-color:var(--gold,#8C6D3F);color:#fff}
+@media(max-width:768px){
+  .cookie-banner__inner{padding:0 24px;gap:16px}
+  .cookie-banner__text{font-size:12px}
+}
+</style>
+
+<script>
+(function(){
+  var KEY = 'aytis_cookie_info';
+  var banner = document.getElementById('cookie-banner');
+  var closeBtn = document.getElementById('cookie-close');
+  if(!banner) return;
+  try {
+    if(localStorage.getItem(KEY) === '1') return;
+  } catch(e) {}
+  banner.removeAttribute('hidden');
+  if(closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      banner.setAttribute('hidden','');
+      try { localStorage.setItem(KEY, '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
+
+  /* ── 1. Barre de progression de lecture ─────────────────── */
+  if(!reduce){
+    var bar = document.createElement('div');
+    bar.className = 'wow-progress';
+    document.body.appendChild(bar);
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* ── 2. Compteurs animés ────────────────────────────────── */
+  var COUNTER_SEL = ['.hero__mn','.diff-stat__num','.cas__meta-chiffre',
+                     '.mission-actuelle__stat-num','.hero-ex__mn'];
+  function animateCounter(el){
+    if(el.dataset.wowDone) return;
+    /* on ne touche qu'au premier nœud texte : les suffixes (%, +, ×) restent intacts */
+    var node = null;
+    for(var i=0;i<el.childNodes.length;i++){
+      if(el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim() !== ''){ node = el.childNodes[i]; break; }
+    }
+    if(!node) return;
+    var raw = node.nodeValue.trim();
+    var m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if(!m) return;
+    el.dataset.wowDone = '1';
+    var pre = m[1], target = parseInt(m[2],10), post = m[3];
+    if(reduce){ return; }
+    var dur = 1400, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      node.nodeValue = pre + Math.round(target * eased) + post;
+      if(p < 1){ window.requestAnimationFrame(step); }
+      else { node.nodeValue = pre + target + post; el.classList.add('wow-counted'); }
+    }
+    node.nodeValue = pre + '0' + post;
+    window.requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll(COUNTER_SEL.join(','));
+  if(counters.length && 'IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  /* ── 3. Cartes en relief 3D + halo au curseur ───────────── */
+  var CARD_SEL = ['.cas-dossier','.exp-panel__visual','.engagement-card',
+                  '.modes__card','.clarity-card','.sommaire__item','.autorite-v2__item',
+                  '.synthese__col','.diagnostic__card'];
+  var cards = document.querySelectorAll(CARD_SEL.join(','));
+  cards.forEach(function(card){
+    if(reduce || coarse) return;
+    card.classList.add('wow-tilt');
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.classList.add('is-tilting');
+      var rx = (0.5 - py) * 7;   /* inclinaison volontairement contenue */
+      var ry = (px - 0.5) * 7;
+      card.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(6px)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.classList.remove('is-tilting');
+      card.style.transform = 'perspective(1100px) rotateX(0) rotateY(0) translateZ(0)';
+    });
+  });
+
+  /* ── 4. Projecteur sur les sections sombres ─────────────── */
+  var SPOT_SEL = ['.mv-section','.demarche','.cta-final','.mission-actuelle','.sm05','.hero-f'];
+  document.querySelectorAll(SPOT_SEL.join(',')).forEach(function(sec){
+    if(reduce || coarse) return;
+    sec.classList.add('wow-spot');
+    if(getComputedStyle(sec).position === 'static'){ sec.style.position = 'relative'; }
+    sec.addEventListener('mousemove', function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty('--sx', (e.clientX - r.left)+'px');
+      sec.style.setProperty('--sy', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* ── 5. Fil conducteur du parcours (page Fondateur) ─────── */
+  var jalons = document.querySelectorAll('.jalon');
+  if(jalons.length > 1 && !reduce){
+    var host = jalons[0].parentNode;
+    if(getComputedStyle(host).position === 'static'){ host.style.position = 'relative'; }
+    var spine = document.createElement('div');
+    spine.className = 'wow-spine';
+    var fill = document.createElement('div');
+    fill.className = 'wow-spine__fill';
+    spine.appendChild(fill);
+    host.appendChild(spine);
+    var st = false;
+    window.addEventListener('scroll', function(){
+      if(st) return; st = true;
+      window.requestAnimationFrame(function(){
+        var r = host.getBoundingClientRect();
+        var total = r.height - window.innerHeight*0.4;
+        var done = Math.min(Math.max(-r.top + window.innerHeight*0.6, 0), total);
+        fill.style.height = (total > 0 ? (done/total)*100 : 0) + '%';
+        st = false;
+      });
+    }, {passive:true});
+  }
+
+
+  /* ── 7. Apparition en cascade des éléments révélés ──────── */
+  if('IntersectionObserver' in window){
+    var groups = new WeakMap();
+    var ro = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target;
+        var parent = el.parentNode;
+        var idx = groups.get(el);
+        if(idx === undefined){
+          var sibs = Array.prototype.filter.call(parent.children, function(s){ return s.hasAttribute && s.hasAttribute('data-r'); });
+          idx = sibs.indexOf(el); if(idx < 0) idx = 0;
+          groups.set(el, idx);
+        }
+        setTimeout(function(){ el.classList.add('on'); }, Math.min(idx,6) * 90);
+        ro.unobserve(el);
+      });
+    }, {threshold:0.06, rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-r]').forEach(function(el){ ro.observe(el); });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+</html>

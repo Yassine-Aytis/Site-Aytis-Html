@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="blog">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet informatique validé, mais est-il vraiment compris ?</title>
+  <meta name="description" content="Un cahier des charges validé ne prouve pas que tout le monde a compris le même projet. La méthode, un cas d’usage et les questions à poser en réunion.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/blog/projet-informatique-mal-cadre">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Projet informatique validé, mais est-il vraiment compris ?">
+  <meta property="og:description" content="Un cahier des charges validé ne prouve pas que tout le monde a compris le même projet. La méthode, un cas d’usage et les questions à poser en réunion.">
+  <meta property="og:url" content="https://www.aytis.fr/blog/projet-informatique-mal-cadre">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projet informatique validé, mais est-il vraiment compris ?">
+  <meta name="twitter:description" content="Un cahier des charges validé ne prouve pas que tout le monde a compris le même projet. La méthode, un cas d’usage et les questions à poser en réunion.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta property="article:published_time" content="2026-12-28">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/blog/blog.css?v=82923d0b63">
+  <noscript><style>[data-r]{opacity:1;filter:none;transform:none}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Votre projet informatique est validé. Mais est-il vraiment compris ?",
+  "description": "Un cahier des charges validé ne prouve pas que tout le monde a compris le même projet. La méthode, un cas d’usage et les questions à poser en réunion.",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "inLanguage": "fr-FR",
+  "url": "https://www.aytis.fr/blog/projet-informatique-mal-cadre",
+  "mainEntityOfPage": "https://www.aytis.fr/blog/projet-informatique-mal-cadre",
+  "image": "https://www.aytis.fr/assets/og-image.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Yassine Bourri",
+    "url": "https://www.aytis.fr/fondateur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AYTIS",
+    "url": "https://www.aytis.fr/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aytis.fr/assets/apple-touch-icon.png"
+    }
+  }
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.aytis.fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.aytis.fr/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Votre projet informatique est validé. Mais est-il vraiment compris ?",
+      "item": "https://www.aytis.fr/blog/projet-informatique-mal-cadre"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+<header class="nav">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="/approche"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="/expertises"  class="nav__link" data-label="Reconnaître">Expertises</a>
+      <a href="/cas-clients" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="/fondateur"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="/blog" class="nav__link current" data-label="Lire">Blog</a>
+      <a href="/contact"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="/contact#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="/approche"    class="nav__mobile-link">Approche</a>
+    <a href="/expertises"  class="nav__mobile-link">Expertises</a>
+    <a href="/cas-clients" class="nav__mobile-link">Cas clients</a>
+    <a href="/fondateur"   class="nav__mobile-link">Fondateur</a>
+    <a href="/blog" class="nav__mobile-link">Blog</a>
+    <a href="/contact"     class="nav__mobile-link">Contact</a>
+    <a href="/contact#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+<main id="main-content" tabindex="-1">
+
+<article>
+<section class="blog-hero" aria-labelledby="titre-page">
+  <div class="blog-hero__inner">
+    <nav class="blog-fil" aria-label="Fil d’Ariane"><ol>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li aria-current="page">Votre projet informatique est validé. Mais est-il vraiment compris ?</li>
+    </ol></nav>
+    
+    <h1 class="blog-hero__title" id="titre-page">Votre projet informatique est validé. Mais est-il vraiment compris ?</h1>
+    <p class="blog-hero__sub">Un cahier des charges validé ne prouve pas que tout le monde a compris le même projet. La méthode, un cas d’usage et les questions à poser en réunion.</p>
+    <p class="blog-hero__meta">Publié le <time datetime="2026-12-28">28 décembre 2026</time> · Par <a href="/fondateur">Yassine Bourri</a></p>
+  </div>
+</section>
+<nav class="blog-sommaire" aria-labelledby="titre-sommaire">
+  <div class="blog-sommaire__inner">
+    <p class="blog-sommaire__titre" id="titre-sommaire">Dans cet article</p>
+    <ol class="blog-sommaire__liste">
+      <li><a href="#valide-ne-veut-pas-dire-compris">Validé ne veut pas dire compris</a></li>
+      <li><a href="#comprendre-le-projet-ensemble">Comprendre le projet ensemble</a></li>
+      <li><a href="#partir-du-terrain">Partir du terrain</a></li>
+      <li><a href="#le-role-de-l-ia-et-de-l-amoa">Le rôle de l’IA et de l’AMOA</a></li>
+      <li><a href="#cas-d-usage-prendre-rendez-vous">Cas d’usage : prendre rendez-vous</a></li>
+      <li><a href="#les-questions-a-poser-en-reunion">Les questions à poser en réunion</a></li>
+    </ol>
+  </div>
+</nav>
+
+<div class="blog-corps">
+<p>Le cahier des charges est signé, le budget est accordé et l’équipe attend le feu vert. Tout semble prêt. Pourtant, quelques mois plus tard, la direction découvre un logiciel qui ne répond pas vraiment à ses attentes, et les utilisateurs continuent de travailler avec leurs tableurs.</p>
+<p>Dans cette situation, personne n’a forcément commis d’erreur. Chacun a validé le même document, mais en a compris une version différente. Avant de lancer les développements, il faut donc se poser deux questions. Avons-nous tous compris le même projet ? Sommes-nous prêts à le construire ?</p>
+<p>Voici comment y répondre, avec un cas d’usage pour illustrer la démarche.</p>
+<h2 id="valide-ne-veut-pas-dire-compris">Validé ne veut pas dire compris</h2>
+<p>Une validation confirme qu’un document a été relu et accepté. Elle ne garantit pas que la direction, les métiers et l’équipe informatique lui donnent le même sens. Des expressions comme « simplifier les démarches » ou « améliorer le suivi » mettent facilement tout le monde d’accord, car chacun peut y voir ses propres attentes.</p>
+<p>Le problème est courant. Dans <a href="https://arxiv.org/abs/1611.10288">une étude menée auprès de 228 organisations</a> de dix pays, les demandes incomplètes ou cachées arrivent en tête des difficultés rencontrées pour définir les besoins.</p>
+<p>Un objectif clair ne suffit pas non plus, si les règles restent à écrire. Le logiciel Louvois, par exemple, devait gérer la paie des militaires avec un seul outil. Selon la Cour des comptes, <a href="https://www.vie-publique.fr/files/rapport/pdf/276699.pdf">les règles de calcul n’ont jamais été décrites en détail</a>. Les erreurs ont été évaluées à 465 millions d’euros pour la seule année 2012, même si d’autres causes, humaines et techniques, ont aussi joué.</p>
+<p>Il faut donc avancer dans l’ordre : comprendre ensemble, puis préciser.</p>
+<h2 id="comprendre-le-projet-ensemble">Comprendre le projet ensemble</h2>
+<p>La première étape consiste à réunir les personnes concernées autour de quelques questions simples. À quoi sert le projet ? À qui s’adresse-t-il ? Quels besoins doit-il couvrir ? Quels gains en attend-on ? Quelles contraintes doit-il respecter ?</p>
+<p>AYTIS rassemble les réponses dans un Vision Board, un support de synthèse adapté du <a href="https://www.romanpichler.com/blog/the-product-vision-board/">modèle de Roman Pichler</a>. La vision <a href="/approche#etape-comprendre">se construit avec les participants</a>, se partage avec ceux qui n’étaient pas présents, puis se valide. Comme elle tient en peu de mots, les désaccords apparaissent plus facilement.</p>
+<p>Les gains attendus méritent une attention particulière. « Améliorer le service » ne se mesure pas. « Réduire de moitié le délai de réponse en six mois » se vérifie, à condition de connaître le délai actuel.</p>
+<p>Une note de cadrage complète ensuite cette vision. Elle présente le budget, les risques, les solutions possibles et les grandes étapes, afin que la direction puisse décider en connaissance de cause.</p>
+<h2 id="partir-du-terrain">Partir du terrain</h2>
+<p>Une fois la vision partagée, on est souvent tenté de dresser la liste des écrans. L’AMOA (assistance à maîtrise d’ouvrage), qui fait le lien entre les métiers et les équipes informatiques, préfère partir des utilisateurs. Elle avance ensuite par étapes, et chacune prépare la suivante.</p>
+<ol>
+<li><strong>Les personas.</strong> Chaque profil d’utilisateur est décrit avec ses besoins, ses objectifs et ses difficultés.</li>
+<li><strong>Les parcours.</strong> Pour chaque processus concerné, on décrit le travail tel qu’il se fait aujourd’hui, du début à la fin.</li>
+<li><strong>Les irritants et les évolutions.</strong> On relève ce qui bloque ou fait perdre du temps, puis on cherche avec le métier comment l’améliorer.</li>
+<li><strong>La story map.</strong> Les améliorations deviennent des fonctionnalités, rangées dans l’ordre du travail. Cette carte aide à choisir la <a href="/approche#etape-structurer">première version utile du logiciel</a>, appelée MVP.</li>
+<li><strong>Le DAF, ou dossier d’architecture fonctionnelle.</strong> Il donne la vue d’ensemble : les grandes fonctions, les données et les règles communes.</li>
+<li><strong>Les User Stories.</strong> Elles contiennent l’essentiel des <a href="/expertises#exp-3">spécifications détaillées</a> : le besoin, les règles, les contrôles, les messages et les cas particuliers.</li>
+<li><strong>Le prototype.</strong> Produit avec l’IA à partir des User Stories, il permet au métier d’essayer les écrans et de valider les règles. Les développeurs vérifient ensuite le code et le respect de l’architecture technique.</li>
+</ol>
+<p>À la fin de ce parcours, les développeurs savent ce qu’ils doivent construire et les testeurs savent ce qu’ils doivent vérifier.</p>
+<p>Il n’est pas nécessaire de tout terminer avant de commencer à développer. Nous avançons processus par processus : la vision couvre l’ensemble du projet, tandis que le détail se prépare au fur et à mesure. Cette démarche convient aussi bien à un projet agile qu’à un cycle en V.</p>
+<h2 id="le-role-de-l-ia-et-de-l-amoa">Le rôle de l’IA et de l’AMOA</h2>
+<p>Dans notre pratique, l’IA nous aide à chaque étape, à partir de nos propres modèles de documents. Elle prépare les questions d’un atelier, propose une première version des documents, repère les contradictions et signale les oublis. Elle fait gagner du temps et améliore la qualité des livrables.</p>
+<p>Mais un document bien présenté peut cacher un désaccord. C’est là que l’expérience de l’AMOA fait la différence. Elle met les utilisateurs en confiance, remarque une hésitation et pose la question que personne n’osait poser. Elle aide aussi des services aux priorités différentes à construire une décision commune.</p>
+<p>Le temps gagné grâce à l’IA peut ainsi être consacré à l’essentiel : écouter, échanger et observer le travail sur le terrain.</p>
+<h2 id="cas-d-usage-prendre-rendez-vous">Cas d’usage : prendre rendez-vous</h2>
+<p><em>Cet exemple est fictif.</em></p>
+<p><strong>Le projet validé.</strong> Un réseau de centres de santé veut « permettre aux patients de prendre rendez-vous en ligne ». La phrase est claire, le budget est accordé et tout le monde approuve.</p>
+<p><strong>Ce que chacun a compris.</strong> Avant de lancer les développements, le consultant AMOA rencontre séparément les personnes concernées. La direction souhaite remplir les créneaux restés libres. Les secrétaires espèrent recevoir moins d’appels. Les médecins veulent garder la maîtrise de leur agenda.</p>
+<p><strong>Le désaccord caché.</strong> Ces attentes sont toutes légitimes, mais elles ne conduisent pas au même logiciel. Si tous les créneaux sont ouverts en ligne, les médecins ne peuvent plus garder de place pour les urgences. Si trop peu de créneaux sont proposés, les patients continueront d’appeler.</p>
+<p><strong>La vision commune.</strong> Réunis en atelier, les participants se mettent d’accord : « Un patient peut prendre rendez-vous à toute heure, sur les créneaux que chaque médecin choisit d’ouvrir. » Ils fixent aussi un objectif mesurable : réduire d’un tiers, en six mois, les appels liés aux rendez-vous.</p>
+<p><strong>Ce que montre le terrain.</strong> Le consultant AMOA suit ensuite le parcours d’une secrétaire. Il découvre que la plupart des appels ne servent pas à prendre un rendez-vous, mais à le déplacer. Cet irritant change les priorités : la modification en ligne, d’abord prévue pour plus tard, entre dans le MVP.</p>
+<p><strong>Les règles.</strong> Les User Stories précisent alors le fonctionnement. Jusqu’à quand un patient peut-il déplacer son rendez-vous ? Qui le prévient si le médecin est absent ? Les équipes essaient les réponses dans un prototype, avant le début des développements.</p>
+<p>Sans ce travail, le projet aurait livré un logiciel conforme au document validé, mais les secrétaires auraient continué à répondre au téléphone.</p>
+<h2 id="les-questions-a-poser-en-reunion">Les questions à poser en réunion</h2>
+<p>Pour savoir si un projet est vraiment compris, le plus simple est de poser quelques questions directes. Voici celles que nous vous conseillons. Chacun peut les poser, quel que soit son rôle dans le projet.</p>
+<h3 id="sur-l-objectif">Sur l’objectif</h3>
+<ul>
+<li>Quel problème aura disparu le jour où le logiciel sera en service ?</li>
+<li>Dans six mois, à quel résultat verrons-nous que le projet est réussi ?</li>
+<li>Si le budget ou le délai diminue, à quoi renonçons-nous en premier ?</li>
+</ul>
+<h3 id="sur-l-organisation">Sur l’organisation</h3>
+<ul>
+<li>Qui tranche si deux services ne sont pas d’accord ?</li>
+<li>Quelle décision nous bloque aujourd’hui, et qui doit la prendre ?</li>
+<li>Les utilisateurs ont-ils du temps réservé pour les ateliers et les tests ?</li>
+</ul>
+<h3 id="sur-le-travail-reel-et-les-regles">Sur le travail réel et les règles</h3>
+<ul>
+<li>Avons-nous vu les utilisateurs travailler, ou seulement lu ce qu’on nous en a dit ?</li>
+<li>D’où vient cette règle, et est-elle encore utile ?</li>
+<li>Que se passe-t-il en cas d’absence, d’erreur ou d’annulation ?</li>
+</ul>
+<p>Si une question reste sans réponse, vous venez de trouver le prochain sujet à traiter. Mieux vaut le découvrir en réunion que pendant les tests.</p>
+<p>Et si vous souhaitez un regard extérieur sur votre projet, <a href="/contact">parlons-en</a>.</p>
+<h2 id="sources">Sources</h2>
+<p>Sources consultées le 28 décembre 2026.</p>
+<ol>
+<li>D. Méndez Fernández et al., <em>Naming the Pain in Requirements Engineering</em>, 2016. <a href="https://arxiv.org/abs/1611.10288">Article</a></li>
+<li>Cour des comptes, <em>La conduite des grands projets numériques de l’État</em>, juillet 2020, p. 18 et 19. <a href="https://www.vie-publique.fr/files/rapport/pdf/276699.pdf">Rapport</a></li>
+<li>Roman Pichler, <em>The Product Vision Board</em>, sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. <a href="https://www.romanpichler.com/blog/the-product-vision-board/">Article</a>. Le Vision Board d’AYTIS en est une adaptation : contraintes ajoutées, besoins par métier, gains pour le métier et la direction informatique.</li>
+</ol>
+<p class="blog-retour"><a href="/blog"><span aria-hidden="true">←</span> Tous les articles</a></p>
+</div>
+</article>
+<section class="cta-final" aria-label="Contact AYTIS">
+  <div class="cta-final__inner">
+    <h2 class="cta-final__title">Votre projet a ses propres complexités.<br>Parlons-en.</h2>
+    <p class="cta-final__sub">Prenons le temps de comprendre votre contexte avant d’envisager quoi que ce soit.</p>
+    <div class="cta-final__actions">
+      <a href="/contact" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="/approche" class="btn btn--s">Découvrir notre approche</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Cabinet de conseil et d'AMOA : comprendre, structurer et concevoir des projets informatiques réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="/approche" class="footer__link">Approche</a>
+        <a href="/expertises" class="footer__link">Expertises</a>
+        <a href="/cas-clients" class="footer__link">Cas clients</a>
+        <a href="/fondateur" class="footer__link">Fondateur</a>
+        <a href="/blog" class="footer__link">Blog</a>
+        <a href="/contact" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Île-de-France · sur site ou à distance</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="/mentions-legales" class="footer__link">Mentions légales</a>
+        <a href="/politique-confidentialite" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Votre navigateur retient les pages visitées, jusqu'à la fermeture de l'onglet, 
+        et votre clic sur « Compris ». Aucun consentement n'est requis pour cet usage.
+        <a href="/politique-confidentialite#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+<script src="/assets/blog/blog.js?v=ed02aff43b"></script>
+</body>
+</html>

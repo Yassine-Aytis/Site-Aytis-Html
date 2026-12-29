@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="expertises">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AMOA, règles métier, spécifications fonctionnelles, pilotage : cinq domaines d'intervention d'AYTIS pour cadrer et sécuriser vos projets SI.">
+  <title>AMOA SI, cadrage et spécifications fonctionnelles | AYTIS</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aytis.fr/expertises">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AYTIS">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="AMOA SI, cadrage et spécifications fonctionnelles | AYTIS">
+  <meta property="og:description" content="AMOA, règles métier, spécifications fonctionnelles, pilotage : cinq domaines d'intervention d'AYTIS pour cadrer et sécuriser vos projets SI.">
+  <meta property="og:url" content="https://www.aytis.fr/expertises">
+  <meta property="og:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AMOA SI, cadrage et spécifications fonctionnelles | AYTIS">
+  <meta name="twitter:description" content="AMOA, règles métier, spécifications fonctionnelles, pilotage : cinq domaines d'intervention d'AYTIS pour cadrer et sécuriser vos projets SI.">
+  <meta name="twitter:image" content="https://www.aytis.fr/assets/og-image.jpg">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   AYTIS — EXPERTISES.HTML — Production
+   ═══════════════════════════════════════════════════════════ */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:#F7F4EF;color:#2C2925;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* ── TOKENS ─────────────────────────────────────────────── */
+:root{
+  --bg:#F7F4EF;--bg2:#EDE9E1;--dark:#0D0C0A;
+  --char:#2C2925;--steel:#4A5568;--faint:#9CA3AF;
+  --navy:#1B3A5C;--gold:#8C6D3F;--forest:#0F4C35;
+  --line:#D6D0C8;--forest-light:#E8F5EE;
+  --r:4px;
+  --f-d:"Tiempos Text","Palatino Linotype",Palatino,serif;
+  --f-s:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --f-m:"JetBrains Mono","Fira Code","Courier New",monospace;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+}
+
+/* ── GRAIN ──────────────────────────────────────────────── */
+.grain{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");opacity:.5;}
+
+/* ── FOCUS / SKIP ───────────────────────────────────────── */
+.skip-link{position:absolute;top:-100%;left:16px;padding:8px 16px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;border-radius:var(--r);z-index:9999;transition:top .15s}
+.skip-link:focus{top:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+
+/* ── UTILS ──────────────────────────────────────────────── */
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
+.overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+
+/* ── BOUTONS ────────────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:.01em;padding:11px 26px;border-radius:var(--r);border:none;cursor:pointer;text-decoration:none;white-space:nowrap;transition:opacity .15s,transform .12s}
+@media(max-width:768px){.btn{min-height:44px}}
+.btn:hover{opacity:.86}
+.btn:active{transform:scale(.98)}
+.btn--p{background:var(--char);color:#fff}
+.btn--pd{background:#fff;color:var(--dark)}
+.btn--s{background:transparent;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);transition:border-color .15s,color .15s}
+.btn--s:hover{border-color:rgba(255,255,255,.48);color:rgba(255,255,255,.9);opacity:1}
+.btn--ghost{background:transparent;color:var(--char);border:1px solid var(--line);transition:border-color .15s}
+.btn--ghost:hover{border-color:var(--char);opacity:1}
+
+/* ── REVEALS ────────────────────────────────────────────── */
+[data-r]{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+[data-r].on{opacity:1;transform:none}
+[data-r][data-d="1"]{transition-delay:.12s}
+[data-r][data-d="2"]{transition-delay:.24s}
+[data-r][data-d="3"]{transition-delay:.38s}
+[data-r][data-d="4"]{transition-delay:.52s}
+
+/* ═══════════════════════════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════════════════════════ */
+.nav{position:sticky;top:0;z-index:100;height:64px;background:var(--bg);border-bottom:1px solid rgba(214,208,200,.55);transition:transform .35s var(--ease-out),height .25s var(--ease-out),box-shadow .25s}.nav--hidden{transform:translateY(-100%)}.nav--scrolled{height:56px;box-shadow:0 1px 0 rgba(214,208,200,.55)}
+.nav__inner{max-width:1280px;margin:0 auto;padding:0 60px;height:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;position:relative}
+.nav__logo{display:flex;align-items:center;gap:11px;font-family:var(--f-d);font-size:21px;font-weight:600;color:var(--char);letter-spacing:-.01em;flex-shrink:0}.nav__logo-mark{width:38px;height:23px;flex-shrink:0;overflow:visible;transition:transform .25s var(--ease-out)}.nav--scrolled .nav__logo-mark{transform:scale(.85)}.nav__logo-line-base{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.nav__logo-line-draw{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .7s cubic-bezier(.4,0,.2,1)}.nav__logo:hover .nav__logo-line-draw{stroke-dashoffset:0}.nav__logo-dot{transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease-out)}.nav__logo-dot--1{fill:var(--navy)}.nav__logo-dot--2{fill:var(--gold)}.nav__logo-dot--3{fill:var(--forest)}.nav__logo:hover .nav__logo-dot--1{transform:scale(1.3)}.nav__logo:hover .nav__logo-dot--2{transform:scale(1.3);transition-delay:.08s}.nav__logo:hover .nav__logo-dot--3{transform:scale(1.3);transition-delay:.16s}.nav__logo-text{line-height:1}.nav__logo-i{position:relative;display:inline-block}.nav__logo-node{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:6px;height:6px;border:1.3px solid var(--gold);border-radius:50%;background:var(--bg);box-sizing:border-box;transition:transform .3s var(--ease-out),background .3s var(--ease-out)}.nav__logo:hover .nav__logo-node{transform:translateX(-50%) scale(1.4);background:var(--gold);transition-delay:.24s}
+.nav__links{display:flex;align-items:center;gap:2px;justify-self:center}
+.nav__links{position:relative}.nav__highlight{position:absolute;top:50%;height:34px;transform:translateY(-50%);background:rgba(13,12,10,.05);border-radius:4px;opacity:0;transition:left .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),opacity .2s;pointer-events:none;z-index:0}.nav__links.is-ready .nav__highlight{opacity:1}.nav__link{font-size:13px;color:var(--steel);transition:color .16s;position:relative;white-space:nowrap;padding:8px 16px;z-index:1;border-radius:4px}.nav__link::after{content:attr(data-label);position:absolute;top:100%;margin-top:8px;left:50%;transform:translateX(-50%) translateY(-4px);font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}.nav__link:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.nav__link:hover,.nav__link.current{color:var(--char)}
+.nav__link.current{font-weight:600}
+.nav__right{display:flex;align-items:center;gap:0;justify-self:end}.nav__divider{width:1px;height:20px;background:var(--line);margin-right:18px;flex-shrink:0}.nav__cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;position:relative;overflow:hidden;will-change:transform}.nav__cta-fill{position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.4,0,.2,1);z-index:0}.nav__cta:hover .nav__cta-fill{transform:scaleX(1)}.nav__cta-label,.nav__cta-arrow{position:relative;z-index:1}.nav__cta-arrow{display:inline-block;transition:transform .25s var(--ease-out)}.nav__cta:hover .nav__cta-arrow{transform:translateX(3px)}
+.nav__progress{position:absolute;bottom:-1px;left:0;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease-out)}
+.nav__burger{display:none;flex-direction:column;gap:5.5px;width:24px;height:24px;cursor:pointer}
+.nav__bar{display:block;width:100%;height:1.5px;background:var(--char);transition:transform .2s,opacity .2s}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(2){opacity:0}.nav__burger[aria-expanded="true"] .nav__bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav__mobile{position:fixed;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:var(--bg);z-index:200;display:flex;flex-direction:column;padding:48px 24px;gap:28px;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100%);transition:transform .25s var(--ease-out),visibility .25s}
+.nav__mobile:not([hidden]){transform:translateX(0);visibility:visible}
+.nav__mobile[hidden]{display:flex;visibility:hidden;pointer-events:none}
+.nav__mobile-link{font-family:var(--f-d);font-size:32px;font-weight:600;color:var(--char);letter-spacing:-.01em}
+@media(max-width:1023px){.nav__links,.nav__cta,.nav__divider{display:none}.nav__burger{display:flex}.nav__inner{grid-template-columns:auto 1fr}}
+
+/* ═══════════════════════════════════════════════════════════
+   S1 — HERO
+   ═══════════════════════════════════════════════════════════ */
+.hero-ex{position:relative;min-height:76vh;background:var(--dark);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding-bottom:0}
+.hero-ex__orb{position:absolute;border-radius:50%;pointer-events:none}
+.hero-ex__orb--1{width:640px;height:640px;background:radial-gradient(circle,rgba(27,58,92,.3) 0%,transparent 68%);top:-18%;left:-8%;animation:orb1 14s linear infinite alternate}
+.hero-ex__orb--2{width:480px;height:480px;background:radial-gradient(circle,rgba(15,76,53,.2) 0%,transparent 68%);bottom:-12%;right:-4%;animation:orb2 18s linear infinite alternate}
+.hero-ex__orb--3{width:320px;height:320px;background:radial-gradient(circle,rgba(140,109,63,.1) 0%,transparent 68%);top:35%;right:22%;animation:orb3 11s linear infinite alternate}
+@keyframes orb1{from{transform:translate(0,0)}to{transform:translate(40px,-26px)}}
+@keyframes orb2{from{transform:translate(0,0)}to{transform:translate(-36px,30px)}}
+@keyframes orb3{from{transform:translate(0,0)}to{transform:translate(22px,36px)}}
+.hero-ex__rule{position:absolute;left:60px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.03);z-index:1}
+.hero-ex__rule::after{content:'';position:absolute;top:0;left:0;width:100%;height:28%;background:linear-gradient(to bottom,transparent,rgba(140,109,63,.3),transparent);animation:rule-glow 4.2s ease-in-out infinite}
+@keyframes rule-glow{0%,100%{top:-5%}50%{top:72%}}
+
+.hero-ex__body{position:relative;z-index:2;padding:0 60px;padding-top:96px;padding-bottom:80px;flex:1;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-ex__badge{display:inline-flex;align-items:center;gap:9px;margin-bottom:36px;opacity:0;animation:fadeUp .6s .2s var(--ease-out) forwards}
+.hero-ex__badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px rgba(140,109,63,.8);animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{box-shadow:0 0 6px rgba(140,109,63,.8)}50%{box-shadow:0 0 16px rgba(140,109,63,1)}}
+.hero-ex__badge-text{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase}
+.hero-ex__overline{font-family:var(--f-m);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:24px;opacity:0;animation:fadeUp .6s .35s var(--ease-out) forwards}
+.hero-ex__hl{font-family:var(--f-d);font-size:clamp(44px,5.4vw,78px);font-weight:600;line-height:1.1;letter-spacing:-.022em;color:#fff;max-width:900px;margin-bottom:32px;opacity:0;animation:fadeUp .8s .5s var(--ease-out) forwards}
+.hero-ex__hl .l1{display:block;color:rgba(255,255,255,.55)}
+.hero-ex__hl .l2{display:block;font-style:italic}
+.hero-ex__sub{font-size:16px;line-height:1.72;color:rgba(255,255,255,.48);max-width:580px;margin-bottom:48px;opacity:0;animation:fadeUp .6s .8s var(--ease-out) forwards}
+
+/* Nav rapide vers les 5 expertises */
+.hero-ex__nav{display:flex;gap:8px;flex-wrap:wrap;opacity:0;animation:fadeUp .6s 1.1s var(--ease-out) forwards}
+.hero-ex__nav-item{
+  font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 14px;border:1px solid rgba(255,255,255,.12);border-radius:2px;color:rgba(255,255,255,.35);
+  cursor:pointer;transition:border-color .2s,color .2s,background .2s;text-decoration:none;
+}
+.hero-ex__nav-item:hover{border-color:rgba(255,255,255,.35);color:rgba(255,255,255,.85)}
+.hero-ex__nav-item.c{border-color:rgba(27,58,92,.6);color:rgba(110,150,200,.7)}
+.hero-ex__nav-item.s{border-color:rgba(140,109,63,.5);color:rgba(180,145,80,.7)}
+.hero-ex__nav-item.k{border-color:rgba(15,76,53,.5);color:rgba(100,160,120,.7)}
+.hero-ex__nav-item.p{border-color:rgba(74,85,104,.5);color:rgba(150,160,175,.7)}
+.hero-ex__nav-item.t{border-color:rgba(100,60,100,.4);color:rgba(160,120,160,.7)}
+
+/* Métriques bas de hero */
+.hero-ex__metrics{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.07);display:grid;grid-template-columns:repeat(3,1fr)}
+.hero-ex__metric{padding:24px 40px;border-right:1px solid rgba(255,255,255,.07);opacity:0;animation:fadeUp .6s 1.5s var(--ease-out) forwards}
+.hero-ex__metric:first-child{padding-left:60px}
+.hero-ex__metric:last-child{border-right:none}
+.hero-ex__mn{font-family:var(--f-d);font-size:34px;font-weight:600;color:#fff;letter-spacing:-.02em;line-height:1;margin-bottom:5px}
+.hero-ex__mn span{color:var(--gold)}
+.hero-ex__ml{font-family:var(--f-m);font-size:10px;color:rgba(255,255,255,.28);letter-spacing:.08em;text-transform:uppercase}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* ═══════════════════════════════════════════════════════════
+   S2 — QUESTION CENTRALE
+   ═══════════════════════════════════════════════════════════ */
+.question{padding:88px 0;background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.question__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+.question__layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.question__left h2{
+  font-family:var(--f-d);font-size:clamp(26px,2.8vw,40px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;color:var(--char);margin-bottom:20px
+}
+.question__left h2 em{font-style:italic;color:var(--steel);font-weight:400}
+.question__left p{font-size:16px;line-height:1.72;color:var(--steel);max-width:500px}
+.question__right{display:flex;flex-direction:column;gap:0}
+.question__row{
+  display:grid;grid-template-columns:1fr 32px 1fr;align-items:center;
+  padding:14px 0;border-bottom:1px solid var(--line);gap:12px;
+}
+.question__row:first-child{border-top:1px solid var(--line)}
+.question__row-bad{font-size:15px;color:var(--steel);line-height:1.45;font-family:var(--f-m);font-weight:500}
+.question__row-arrow{text-align:center;font-family:var(--f-m);font-size:11px;color:var(--line)}
+.question__row-good{font-size:15px;color:var(--char);font-weight:500;line-height:1.45}
+.question__caption{font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.08em;text-transform:uppercase;margin-top:20px}
+
+/* ═══════════════════════════════════════════════════════════
+   S3 — LES CINQ EXPERTISES
+   Architecture principale de la page — 5 panneaux
+   Chaque expertise : accordéon desktop / panneau complet
+   ═══════════════════════════════════════════════════════════ */
+
+/* Tabs de navigation des 5 expertises */
+.exp-tabs{
+  position:sticky;top:64px;z-index:90;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+  transition:top .3s var(--ease-out);
+}
+/* Header réduit (56px) : la barre remonte d'autant */
+html.is-nav-scrolled .exp-tabs{top:56px}
+/* Header masqué : la barre vient coller en haut de l'écran */
+html.is-nav-hidden .exp-tabs{top:0}
+.exp-tabs__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:stretch;
+}
+.exp-tab{
+  flex:1;padding:18px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  border-bottom:2px solid transparent;
+  cursor:pointer;transition:border-color .2s,background .2s;
+  background:none;border-top:none;border-left:none;border-right:none;
+  position:relative;
+}
+.exp-tab:not(:last-child)::after{
+  content:'';position:absolute;right:0;top:20%;bottom:20%;
+  width:1px;background:var(--line);
+}
+.exp-tab:hover{background:rgba(0,0,0,.02)}
+.exp-tab.active{border-bottom-color:var(--char)}
+.exp-tab__num{font-family:var(--f-m);font-size:10px;font-weight:500;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+.exp-tab__name{font-family:var(--f-d);font-size:clamp(13px,1.2vw,16px);font-weight:600;color:var(--steel);letter-spacing:-.01em;transition:color .2s}
+.exp-tab.active .exp-tab__num{color:var(--gold)}
+.exp-tab.active .exp-tab__name{color:var(--char)}
+.exp-tab__marker{width:4px;height:4px;border-radius:50%;background:var(--line);transition:background .2s}
+.exp-tab.active .exp-tab__marker{background:var(--gold)}
+.exp-tab--extra{background:rgba(0,0,0,.012)}
+.exp-tab--extra:first-of-type::before{content:'';position:absolute;left:0;top:14%;bottom:14%;width:1px;background:var(--char);opacity:.18}
+
+/* Un panneau par expertise */
+.exp-panel{padding:112px 0}
+.exp-panel--1{background:var(--bg)}
+.exp-panel--2{background:var(--bg2)}
+.exp-panel--3{background:var(--bg)}
+.exp-panel--4{background:var(--bg2)}
+.exp-panel--5{background:var(--bg)}
+
+.exp-panel__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+
+/* Layout du panneau : 60% texte / 40% visuel */
+.exp-panel__layout{
+  display:grid;grid-template-columns:1fr 420px;gap:80px;align-items:start;
+  margin-bottom:72px;
+}
+
+/* Colonne gauche */
+.exp-panel__left{}
+.exp-panel__territory{
+  font-family:var(--f-m);font-size:10px;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:28px;
+}
+.exp-panel__territory-dot{
+  width:8px;height:8px;border-radius:50%;flex-shrink:0;
+}
+.exp-panel--1 .exp-panel__territory-dot{background:var(--navy)}
+.exp-panel--2 .exp-panel__territory-dot{background:var(--gold)}
+.exp-panel--3 .exp-panel__territory-dot{background:var(--forest)}
+.exp-panel--4 .exp-panel__territory-dot{background:var(--steel)}
+.exp-panel--5 .exp-panel__territory-dot{background:#7C5CBF}
+.exp-panel--1 .exp-panel__territory{color:var(--navy)}
+.exp-panel--2 .exp-panel__territory{color:var(--gold)}
+.exp-panel--3 .exp-panel__territory{color:var(--forest)}
+.exp-panel--4 .exp-panel__territory{color:var(--steel)}
+.exp-panel--5 .exp-panel__territory{color:#7C5CBF}
+
+/* Question clé — registre DSI */
+.exp-panel__question{
+  font-family:var(--f-d);font-size:clamp(13px,1.2vw,16px);
+  font-style:italic;color:var(--steel);
+  display:flex;align-items:baseline;gap:10px;
+  margin-bottom:20px;line-height:1.5;
+}
+.exp-panel__question::before{
+  content:'"';font-size:28px;color:var(--line);font-style:normal;flex-shrink:0;line-height:1;
+}
+
+/* Titre résultat — Tiempos Italic grand format */
+.exp-panel__title{
+  font-family:var(--f-d);font-size:clamp(32px,3.8vw,56px);
+  font-style:italic;font-weight:600;line-height:1.12;letter-spacing:-.015em;
+  color:var(--char);margin-bottom:28px;
+}
+
+.exp-panel__body{
+  font-size:16px;line-height:1.75;color:var(--steel);
+  max-width:520px;margin-bottom:40px;
+}
+
+/* Situations reconnues */
+.exp-panel__situations{margin-bottom:40px}
+.exp-panel__situations-label{
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.1em;
+  text-transform:uppercase;display:block;margin-bottom:14px;
+}
+.exp-panel__situation{
+  font-size:15px;line-height:1.6;color:var(--steel);
+  padding:11px 0;border-bottom:1px solid var(--line);
+  display:flex;align-items:flex-start;gap:12px;
+  transition:color .15s,padding-left .15s;
+}
+.exp-panel__situation:first-of-type{border-top:1px solid var(--line)}
+.exp-panel__situation-tick{
+  width:5px;height:5px;border-radius:50%;background:var(--gold);
+  flex-shrink:0;margin-top:7px;opacity:0;transition:opacity .15s;
+}
+.exp-panel__situations:hover .exp-panel__situation{opacity:.35;transition:opacity .12s}
+.exp-panel__situations:hover .exp-panel__situation:hover{opacity:1;padding-left:4px;color:var(--char)}
+.exp-panel__situations:hover .exp-panel__situation:hover .exp-panel__situation-tick{opacity:1}
+
+/* Différenciateur AYTIS */
+.exp-panel__differenciateur{
+  padding:20px 24px;border-left:3px solid;border-radius:var(--r);
+  margin-bottom:40px;
+}
+.exp-panel--1 .exp-panel__differenciateur{border-color:var(--navy);background:rgba(27,58,92,.04)}
+.exp-panel--2 .exp-panel__differenciateur{border-color:var(--gold);background:rgba(140,109,63,.05)}
+.exp-panel--3 .exp-panel__differenciateur{border-color:var(--forest);background:rgba(15,76,53,.04)}
+.exp-panel--4 .exp-panel__differenciateur{border-color:var(--steel);background:rgba(74,85,104,.04)}
+.exp-panel--5 .exp-panel__differenciateur{border-color:#7C5CBF;background:rgba(124,92,191,.04)}
+.exp-panel__differenciateur-label{
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.1em;
+  text-transform:uppercase;display:block;margin-bottom:8px;
+}
+.exp-panel__differenciateur-text{
+  font-family:var(--f-d);font-size:16px;line-height:1.6;color:var(--char);
+}
+
+/* Livrables tags */
+.exp-panel__livrables{display:flex;flex-wrap:wrap;gap:7px}
+.exp-panel__livrable-tag{
+  font-family:var(--f-m);font-size:10px;font-weight:500;
+  color:var(--steel);background:var(--bg2);border:1px solid var(--line);
+  border-radius:2px;padding:5px 12px;letter-spacing:.04em;
+  transition:border-color .15s,color .15s;cursor:default;
+}
+.exp-panel--2 .exp-panel__livrable-tag,
+.exp-panel--4 .exp-panel__livrable-tag{background:var(--bg)}
+.exp-panel__livrable-tag:hover{border-color:var(--char);color:var(--char)}
+
+/* Colonne droite : visualisation */
+.exp-panel__right{padding-top:8px}
+.exp-panel__visual{
+  border:1px solid var(--line);border-radius:var(--r);
+  background:var(--bg);overflow:hidden;position:relative;
+}
+.exp-panel--2 .exp-panel__visual,
+.exp-panel--4 .exp-panel__visual{background:#fff}
+.exp-panel__visual svg{display:block;width:100%}
+.exp-panel__visual-caption{
+  padding:12px 20px;border-top:1px solid var(--line);
+  font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.06em;
+  text-transform:uppercase;
+}
+
+/* Indicateur de valeur livrable */
+.exp-panel__value{
+  margin-top:20px;padding:18px 22px;
+  border:1px solid var(--line);border-radius:var(--r);
+  display:flex;align-items:flex-start;gap:14px;
+  background:var(--bg2);
+}
+.exp-panel--2 .exp-panel__value,
+.exp-panel--4 .exp-panel__value{background:var(--bg)}
+.exp-panel__value-icon{
+  width:32px;height:32px;flex-shrink:0;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+}
+.exp-panel--1 .exp-panel__value-icon{background:rgba(27,58,92,.1)}
+.exp-panel--2 .exp-panel__value-icon{background:rgba(140,109,63,.1)}
+.exp-panel--3 .exp-panel__value-icon{background:rgba(15,76,53,.1)}
+.exp-panel--4 .exp-panel__value-icon{background:rgba(74,85,104,.1)}
+.exp-panel--5 .exp-panel__value-icon{background:rgba(124,92,191,.1)}
+.exp-panel__value-label{font-family:var(--f-m);font-size:10px;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:5px}
+.exp-panel__value-text{font-size:15px;line-height:1.55;color:var(--char);font-weight:500}
+
+/* ─── Séparateur preuve terrain ───────────────────────────── */
+.exp-panel__terrain{
+  padding:28px 0 0;border-top:1px solid var(--line);
+  display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;
+}
+.exp-panel__terrain-label{
+  font-family:var(--f-m);font-size:10px;color:var(--gold);letter-spacing:.1em;
+  text-transform:uppercase;padding-top:2px;white-space:nowrap;
+}
+.exp-panel__terrain-text{font-size:15px;line-height:1.65;color:var(--steel)}
+
+/* ═══════════════════════════════════════════════════════════
+   S4 — VISUALISATION POSITIONNEMENT
+   Ce qu'AYTIS n'est pas vs ce qu'il est
+   ═══════════════════════════════════════════════════════════ */
+.positionnement{padding:112px 0;background:var(--dark);position:relative;overflow:hidden}
+.positionnement::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 70% at 40% 50%,rgba(27,58,92,.14) 0%,transparent 65%);
+  pointer-events:none;
+}
+.positionnement__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+.positionnement__header{text-align:center;margin-bottom:72px}
+.positionnement__overline{font-family:var(--f-m);font-size:11px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:18px}
+.positionnement__title{
+  font-family:var(--f-d);font-size:clamp(26px,3vw,42px);
+  font-weight:600;line-height:1.2;letter-spacing:-.02em;
+  color:#fff;max-width:680px;margin:0 auto;
+}
+.positionnement__title em{font-style:italic;color:rgba(255,255,255,.45);font-weight:400}
+
+/* Grille de comparaison */
+.positionnement__grid{
+  display:grid;grid-template-columns:1fr 1px 1fr;gap:0;
+  border:1px solid rgba(255,255,255,.08);border-radius:var(--r);overflow:hidden;
+}
+.positionnement__col{display:flex;flex-direction:column}
+.positionnement__col-head{
+  padding:18px 32px;border-bottom:1px solid rgba(255,255,255,.07);
+  display:flex;align-items:center;gap:10px;
+}
+.positionnement__col--left .positionnement__col-head{background:rgba(255,255,255,.02)}
+.positionnement__col--right .positionnement__col-head{background:rgba(27,58,92,.08)}
+.positionnement__col-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.positionnement__col--left .positionnement__col-dot{background:rgba(192,57,43,.4)}
+.positionnement__col--right .positionnement__col-dot{background:rgba(110,231,183,.6)}
+.positionnement__col-lbl{font-family:var(--f-m);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.positionnement__col--left .positionnement__col-lbl{color:rgba(255,255,255,.45)}
+.positionnement__col--right .positionnement__col-lbl{color:rgba(110,231,183,.85)}
+.positionnement__sep{background:rgba(255,255,255,.07)}
+.positionnement__item{
+  padding:18px 32px;border-bottom:1px solid rgba(255,255,255,.05);
+  display:flex;flex-direction:column;gap:4px;
+  transition:background .2s;
+}
+.positionnement__item:last-child{border-bottom:none}
+.positionnement__col--left .positionnement__item:hover{background:rgba(255,255,255,.02)}
+.positionnement__col--right .positionnement__item:hover{background:rgba(27,58,92,.08)}
+.positionnement__item-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.positionnement__col--left .positionnement__item-label{color:rgba(192,57,43,.65)}
+.positionnement__col--right .positionnement__item-label{color:rgba(110,231,183,.55)}
+.positionnement__item-text{font-size:16px;line-height:1.6}
+.positionnement__col--left .positionnement__item-text{color:rgba(255,255,255,.6)}
+.positionnement__col--right .positionnement__item-text{color:rgba(255,255,255,.92);font-weight:500}
+
+/* ═══════════════════════════════════════════════════════════
+   S5 — CONTEXTES (sélection 5 lignes)
+   ═══════════════════════════════════════════════════════════ */
+.ctx-ex{padding:112px 0;background:var(--bg)}
+.ctx-ex__inner{max-width:1280px;margin:0 auto;padding:0 60px}
+.ctx-ex__layout{display:grid;grid-template-columns:300px 1fr;gap:80px;align-items:start}
+.ctx-ex__left{position:sticky;top:100px}
+.ctx-ex__title{font-family:var(--f-d);font-size:clamp(22px,2.2vw,32px);font-weight:600;line-height:1.25;letter-spacing:-.015em;color:var(--char);margin-top:14px;margin-bottom:16px}
+.ctx-ex__sub{font-size:15px;color:var(--steel);line-height:1.65;max-width:240px;margin-bottom:28px}
+.ctx-ex__ctas{display:flex;flex-direction:column;gap:10px}
+.ctx-ex__wrap{display:flex;flex-direction:column}
+.ctx-ex__item{
+  font-size:18px;line-height:1.65;color:var(--char);
+  padding:18px 0;border-bottom:1px solid var(--line);
+  cursor:default;letter-spacing:.005em;
+  display:flex;align-items:flex-start;gap:14px;
+  transition:opacity .12s,color .12s,padding-left .15s;
+}
+.ctx-ex__item:last-child{border-bottom:none}
+.ctx-ex__tick{width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:10px;opacity:0;transition:opacity .12s}
+.ctx-ex__wrap:hover .ctx-ex__item{opacity:.33}
+.ctx-ex__wrap:hover .ctx-ex__item:hover{opacity:1;color:var(--navy);padding-left:4px}
+.ctx-ex__wrap:hover .ctx-ex__item:hover .ctx-ex__tick{opacity:1}
+
+/* ═══════════════════════════════════════════════════════════
+   S6 — CTA FINAL
+   ═══════════════════════════════════════════════════════════ */
+.cta-final{background:var(--dark);padding:120px 0;text-align:center;position:relative;overflow:hidden}
+.cta-final::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 80% at 50% 50%,rgba(27,58,92,.1) 0%,transparent 65%);pointer-events:none}
+.cta-final__inner{max-width:1280px;margin:0 auto;padding:0 60px;position:relative;z-index:1}
+.cta-final__overline{font-family:var(--f-m);font-size:11px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:24px}
+.cta-final__title{font-family:var(--f-d);font-size:clamp(28px,3.2vw,46px);font-weight:600;line-height:1.2;letter-spacing:-.02em;color:#fff;max-width:600px;margin:0 auto 16px}
+.cta-final__sub{font-size:16px;color:rgba(255,255,255,.42);margin-bottom:48px;max-width:460px;margin-left:auto;margin-right:auto}
+.cta-final__actions{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:64px}
+.cta-final__sig{font-family:var(--f-d);font-size:13px;color:rgba(255,255,255,.18);letter-spacing:.04em}
+.cta-final__sig-dot{color:var(--gold);margin:0 6px}
+
+/* ═══════════════════════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════════════
+   FOOTER — signature
+   ═══════════════════════════════════════════════════════════ */
+.footer{background:var(--dark);position:relative;overflow:hidden}
+
+.footer__top{padding:88px 0 56px;text-align:center;position:relative;z-index:1}
+.footer__top-inner{display:flex;flex-direction:column;align-items:center;gap:14px}
+.footer__mantra-lg{font-family:var(--f-d);font-style:italic;font-size:clamp(20px,3.2vw,42px);font-weight:600;letter-spacing:-.01em;color:#fff;line-height:1.3;max-width:100%;overflow-wrap:break-word}
+.footer__dot{color:var(--gold);margin:0 6px;font-style:normal}
+.footer__tagline{font-size:15px;color:rgba(255,255,255,.45);letter-spacing:.01em}
+
+.footer__main{border-top:1px solid rgba(255,255,255,.08);padding:56px 0;position:relative;z-index:1}
+.footer__cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
+.footer__col{display:flex;flex-direction:column;gap:13px}
+.footer__col-label{font-family:var(--f-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:4px}
+.footer__brand{font-family:var(--f-d);font-style:italic;font-size:21px;color:#fff;letter-spacing:.01em}
+.footer__brand-text{font-size:13px;line-height:1.65;color:rgba(255,255,255,.45);max-width:260px;margin-top:2px}
+.footer__link{font-size:15px;color:rgba(255,255,255,.62);transition:color .15s,padding-left .2s;position:relative}
+.footer__link:hover{color:#fff;padding-left:6px}
+.footer__link.current{color:var(--gold);font-weight:600}
+.footer__static-text{font-size:13px;color:rgba(255,255,255,.32);margin-top:2px}
+
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;position:relative;z-index:1}
+.footer__bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer__siret{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.32);letter-spacing:.04em}
+.footer__top-link{font-family:var(--f-m);font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em;transition:color .15s}
+.footer__top-link:hover{color:var(--gold)}
+
+.footer__watermark{
+  position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);
+  font-family:var(--f-d);font-weight:600;font-size:clamp(120px,18vw,260px);
+  letter-spacing:-.02em;color:rgba(255,255,255,.025);line-height:1;
+  pointer-events:none;user-select:none;white-space:nowrap;z-index:0;
+}
+
+@media(max-width:1024px){
+  .footer__cols{grid-template-columns:1fr 1fr;gap:40px 32px}
+  .footer__col--brand{grid-column:1 / -1}
+}
+@media(max-width:640px){
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__top{padding:64px 0 40px}
+  .footer__main{padding:40px 0}
+  .footer__bottom-inner{flex-direction:column;align-items:flex-start;gap:14px}
+  .footer__watermark{font-size:90px;bottom:-30px}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════ */
+@media(max-width:1024px){
+  .container,.hero-ex__body,.positionnement__inner,.ctx-ex__inner,.cta-final__inner,.question__inner{padding:0 40px}
+  .nav__inner,.exp-tabs__inner{padding:0 40px}
+  .footer__inner{padding:0 40px}
+  .hero-ex__rule{display:none}
+  .exp-panel__inner{padding:0 40px}
+  .exp-panel__layout{grid-template-columns:1fr;gap:48px}
+  .question__layout{grid-template-columns:1fr;gap:40px}
+  .ctx-ex__layout{grid-template-columns:1fr;gap:40px}
+  .ctx-ex__left{position:static}
+  .positionnement__grid{grid-template-columns:1fr}
+  .positionnement__sep{display:none}
+}
+@media(max-width:768px){
+  .hero-ex{min-height:auto;padding-bottom:0}
+  .hero-ex__body{padding:72px 24px 60px}
+  .hero-ex__metrics{grid-template-columns:1fr 1fr}
+  .hero-ex__metric:last-child{display:none}
+  .exp-tabs__inner{gap:0;overflow-x:auto;scrollbar-width:none}
+  .exp-tabs__inner::-webkit-scrollbar{display:none}
+  .exp-tab{min-width:80px;padding:14px 10px}
+  .exp-tab__name{font-size:11px}
+  .exp-panel{padding:72px 0}
+  .exp-panel__inner{padding:0 24px}
+  .cta-final__inner,.positionnement__inner,.ctx-ex__inner,.question__inner,.footer__inner{padding:0 24px}
+  .cta-final__actions{flex-direction:column}
+  .footer__inner{flex-direction:column;align-items:flex-start;gap:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  [data-r]{opacity:1;transform:none}
+}
+
+/* ── RYTHME VERTICAL MOBILE (fin de feuille : priorité maximale) ── */
+@media(max-width:768px){
+  .ctx-ex,.positionnement{padding:44px 0}
+  .exp-panel{padding:44px 0}
+  .cta-final{padding:56px 0}
+}
+
+/* ── TYPOGRAPHIE MOBILE — confort de lecture et qualité du bord droit ── */
+@media(max-width:768px){
+
+  /* Paragraphes et listes : césure française douce + fin de paragraphe équilibrée.
+     hyphenate-limit-chars évite de couper les mots courts (mot ≥ 8 lettres,
+     minimum 4 caractères avant et après le tiret). */
+  p, li, blockquote, dd{
+    -webkit-hyphens:auto; -ms-hyphens:auto; hyphens:auto;
+    hyphenate-limit-chars:8 4 4;
+    text-wrap:pretty;
+    overflow-wrap:break-word;
+  }
+
+  /* Titres : répartition équilibrée des lignes, jamais de césure.
+     Un titre sur 3 lignes se découpe harmonieusement au lieu de laisser
+     un mot seul sur la dernière ligne. */
+  h1, h2, h3, h4,
+  .hero__hl, .cas-dossier__titre, .fondateur-v2__obs-titre,
+  .exp-panel__title, .constat__title, .cas-header__title{
+    text-wrap:balance;
+    -webkit-hyphens:none; hyphens:none;
+  }
+
+  /* Libellés techniques en capitales : ni césure ni équilibrage */
+  .overline, [class*="__label"], [class*="__overline"],
+  [class*="__phase"], [class*="__tag"], [class*="-lbl"]{
+    -webkit-hyphens:none; hyphens:none; text-wrap:wrap;
+  }
+}
+
+/* ── INTERLIGNE MOBILE — confort de lecture ── */
+@media(max-width:768px){
+  .exp-panel__situation,.exp-panel__differenciateur-text,.positionnement__item-text{line-height:1.7}
+  .exp-panel__title{line-height:1.2}
+  .positionnement__title{line-height:1.3}
+  .ctx-ex__title{line-height:1.35}
+  .cta-final__title{line-height:1.28}
+}
+
+/* ═══════════════════════════════════════════════════════════
+   COUCHE SIGNATURE — animations, 3D, réactivité au curseur
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. Barre de progression de lecture */
+.wow-progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:9998;
+  background:linear-gradient(90deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:width .1s linear;pointer-events:none}
+
+/* 2. Cartes en relief : inclinaison 3D suivant le curseur */
+.wow-tilt{transform-style:preserve-3d;will-change:transform;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.wow-tilt-inner{transform:translateZ(28px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wow-tilt.is-tilting{transition:transform .08s linear}
+
+
+/* 4. Projecteur d'ambiance sur les sections sombres */
+.wow-spot::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--sx,50%) var(--sy,50%),
+    rgba(140,109,63,.10) 0%,transparent 62%);
+  opacity:0;transition:opacity .5s}
+.wow-spot:hover::before{opacity:1}
+
+/* 5. Apparition au défilement : flou + montée */
+[data-r]{opacity:0;filter:blur(10px);transform:translateY(30px);
+  transition:opacity .85s cubic-bezier(.2,.8,.2,1),filter .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+[data-r].on{opacity:1;filter:blur(0);transform:none}
+
+/* 6. Compteurs : léger effet de calage à l'arrivée */
+.wow-counted{animation:wowPop .5s cubic-bezier(.2,1.4,.3,1)}
+@keyframes wowPop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+
+/* 7. Fil conducteur du parcours qui se dessine au défilement */
+.wow-spine{position:absolute;left:0;top:0;width:2px;height:100%;
+  background:rgba(255,255,255,.06);z-index:1;pointer-events:none}
+.wow-spine__fill{position:absolute;top:0;left:0;width:100%;height:0;
+  background:linear-gradient(180deg,#1B3A5C,#8C6D3F,#0F4C35);
+  transition:height .15s linear;box-shadow:0 0 10px rgba(140,109,63,.5)}
+
+/* 8. Boutons magnétiques */
+
+@media(prefers-reduced-motion:reduce){
+  .wow-progress,.wow-spine{display:none}
+  .wow-tilt,.wow-tilt-inner{transform:none!important;transition:none!important}
+  [data-r]{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  .wow-counted{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<header class="nav" role="banner">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo" aria-label="AYTIS — Accueil"><svg class="nav__logo-mark" viewBox="0 0 30 18" aria-hidden="true"><polyline class="nav__logo-line-base" points="3,14 15,9 27,3"/><polyline class="nav__logo-line-draw" points="3,14 15,9 27,3"/><rect class="nav__logo-dot nav__logo-dot--1" x="1" y="12" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--2" x="13" y="7" width="4" height="4" rx="1"/><rect class="nav__logo-dot nav__logo-dot--3" x="25" y="1" width="4" height="4" rx="1"/></svg><span class="nav__logo-text">AYT<span class="nav__logo-i">I<i class="nav__logo-node" aria-hidden="true"></i></span>S</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__highlight" aria-hidden="true"></div>
+      <a href="/approche"    class="nav__link" data-label="Approfondir">Approche</a>
+      <a href="/expertises"  class="nav__link current" data-label="Reconnaître">Expertises</a>
+      <a href="/cas-clients" class="nav__link" data-label="Prouver">Cas clients</a>
+      <a href="/fondateur"   class="nav__link" data-label="Rencontrer">Fondateur</a>
+      <a href="/blog" class="nav__link" data-label="Lire">Blog</a>
+      <a href="/contact"     class="nav__link" data-label="Démarrer">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <div class="nav__divider" aria-hidden="true"></div><a href="/contact#formulaire" class="btn btn--p nav__cta"><span class="nav__cta-fill" aria-hidden="true"></span><span class="nav__cta-label">Échanger sur mon projet</span><span class="nav__cta-arrow" aria-hidden="true">→</span></a>
+      <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+      <span class="nav__bar"></span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </div>
+  <nav class="nav__mobile" id="nav-mobile" aria-label="Navigation mobile" hidden>
+    <a href="/approche"    class="nav__mobile-link">Approche</a>
+    <a href="/expertises"  class="nav__mobile-link">Expertises</a>
+    <a href="/cas-clients" class="nav__mobile-link">Cas clients</a>
+    <a href="/fondateur"   class="nav__mobile-link">Fondateur</a>
+    <a href="/blog" class="nav__mobile-link">Blog</a>
+    <a href="/contact"     class="nav__mobile-link">Contact</a>
+    <a href="/contact#formulaire" class="btn btn--p" style="margin-top:auto">Échanger sur mon projet</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ══════════════════════════════════════════════════════════
+     S1, HERO
+════════════════════════════════════════════════════════════ -->
+<section class="hero-ex" aria-label="Page Expertises — Introduction">
+  <div class="hero-ex__orb hero-ex__orb--1" aria-hidden="true"></div>
+  <div class="hero-ex__orb hero-ex__orb--2" aria-hidden="true"></div>
+  <div class="hero-ex__orb hero-ex__orb--3" aria-hidden="true"></div>
+  <div class="hero-ex__rule" aria-hidden="true"></div>
+
+  <div class="hero-ex__body">
+    <div class="hero-ex__badge">
+      <span class="hero-ex__badge-dot"></span>
+      <span class="hero-ex__badge-text">Ce que votre projet devient</span>
+    </div>
+    <span class="hero-ex__overline">Expertises</span>
+    <h1 class="hero-ex__hl">
+      <span class="l1">Des expertises construites</span>
+      <span class="l2">sur des projets réels.</span>
+    </h1>
+    <p class="hero-ex__sub">
+      Cabinet de conseil et d'AMOA, AYTIS intervient sur les moments où les décisions se prennent, avant que le développement ne commence et avant que les risques ne se matérialisent.
+    </p>
+    <nav class="hero-ex__nav" aria-label="Navigation vers les expertises">
+      <a class="hero-ex__nav-item c" href="#exp-1">01 · Comprendre</a>
+      <a class="hero-ex__nav-item s" href="#exp-2">02 · Structurer</a>
+      <a class="hero-ex__nav-item k" href="#exp-3">03 · Concevoir</a>
+      <a class="hero-ex__nav-item p" href="#exp-4">+ Piloter</a>
+      <a class="hero-ex__nav-item t" href="#exp-5">+ Transformer</a>
+    </nav>
+  </div>
+
+  <div class="hero-ex__metrics" aria-label="Indicateurs clés">
+    <div class="hero-ex__metric">
+      <div class="hero-ex__mn">5</div>
+      <div class="hero-ex__ml">domaines d'expertise</div>
+    </div>
+    <div class="hero-ex__metric">
+      <div class="hero-ex__mn">15<span>+</span></div>
+      <div class="hero-ex__ml">ans de projets à fort enjeu</div>
+    </div>
+    <div class="hero-ex__metric">
+      <div class="hero-ex__mn">1<span>er</span></div>
+      <div class="hero-ex__ml">sprint exploitable sans reformulation du besoin</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S2, QUESTION CENTRALE
+     Ce que les décideurs achètent vraiment
+════════════════════════════════════════════════════════════ -->
+<section class="question" aria-label="Ce que les décideurs achètent réellement">
+  <div class="question__inner">
+    <div class="question__layout">
+      <div class="question__left" data-r>
+        <span class="overline">Ce que votre projet nécessite</span>
+        <h2>Une méthode rigoureuse,<br><em>au service d'un résultat concret.</em></h2>
+        <p>Chaque livrable AYTIS existe pour une seule raison : produire de la maîtrise, de la clarté, moins de risques. La méthode est ce qui garantit le résultat, pas ce qui le remplace.</p>
+        <p>Selon le besoin du projet, AYTIS intervient comme consultant AMOA, PMO, Product Owner ou Proxy Product Owner.</p>
+      </div>
+      <div class="question__right" data-r data-d="1">
+        <div class="question__row">
+          <div class="question__row-bad">Des User Stories</div>
+          <div class="question__row-arrow">→</div>
+          <div class="question__row-good">Des équipes qui démarrent sans ambiguïté</div>
+        </div>
+        <div class="question__row">
+          <div class="question__row-bad">Une Story Map</div>
+          <div class="question__row-arrow">→</div>
+          <div class="question__row-good">Une vision partagée entre métier et IT</div>
+        </div>
+        <div class="question__row">
+          <div class="question__row-bad">De l'AMOA</div>
+          <div class="question__row-arrow">→</div>
+          <div class="question__row-good">Des décisions prises au bon moment</div>
+        </div>
+        <div class="question__row">
+          <div class="question__row-bad">Des ateliers</div>
+          <div class="question__row-arrow">→</div>
+          <div class="question__row-good">Des besoins enfin formulables pour l'IT</div>
+        </div>
+        <div class="question__row">
+          <div class="question__row-bad">De la gouvernance</div>
+          <div class="question__row-arrow">→</div>
+          <div class="question__row-good">Un programme qui reste cohérent dans la durée</div>
+        </div>
+        <p class="question__caption">La méthode AYTIS, et les expertises qui en prolongent la portée</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S3, MÉTHODE (3) + EXPERTISES COMPLÉMENTAIRES (2)
+     Tabs sticky + panneaux alternés
+════════════════════════════════════════════════════════════ -->
+
+<!-- Navigation par tabs -->
+<nav class="exp-tabs" aria-label="Les cinq expertises AYTIS">
+  <div class="exp-tabs__inner">
+    <a href="#exp-1" class="exp-tab active" data-tab="1" aria-current="true">
+      <span class="exp-tab__num">01</span>
+      <span class="exp-tab__name">Comprendre</span>
+      <span class="exp-tab__marker"></span>
+    </a>
+    <a href="#exp-2" class="exp-tab" data-tab="2" aria-current="false">
+      <span class="exp-tab__num">02</span>
+      <span class="exp-tab__name">Structurer</span>
+      <span class="exp-tab__marker"></span>
+    </a>
+    <a href="#exp-3" class="exp-tab" data-tab="3" aria-current="false">
+      <span class="exp-tab__num">03</span>
+      <span class="exp-tab__name">Concevoir</span>
+      <span class="exp-tab__marker"></span>
+    </a>
+    <a href="#exp-4" class="exp-tab exp-tab--extra" data-tab="4" aria-current="false">
+      <span class="exp-tab__num">+</span>
+      <span class="exp-tab__name">Piloter</span>
+      <span class="exp-tab__marker"></span>
+    </a>
+    <a href="#exp-5" class="exp-tab exp-tab--extra" data-tab="5" aria-current="false">
+      <span class="exp-tab__num">+</span>
+      <span class="exp-tab__name">Transformer</span>
+      <span class="exp-tab__marker"></span>
+    </a>
+  </div>
+</nav>
+
+<!-- PANNEAU 1 — COMPRENDRE -->
+<span id="exp-1" style="position:relative;top:-140px" aria-hidden="true"></span>
+<div class="exp-panel exp-panel--1" id="exp-panel-1">
+  <div class="exp-panel__inner">
+    <div class="exp-panel__layout">
+
+      <div class="exp-panel__left" data-r>
+        <div class="exp-panel__territory">
+          <div class="exp-panel__territory-dot"></div>
+          Domaine 01 · Comprendre
+        </div>
+        <p class="exp-panel__question">Que devons-nous réellement construire ?</p>
+        <h2 class="exp-panel__title">Vos besoins<br>enfin formulables.</h2>
+        <p class="exp-panel__body">
+          La plupart des difficultés sur les projets IT n'apparaissent pas pendant le développement. Elles sont là bien avant : dans un besoin qui n'a jamais été vraiment formulé, dans des attentes qui divergent selon les interlocuteurs. AYTIS intervient à ce moment précis.
+        </p>
+
+        <div class="exp-panel__situations">
+          <span class="exp-panel__situations-label">Vous reconnaissez cette situation</span>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Un projet démarre mais personne n'est d'accord sur ce qu'on doit construire.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Vous avez un besoin clair dans la tête, impossible à faire comprendre à l'IT.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Une refonte qui risque de reproduire les mêmes problèmes qu'avant.
+          </div>
+        </div>
+
+        <div class="exp-panel__differenciateur">
+          <span class="exp-panel__differenciateur-label">Ce qui distingue AYTIS</span>
+          <p class="exp-panel__differenciateur-text">AYTIS ne produit pas des documents qui rendent compte de ce qui a été dit. Il produit des documents qui permettent de concevoir ce qui va être construit. Cette distinction est fondamentale.</p>
+        </div>
+
+        <div class="exp-panel__livrables">
+          <span class="exp-panel__livrable-tag">Vision produit</span>
+          <span class="exp-panel__livrable-tag">Parcours utilisateurs</span>
+          <span class="exp-panel__livrable-tag">Cartographies processus</span>
+          <span class="exp-panel__livrable-tag">Expressions de besoin</span>
+          <span class="exp-panel__livrable-tag">Synthèses ateliers</span>
+          <span class="exp-panel__livrable-tag">Identification des irritants</span>
+        </div>
+
+        <div class="exp-panel__terrain" style="margin-top:32px">
+          <span class="exp-panel__terrain-label">Terrain</span>
+          <p class="exp-panel__terrain-text">Programme de migration SI · CIBTP : des règles métier non-documentées, vivant dans les habitudes de travail de plusieurs équipes, transformées en architecture fonctionnelle partagée par toutes les parties prenantes.</p>
+        </div>
+      </div>
+
+      <div class="exp-panel__right" data-r data-d="2">
+        <div class="exp-panel__visual">
+          <!-- SVG : Divergence → Convergence -->
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma — de la divergence vers la convergence">
+            <text x="20" y="24" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.2">COMPRENDRE · AVANT / APRÈS</text>
+
+            <!-- Zone AVANT : divergence des représentations -->
+            <text x="20" y="52" font-family="'JetBrains Mono',monospace" font-size="9" fill="#D6D0C8" letter-spacing=".8">AVANT</text>
+            <!-- 3 bulles divergentes = 3 visions différentes du même projet -->
+            <circle cx="80" cy="110" r="34" fill="rgba(74,85,104,.08)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="80" y="107" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="#4A5568">Vision</text>
+            <text x="80" y="120" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="#4A5568">Métier</text>
+
+            <circle cx="148" cy="82" r="28" fill="rgba(74,85,104,.08)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="148" y="79" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="#4A5568">Vision</text>
+            <text x="148" y="92" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="#4A5568">DSI</text>
+
+            <circle cx="140" cy="148" r="22" fill="rgba(74,85,104,.08)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="140" y="145" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="#4A5568">Vision</text>
+            <text x="140" y="158" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="#4A5568">MOA</text>
+
+            <!-- Flèche AYTIS -->
+            <line x1="196" y1="110" x2="230" y2="110" stroke="#8C6D3F" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <polygon points="230,106 238,110 230,114" fill="#8C6D3F"/>
+            <text x="213" y="100" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#8C6D3F" letter-spacing=".5">AYTIS</text>
+
+            <!-- Zone APRÈS : convergence -->
+            <text x="250" y="52" font-family="'JetBrains Mono',monospace" font-size="9" fill="#1B3A5C" letter-spacing=".8">APRÈS</text>
+            <circle cx="310" cy="110" r="52" fill="rgba(27,58,92,.07)" stroke="#1B3A5C" stroke-width="1.5"/>
+            <text x="310" y="103" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="13" fill="#1B3A5C" font-weight="600">Besoin</text>
+            <text x="310" y="119" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="13" fill="#1B3A5C" font-weight="600">partagé</text>
+            <text x="310" y="135" text-anchor="middle" font-family="var(--f-d,-apple-system,serif)" font-size="10" fill="rgba(27,58,92,.65)" font-style="italic">et formulable</text>
+
+            <!-- Zone livrable -->
+            <rect x="20" y="194" width="360" height="78" rx="4" fill="rgba(15,76,53,.05)" stroke="rgba(15,76,53,.2)" stroke-width="1"/>
+            <text x="32" y="214" font-family="'JetBrains Mono',monospace" font-size="9" fill="#0F4C35" letter-spacing="1">LIVRABLES</text>
+            <text x="32" y="233" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925" font-weight="500">Parcours · Cartographies · Expressions</text>
+            <text x="32" y="249" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925" font-weight="500">de besoin documentées</text>
+            <text x="32" y="265" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">Toutes les parties prenantes lisent le même document</text>
+          </svg>
+          <p class="exp-panel__visual-caption">De la divergence implicite à la compréhension partagée</p>
+        </div>
+
+        <div class="exp-panel__value">
+          <div class="exp-panel__value-icon">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5.5" stroke="#1B3A5C" stroke-width="1.5"/><path d="M5 7l1.5 1.5L9.5 5" stroke="#1B3A5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <span class="exp-panel__value-label">Ce que vous obtenez</span>
+            <p class="exp-panel__value-text">Un besoin vérifiable que toutes les parties prenantes, métier, IT et direction, comprennent de la même façon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PANNEAU 2 — STRUCTURER -->
+<span id="exp-2" style="position:relative;top:-140px" aria-hidden="true"></span>
+<div class="exp-panel exp-panel--2" id="exp-panel-2">
+  <div class="exp-panel__inner">
+    <div class="exp-panel__layout">
+
+      <div class="exp-panel__left" data-r>
+        <div class="exp-panel__territory">
+          <div class="exp-panel__territory-dot"></div>
+          Domaine 02 · Structurer
+        </div>
+        <p class="exp-panel__question">Comment organiser le futur produit ?</p>
+        <h2 class="exp-panel__title">Vos équipes IT<br>travaillent du premier jour.</h2>
+        <p class="exp-panel__body">
+          Il existe une différence fondamentale entre des spécifications fonctionnelles et des spécifications exploitables. AYTIS conçoit des livrables qui suppriment cette friction : chaque User Story est rédigée pour être comprise sans explication complémentaire.
+        </p>
+
+        <div class="exp-panel__situations">
+          <span class="exp-panel__situations-label">Vous reconnaissez cette situation</span>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Des spécifications existent mais les équipes IT ont besoin de multiples clarifications.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Le développement démarre, s'arrête parce que des règles n'ont pas été définies.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Les révisions en cours de développement sont fréquentes et coûteuses.
+          </div>
+        </div>
+
+        <div class="exp-panel__differenciateur">
+          <span class="exp-panel__differenciateur-label">Ce qui distingue AYTIS</span>
+          <p class="exp-panel__differenciateur-text">AYTIS a traversé les deux côtés du miroir. La connaissance de ce que deviennent les spécifications entre les mains des équipes IT change fondamentalement la façon dont elles sont conçues.</p>
+        </div>
+
+        <div class="exp-panel__livrables">
+          <span class="exp-panel__livrable-tag">Story Mapping</span>
+          <span class="exp-panel__livrable-tag">Structuration fonctionnelle</span>
+          <span class="exp-panel__livrable-tag">Backlog priorisé</span>
+          <span class="exp-panel__livrable-tag">Vision produit</span>
+          <span class="exp-panel__livrable-tag">Découpage MVP</span>
+          <span class="exp-panel__livrable-tag">Cartographies fonctionnelles</span>
+        </div>
+
+        <div class="exp-panel__terrain" style="margin-top:32px">
+          <span class="exp-panel__terrain-label">Terrain</span>
+          <p class="exp-panel__terrain-text">Programme de refonte SI · Ordre des Avocats de Paris : les équipes de développement ont reçu un package complet, exploitable dès le premier sprint sans reformulation du besoin initial.</p>
+        </div>
+      </div>
+
+      <div class="exp-panel__right" data-r data-d="2">
+        <div class="exp-panel__visual">
+          <!-- SVG : Story Map schématique -->
+          <svg viewBox="0 0 400 312" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma de Story Map">
+            <text x="20" y="24" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.2">STORY MAP · STRUCTURE FONCTIONNELLE</text>
+
+            <!-- Épics -->
+            <text x="20" y="48" font-family="'JetBrains Mono',monospace" font-size="9" fill="#8C6D3F" letter-spacing="1">ÉPICS</text>
+            <rect x="20" y="54" width="108" height="30" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+            <text x="74" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Accès</text>
+            <rect x="138" y="54" width="108" height="30" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+            <text x="192" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Gestion</text>
+            <rect x="256" y="54" width="124" height="30" rx="4" fill="rgba(27,58,92,.1)" stroke="#1B3A5C" stroke-width="1.5"/>
+            <text x="318" y="74" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#1B3A5C" font-weight="600">Reporting</text>
+
+            <!-- User Stories V1 -->
+            <text x="20" y="104" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1">USER STORIES</text>
+            <rect x="20" y="110" width="50" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="45" y="126" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#4A5568">#01</text>
+            <rect x="76" y="110" width="50" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="101" y="126" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#4A5568">#02</text>
+            <!-- Priorité haute -->
+            <rect x="138" y="110" width="50" height="24" rx="4" fill="#F7F4EF" stroke="#8C6D3F" stroke-width="2"/>
+            <text x="163" y="126" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#8C6D3F" font-weight="600">#05</text>
+            <rect x="194" y="110" width="50" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="219" y="126" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#4A5568">#06</text>
+            <rect x="256" y="110" width="50" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="281" y="126" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#4A5568">#09</text>
+            <rect x="312" y="110" width="50" height="24" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="337" y="126" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#4A5568">#10</text>
+
+            <!-- Ligne MVP -->
+            <line x1="14" y1="156" x2="386" y2="156" stroke="#8C6D3F" stroke-width="1" stroke-dasharray="5 4"/>
+            <rect x="282" y="147" width="104" height="16" rx="2" fill="rgba(140,109,63,.1)"/>
+            <text x="334" y="159" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="#8C6D3F">MVP BOUNDARY</text>
+
+            <!-- V2 (atténué) -->
+            <rect x="20" y="166" width="50" height="22" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" opacity=".4"/>
+            <text x="45" y="181" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF">#03</text>
+            <rect x="76" y="166" width="50" height="22" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" opacity=".4"/>
+            <text x="101" y="181" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF">#04</text>
+            <rect x="138" y="166" width="50" height="22" rx="4" fill="#F7F4EF" stroke="#D6D0C8" stroke-width="1" opacity=".4"/>
+            <text x="163" y="181" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF">#07</text>
+
+            <!-- Résultat -->
+            <rect x="14" y="204" width="372" height="96" rx="4" fill="rgba(140,109,63,.05)" stroke="rgba(140,109,63,.2)" stroke-width="1"/>
+            <text x="26" y="224" font-family="'JetBrains Mono',monospace" font-size="9" fill="#8C6D3F" letter-spacing="1">SORTIE</text>
+            <text x="26" y="243" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925" font-weight="500">Architecture visible · MVP délimité</text>
+            <text x="26" y="259" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925" font-weight="500">Priorisation partagée</text>
+            <text x="26" y="276" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">Métier et IT partagent la même</text>
+            <text x="26" y="290" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">représentation du produit</text>
+          </svg>
+          <p class="exp-panel__visual-caption">Story Map · du besoin à la priorisation arbitrable</p>
+        </div>
+
+        <div class="exp-panel__value">
+          <div class="exp-panel__value-icon">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2" y="2" width="10" height="10" rx="2" stroke="#8C6D3F" stroke-width="1.5"/><path d="M4.5 7h5M7 4.5v5" stroke="#8C6D3F" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <span class="exp-panel__value-label">Ce que vous obtenez</span>
+            <p class="exp-panel__value-text">Un cadre de travail exploitable par les équipes IT dès le premier sprint, sans reformulation du besoin initial.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PANNEAU 3 — CONCEVOIR -->
+<span id="exp-3" style="position:relative;top:-140px" aria-hidden="true"></span>
+<div class="exp-panel exp-panel--3" id="exp-panel-3">
+  <div class="exp-panel__inner">
+    <div class="exp-panel__layout">
+
+      <div class="exp-panel__left" data-r>
+        <div class="exp-panel__territory">
+          <div class="exp-panel__territory-dot"></div>
+          Domaine 03 · Concevoir
+        </div>
+        <p class="exp-panel__question">Que doivent construire les équipes, exactement ?</p>
+        <h2 class="exp-panel__title">Vos décisions<br>prises au bon moment.</h2>
+        <p class="exp-panel__body">
+          Un projet bien cadré peut dériver. Non pas parce que les équipes ne travaillent pas, mais parce que les décisions importantes ne sont pas prises quand elles devraient l'être. AYTIS formalise ce qui doit l'être, avant que le silence ne crée de l'interprétation.
+        </p>
+
+        <div class="exp-panel__situations">
+          <span class="exp-panel__situations-label">Vous reconnaissez cette situation</span>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Vous avez les spécifications, mais vos équipes de développement ne peuvent pas vraiment travailler avec.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Les règles métier sont connues de quelques personnes mais jamais documentées.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            La recette révèle des incompréhensions qui auraient dû être résolues bien avant.
+          </div>
+        </div>
+
+        <div class="exp-panel__differenciateur">
+          <span class="exp-panel__differenciateur-label">Ce qui distingue AYTIS</span>
+          <p class="exp-panel__differenciateur-text">Une spécification AYTIS n'est pas un document qui décrit ce qu'il faut faire. C'est un document qui permet de le faire. La nuance est tout, et c'est sur cette nuance que la plupart des projets échouent.</p>
+        </div>
+
+        <div class="exp-panel__livrables">
+          <span class="exp-panel__livrable-tag">User Stories</span>
+          <span class="exp-panel__livrable-tag">Règles de gestion</span>
+          <span class="exp-panel__livrable-tag">Critères d'acceptation</span>
+          <span class="exp-panel__livrable-tag">Maquettes fonctionnelles</span>
+          <span class="exp-panel__livrable-tag">Parcours détaillés</span>
+          <span class="exp-panel__livrable-tag">Matrice de règles métier</span>
+        </div>
+
+        <div class="exp-panel__terrain" style="margin-top:32px">
+          <span class="exp-panel__terrain-label">Terrain</span>
+          <p class="exp-panel__terrain-text">Programme national de refonte · DSN CIBTP : une échéance réglementaire imposée, avec ses effets propres sur les processus métier de chaque caisse. Coordination entre métiers et DSI, puis homologation fonctionnelle : l'échéance a été tenue sans interrompre l'activité du réseau.</p>
+        </div>
+      </div>
+
+      <div class="exp-panel__right" data-r data-d="2">
+        <div class="exp-panel__visual">
+          <!-- SVG : Règle métier formalisée -->
+          <svg viewBox="0 0 400 444" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma de règle métier formalisée">
+            <text x="20" y="24" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.2">RÈGLE MÉTIER · FORMALISÉE</text>
+
+            <!-- Header de la règle -->
+            <rect x="14" y="36" width="372" height="42" rx="4" fill="#0D0C0A"/>
+            <text x="26" y="61" font-family="'JetBrains Mono',monospace" font-size="10" fill="#6EE7B7" letter-spacing=".5" font-weight="500">#RM-003</text>
+            <text x="98" y="61" font-family="'JetBrains Mono',monospace" font-size="9" fill="rgba(255,255,255,.32)">Validation des demandes — priorité</text>
+            <rect x="330" y="49" width="50" height="18" rx="2" fill="rgba(110,231,183,.1)" stroke="rgba(110,231,183,.2)"/>
+            <text x="355" y="61" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8.5" fill="#6EE7B7">ACTIVE</text>
+
+            <!-- Condition -->
+            <rect x="14" y="94" width="372" height="66" rx="0" fill="rgba(27,58,92,.04)" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="26" y="113" font-family="'JetBrains Mono',monospace" font-size="9" fill="#8C6D3F" letter-spacing="1">CONDITION</text>
+            <text x="26" y="133" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925">Si la demande est soumise entre 9h et 17h un jour ouvré, elle est</text>
+            <text x="26" y="151" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925">traitée dans les 2 heures suivant la soumission.</text>
+
+            <!-- Critères -->
+            <text x="26" y="184" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1">CRITÈRES D'ACCEPTATION</text>
+
+            <rect x="26" y="196" width="13" height="13" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+            <text x="46" y="207" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925">Le système envoie un accusé de réception instantané.</text>
+            <text x="46" y="221" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925">Code : #ACK-OK.</text>
+
+            <rect x="26" y="238" width="13" height="13" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+            <text x="46" y="249" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925">Si le délai est dépassé, une alerte est déclenchée.</text>
+            <text x="46" y="263" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925">Code : #ALERT-SLA.</text>
+
+            <rect x="26" y="280" width="13" height="13" rx="2" fill="rgba(15,76,53,.1)" stroke="#0F4C35" stroke-width="1.5"/>
+            <text x="46" y="291" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925">Les demandes hors horaire sont mises en file.</text>
+            <text x="46" y="305" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925">Code : #QUEUE-OFFHRS.</text>
+
+            <!-- Méta (répartie sur deux lignes pour ne pas déborder) -->
+            <rect x="14" y="328" width="372" height="42" rx="4" fill="#EDE9E1" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="26" y="346" font-family="'JetBrains Mono',monospace" font-size="9" fill="#6B7280">Source : Atelier métier 12/03  ·  Sprint : 2</text>
+            <text x="26" y="362" font-family="'JetBrains Mono',monospace" font-size="9" fill="#6B7280">Validée par : Directrice Ops  ·  Liée : #RM-001, #US-008</text>
+
+            <!-- Zone résultat -->
+            <rect x="14" y="384" width="372" height="48" rx="4" fill="rgba(15,76,53,.05)" stroke="rgba(15,76,53,.2)" stroke-width="1"/>
+            <text x="26" y="405" font-family="-apple-system,sans-serif" font-size="12" fill="#0F4C35" font-weight="500">Règle vérifiable en recette dès la rédaction —</text>
+            <text x="26" y="422" font-family="-apple-system,sans-serif" font-size="12" fill="#0F4C35" font-weight="500">pas de découverte tardive</text>
+          </svg>
+          <p class="exp-panel__visual-caption">Règle métier formalisée · exploitable directement en développement</p>
+        </div>
+
+        <div class="exp-panel__value">
+          <div class="exp-panel__value-icon">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l2.5 2.5L11 4.5" stroke="#0F4C35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <span class="exp-panel__value-label">Ce que vous obtenez</span>
+            <p class="exp-panel__value-text">Des livrables que l'équipe de développement peut utiliser directement, sans interprétation par défaut. Les ajustements en cours de sprint restent des ajustements d'implémentation, pas des découvertes sur le besoin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PANNEAU 4 — PILOTER -->
+<span id="exp-4" style="position:relative;top:-140px" aria-hidden="true"></span>
+<div class="exp-panel exp-panel--4" id="exp-panel-4">
+  <div class="exp-panel__inner">
+    <div class="exp-panel__layout">
+
+      <div class="exp-panel__left" data-r>
+        <div class="exp-panel__territory">
+          <div class="exp-panel__territory-dot"></div>
+          Expertise complémentaire, Piloter
+        </div>
+        <p class="exp-panel__question">Comment garder le cap quand plusieurs acteurs doivent avancer ensemble ?</p>
+        <h2 class="exp-panel__title">Vos arbitrages<br>tracés et retrouvables.</h2>
+        <p class="exp-panel__body">
+          Un programme stratégique peut tenir six mois, puis dériver. Non pas parce que les équipes ne travaillent pas, mais parce que les décisions critiques ont été prises sans être documentées. Six mois après, plus personne ne se souvient pourquoi ce choix a été fait.
+        </p>
+
+        <div class="exp-panel__situations">
+          <span class="exp-panel__situations-label">Vous reconnaissez cette situation</span>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Un programme stratégique à fort enjeu nécessitant une gouvernance structurée.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Le projet avance, les équipes travaillent, mais les décisions importantes ne se prennent pas au bon moment.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Des arbitrages pris sans documentation créent des incohérences impossibles à retracer.
+          </div>
+        </div>
+
+        <div class="exp-panel__differenciateur">
+          <span class="exp-panel__differenciateur-label">Ce qui distingue AYTIS</span>
+          <p class="exp-panel__differenciateur-text">La cohérence d'un projet ne se maintient pas par des réunions. Elle se maintient par une rigueur dans la façon de documenter et de tracer les décisions dès la structuration. Une décision non-documentée est une décision qui n'existe plus.</p>
+        </div>
+
+        <div class="exp-panel__livrables">
+          <span class="exp-panel__livrable-tag">Gouvernance de projet</span>
+          <span class="exp-panel__livrable-tag">PMO</span>
+          <span class="exp-panel__livrable-tag">RACI</span>
+          <span class="exp-panel__livrable-tag">Journal des décisions</span>
+          <span class="exp-panel__livrable-tag">Coordination multi-acteurs</span>
+          <span class="exp-panel__livrable-tag">Pilotage transverse</span>
+          <span class="exp-panel__livrable-tag">Arbitrages documentés</span>
+        </div>
+
+        <div class="exp-panel__terrain" style="margin-top:32px">
+          <span class="exp-panel__terrain-label">Terrain</span>
+          <p class="exp-panel__terrain-text">Programme national de refonte · DSN CIBTP : coordination multi-acteurs, en parallèle de la migration du SI menée sur 24 mois. Chaque arbitrage documenté et tracé jusqu'à son origine dans les besoins initiaux. Le programme a tenu sa cohérence sur la durée.</p>
+        </div>
+      </div>
+
+      <div class="exp-panel__right" data-r data-d="2">
+        <div class="exp-panel__visual">
+          <!-- SVG : Journal des décisions -->
+          <svg viewBox="0 0 400 392" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma de journal des décisions">
+            <text x="20" y="24" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.2">JOURNAL DES DÉCISIONS · TRAÇABILITÉ</text>
+
+            <!-- Entrée décision 1 -->
+            <rect x="14" y="34" width="372" height="88" rx="4" fill="rgba(74,85,104,.05)" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="26" y="52" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing=".5">DEC-001 · 14 jan</text>
+            <rect x="336" y="40" width="42" height="16" rx="2" fill="rgba(15,76,53,.1)" stroke="rgba(15,76,53,.3)"/>
+            <text x="357" y="51" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#0F4C35">VALIDÉE</text>
+            <text x="26" y="72" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">Le module de reporting sera développé en phase 2,</text>
+            <text x="26" y="87" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">pas en MVP.</text>
+            <text x="26" y="103" font-family="-apple-system,sans-serif" font-size="10.5" fill="#3D4451">Origine : contrainte budgétaire T1</text>
+            <text x="26" y="116" font-family="-apple-system,sans-serif" font-size="10.5" fill="#3D4451">Validé par : COPIL du 14/01</text>
+
+            <!-- Entrée décision 2 -->
+            <rect x="14" y="132" width="372" height="88" rx="4" fill="rgba(74,85,104,.05)" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="26" y="150" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing=".5">DEC-004 · 28 jan</text>
+            <rect x="332" y="138" width="46" height="16" rx="2" fill="rgba(27,58,92,.1)" stroke="rgba(27,58,92,.3)"/>
+            <text x="355" y="149" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#1B3A5C">EN COURS</text>
+            <text x="26" y="170" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">Harmoniser les référentiels entre les 3 entités</text>
+            <text x="26" y="185" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">avant le sprint 4.</text>
+            <text x="26" y="201" font-family="-apple-system,sans-serif" font-size="10.5" fill="#3D4451">Origine : atelier 28/01</text>
+            <text x="26" y="214" font-family="-apple-system,sans-serif" font-size="10.5" fill="#3D4451">Impacte : #RM-012, #RM-014, #RM-017</text>
+
+            <!-- Entrée décision 3 -->
+            <rect x="14" y="230" width="372" height="58" rx="4" fill="rgba(74,85,104,.05)" stroke="#D6D0C8" stroke-width="1"/>
+            <text x="26" y="248" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing=".5">DEC-007 · 05 fév</text>
+            <rect x="332" y="236" width="46" height="16" rx="2" fill="rgba(140,109,63,.1)" stroke="rgba(140,109,63,.3)"/>
+            <text x="355" y="247" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="8" fill="#8C6D3F">OUVERTE</text>
+            <text x="26" y="268" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">Arbitrage sur la gestion des droits inter-entités —</text>
+            <text x="26" y="282" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">décision DSI requise.</text>
+
+            <!-- Résultat -->
+            <rect x="14" y="302" width="372" height="78" rx="4" fill="rgba(74,85,104,.05)" stroke="rgba(74,85,104,.2)" stroke-width="1"/>
+            <text x="26" y="320" font-family="'JetBrains Mono',monospace" font-size="9" fill="#4A5568" letter-spacing="1">RÉSULTAT</text>
+            <text x="26" y="339" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">Chaque décision est retrouvable, contextualisée,</text>
+            <text x="26" y="354" font-family="-apple-system,sans-serif" font-size="11" fill="#2C2925" font-weight="500">rattachée à son origine.</text>
+            <text x="26" y="370" font-family="-apple-system,sans-serif" font-size="10.5" fill="#3D4451">La cohérence du programme sur 24 mois.</text>
+          </svg>
+          <p class="exp-panel__visual-caption">Journal des décisions · traçabilité complète des arbitrages</p>
+        </div>
+
+        <div class="exp-panel__value">
+          <div class="exp-panel__value-icon">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2v10" stroke="#4A5568" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <span class="exp-panel__value-label">Ce que vous obtenez</span>
+            <p class="exp-panel__value-text">Un programme qui reste cohérent avec lui-même dans la durée. Les décisions critiques prises au bon moment, et retrouvables six mois après.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PANNEAU 5 — TRANSFORMER -->
+<span id="exp-5" style="position:relative;top:-140px" aria-hidden="true"></span>
+<div class="exp-panel exp-panel--5" id="exp-panel-5">
+  <div class="exp-panel__inner">
+    <div class="exp-panel__layout">
+
+      <div class="exp-panel__left" data-r>
+        <div class="exp-panel__territory">
+          <div class="exp-panel__territory-dot"></div>
+          Expertise complémentaire, Transformer
+        </div>
+        <p class="exp-panel__question">Comment réussir le changement sans perdre la maîtrise en cours de route ?</p>
+        <h2 class="exp-panel__title">Votre trajectoire<br>reste lisible.</h2>
+        <p class="exp-panel__body">
+          Les projets de transformation échouent rarement pour des raisons techniques. Ils échouent parce que le besoin de départ s'est dilué en cours de route, parce que les acteurs ont perdu la vision commune, parce que les décisions se sont accumulées sans cohérence.
+        </p>
+
+        <div class="exp-panel__situations">
+          <span class="exp-panel__situations-label">Vous reconnaissez cette situation</span>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Une refonte SI avec plusieurs entités aux processus divergents à harmoniser.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Une migration ou fusion de systèmes où la continuité des opérations est non-négociable.
+          </div>
+          <div class="exp-panel__situation">
+            <div class="exp-panel__situation-tick" aria-hidden="true"></div>
+            Un déploiement progressif où chaque phase doit rester alignée avec les objectifs initiaux.
+          </div>
+        </div>
+
+        <div class="exp-panel__differenciateur">
+          <span class="exp-panel__differenciateur-label">Ce qui distingue AYTIS</span>
+          <p class="exp-panel__differenciateur-text">AYTIS intervient avant la transformation pour que les équipes qui exécutent disposent d'une compréhension solide et partagée. La transformation réussit quand la base est bien construite, pas quand on accélère l'exécution.</p>
+        </div>
+
+        <div class="exp-panel__livrables">
+          <span class="exp-panel__livrable-tag">Cadrage transformation</span>
+          <span class="exp-panel__livrable-tag">Analyses d'impacts</span>
+          <span class="exp-panel__livrable-tag">Cartographie AS-IS / TO-BE</span>
+          <span class="exp-panel__livrable-tag">Plan de migration fonctionnel</span>
+          <span class="exp-panel__livrable-tag">Conduite du changement</span>
+          <span class="exp-panel__livrable-tag">Harmonisation processus</span>
+          <span class="exp-panel__livrable-tag">Déploiement progressif</span>
+        </div>
+
+        <div class="exp-panel__terrain" style="margin-top:32px">
+          <span class="exp-panel__terrain-label">Terrain</span>
+          <p class="exp-panel__terrain-text">Refonte applicative · Ordre des Avocats de Paris : des démarches papier et des échanges manuels repensés en parcours numériques standardisés, entre avocats et gestionnaires. Un référentiel unique, formalisé domaine par domaine, garde l'ensemble cohérent.</p>
+        </div>
+      </div>
+
+      <div class="exp-panel__right" data-r data-d="2">
+        <div class="exp-panel__visual">
+          <!-- SVG : AS-IS → TO-BE trajectory -->
+          <svg viewBox="0 0 400 350" xmlns="http://www.w3.org/2000/svg" aria-label="Schéma de trajectoire de transformation">
+            <text x="20" y="24" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1.2">TRAJECTOIRE · AS-IS vers TO-BE</text>
+
+            <!-- AS-IS -->
+            <text x="26" y="50" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF" letter-spacing="1">AS-IS</text>
+            <rect x="14" y="56" width="90" height="64" rx="4" fill="rgba(74,85,104,.06)" stroke="#D6D0C8" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="59" y="81" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">Processus</text>
+            <text x="59" y="95" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">divergents</text>
+            <text x="59" y="110" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="#9CA3AF">3 entités</text>
+
+            <!-- Étapes AYTIS — 3 pastilles alignées horizontalement, libellés en dessous, espacement large -->
+            <line x1="112" y1="68" x2="296" y2="68" stroke="#D6D0C8" stroke-width="1.5"/>
+
+            <circle cx="150" cy="68" r="11" fill="#F7F4EF" stroke="#1B3A5C" stroke-width="1.5"/>
+            <text x="150" y="72" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="#1B3A5C">C</text>
+            <text x="150" y="98" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="#1B3A5C">Comprendre</text>
+
+            <circle cx="204" cy="68" r="11" fill="#F7F4EF" stroke="#8C6D3F" stroke-width="1.5"/>
+            <text x="204" y="72" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="#8C6D3F">S</text>
+            <text x="204" y="98" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="#8C6D3F">Structurer</text>
+
+            <circle cx="258" cy="68" r="11" fill="#F7F4EF" stroke="#0F4C35" stroke-width="1.5"/>
+            <text x="258" y="72" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="#0F4C35">K</text>
+            <text x="258" y="98" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9" fill="#0F4C35">Concevoir</text>
+
+            <polygon points="296,63 306,68 296,73" fill="#D6D0C8"/>
+
+            <!-- TO-BE -->
+            <text x="320" y="50" font-family="'JetBrains Mono',monospace" font-size="9" fill="#7C5CBF" letter-spacing="1">TO-BE</text>
+            <rect x="310" y="56" width="76" height="64" rx="4" fill="rgba(124,92,191,.06)" stroke="#7C5CBF" stroke-width="1.5"/>
+            <text x="348" y="80" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#7C5CBF" font-weight="600">Trajectoire</text>
+            <text x="348" y="94" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#7C5CBF" font-weight="600">maîtrisée</text>
+            <text x="348" y="109" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="9" fill="rgba(124,92,191,.65)">cohérente</text>
+
+            <!-- Risques sans AYTIS — deux lignes distinctes, jamais sur la même y -->
+            <rect x="14" y="138" width="372" height="58" rx="2" fill="rgba(192,57,43,.04)" stroke="rgba(192,57,43,.15)" stroke-width="1"/>
+            <text x="26" y="156" font-family="'JetBrains Mono',monospace" font-size="9" fill="rgba(192,57,43,.6)" letter-spacing=".5">SANS AYTIS · risques</text>
+            <text x="26" y="173" font-family="-apple-system,sans-serif" font-size="11" fill="rgba(192,57,43,.6)">Vision diluée · Décisions non tracées</text>
+            <text x="26" y="187" font-family="-apple-system,sans-serif" font-size="11" fill="rgba(192,57,43,.6)">Dérive progressive</text>
+
+            <!-- Résultat -->
+            <rect x="14" y="210" width="372" height="126" rx="4" fill="rgba(124,92,191,.05)" stroke="rgba(124,92,191,.2)" stroke-width="1"/>
+            <text x="26" y="228" font-family="'JetBrains Mono',monospace" font-size="9" fill="#7C5CBF" letter-spacing="1">AVEC AYTIS</text>
+            <text x="26" y="247" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925" font-weight="500">Compréhension solide avant le démarrage</text>
+            <text x="26" y="262" font-family="-apple-system,sans-serif" font-size="12" fill="#2C2925" font-weight="500">de l'exécution</text>
+            <text x="26" y="277" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">Base partagée entre tous les acteurs</text>
+            <text x="26" y="291" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">Décisions tracées</text>
+            <text x="26" y="306" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">La transformation réussit parce que la base</text>
+            <text x="26" y="320" font-family="-apple-system,sans-serif" font-size="11" fill="#3D4451">est bien construite</text>
+          </svg>
+          <p class="exp-panel__visual-caption">Trajectoire de transformation · du chaos implicite à la maîtrise</p>
+        </div>
+
+        <div class="exp-panel__value">
+          <div class="exp-panel__value-icon">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 10l4-4 2 2 4-6" stroke="#7C5CBF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <span class="exp-panel__value-label">Ce que vous obtenez</span>
+            <p class="exp-panel__value-text">Une transformation qui reste cohérente avec ses objectifs initiaux, du premier atelier à la dernière phase de déploiement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     S4, POSITIONNEMENT
+     Ce qu'AYTIS n'est pas / ce qu'il est
+════════════════════════════════════════════════════════════ -->
+<section class="positionnement" aria-label="Ce qu'AYTIS est — et n'est pas">
+  <div class="positionnement__inner">
+    <div class="positionnement__header" data-r>
+      <span class="positionnement__overline">Ce qui différencie AYTIS</span>
+      <h2 class="positionnement__title">
+        Ni ESN, ni agence.<br>
+        <em>Un partenaire de structuration.</em>
+      </h2>
+    </div>
+
+    <div class="positionnement__grid" data-r data-d="1">
+      <div class="positionnement__col positionnement__col--left">
+        <div class="positionnement__col-head">
+          <div class="positionnement__col-dot"></div>
+          <span class="positionnement__col-lbl">Ce qu'on vous a peut-être déjà proposé</span>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">AMOA limitée au compte-rendu</span>
+          <p class="positionnement__item-text">Des livrables qui documentent les réunions. Des compte-rendus qui rendent compte de ce qui a été dit, pas de ce qui doit être construit.</p>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">ESN généraliste</span>
+          <p class="positionnement__item-text">Une équipe qui démarre le développement sur une compréhension partielle. La structuration se fait en cours de route, sous pression.</p>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">Conseil uniquement stratégique</span>
+          <p class="positionnement__item-text">Des recommandations stratégiques qui s'arrêtent avant l'exécution. L'écart entre la stratégie et la réalité des équipes reste entier.</p>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">Chef de projet interne</span>
+          <p class="positionnement__item-text">Une ressource surchargée qui coordonne sans disposer du temps ni des outils pour structurer vraiment les besoins avant de les transmettre.</p>
+        </div>
+      </div>
+
+      <div class="positionnement__sep" aria-hidden="true"></div>
+
+      <div class="positionnement__col positionnement__col--right">
+        <div class="positionnement__col-head">
+          <div class="positionnement__col-dot"></div>
+          <span class="positionnement__col-lbl">Ce qu'AYTIS apporte</span>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">Livrables exploitables</span>
+          <p class="positionnement__item-text">Chaque document produit est conçu pour permettre l'exécution, pas pour en rendre compte. L'équipe de développement reçoit un outil, pas un rapport.</p>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">Structuration avant développement</span>
+          <p class="positionnement__item-text">AYTIS intervient avant que le code commence. La compréhension est construite, vérifiée et partagée avant que les équipes techniques s'en emparent.</p>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">Connaissance des deux côtés du miroir</span>
+          <p class="positionnement__item-text">AYTIS connaît ce que deviennent les spécifications entre les mains des équipes IT. Cette connaissance change fondamentalement la façon de les concevoir.</p>
+        </div>
+        <div class="positionnement__item">
+          <span class="positionnement__item-label">15 ans de terrain documentés</span>
+          <p class="positionnement__item-text">Pas des principes appris dans des livres, mais des instants terrain où les conséquences d'une mauvaise structuration initiale sont devenues réelles et mesurables.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S5, CONTEXTES (5 lignes sélectionnées)
+════════════════════════════════════════════════════════════ -->
+<section class="ctx-ex" aria-label="Reconnaissez-vous votre situation ?">
+  <div class="ctx-ex__inner">
+    <div class="ctx-ex__layout">
+
+      <div class="ctx-ex__left" data-r>
+        <span class="overline">Votre situation</span>
+        <h2 class="ctx-ex__title">Reconnaissez-vous votre projet ?</h2>
+        <p class="ctx-ex__sub">Si l'une de ces situations correspond à votre contexte, AYTIS peut intervenir.</p>
+        <div class="ctx-ex__ctas">
+          <a href="/contact" class="btn btn--p">Parlons de votre projet</a>
+          <a href="/cas-clients" class="btn btn--ghost">Voir les cas clients</a>
+        </div>
+      </div>
+
+      <div class="ctx-ex__wrap" role="list" aria-label="Situations d'intervention">
+        <div class="ctx-ex__item" role="listitem">
+          <span class="ctx-ex__tick" aria-hidden="true"></span>
+          Un projet important démarre, mais personne n'est vraiment d'accord sur ce qu'on doit construire.
+        </div>
+        <div class="ctx-ex__item" role="listitem">
+          <span class="ctx-ex__tick" aria-hidden="true"></span>
+          Vous avez un besoin clair dans la tête, mais vous n'arrivez pas à le faire comprendre à l'IT.
+        </div>
+        <div class="ctx-ex__item" role="listitem">
+          <span class="ctx-ex__tick" aria-hidden="true"></span>
+          Vous avez les spécifications. Mais vos équipes de développement ne peuvent pas vraiment travailler avec.
+        </div>
+        <div class="ctx-ex__item" role="listitem">
+          <span class="ctx-ex__tick" aria-hidden="true"></span>
+          Le projet avance, les équipes travaillent, mais les décisions importantes ne se prennent pas au bon moment.
+        </div>
+        <div class="ctx-ex__item" role="listitem">
+          <span class="ctx-ex__tick" aria-hidden="true"></span>
+          Un programme stratégique démarre. Les enjeux sont forts. Vous n'avez pas le droit à l'erreur sur la structuration.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     S6, CTA FINAL
+════════════════════════════════════════════════════════════ -->
+<section class="cta-final" aria-label="Contact AYTIS">
+  <div class="cta-final__inner">
+    <span class="cta-final__overline" data-r>Votre expertise identifiée ?</span>
+    <h2 class="cta-final__title" data-r data-d="1">Votre projet a ses propres complexités.<br>Parlons-en.</h2>
+    <p class="cta-final__sub" data-r data-d="2">Prenons le temps de comprendre votre contexte avant d'envisager quoi que ce soit.</p>
+    <div class="cta-final__actions" data-r data-d="3">
+      <a href="/contact" class="btn btn--pd">Parlons de votre projet</a>
+      <a href="/cas-clients" class="btn btn--s">Voir les cas clients</a>
+    </div>
+    <p class="cta-final__sig" data-r data-d="4">
+      Comprendre<span class="cta-final__sig-dot">·</span>Structurer<span class="cta-final__sig-dot">·</span>Concevoir
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+
+  <div class="footer__top">
+    <div class="container footer__top-inner">
+      <p class="footer__mantra-lg">Comprendre <span class="footer__dot">·</span> Structurer <span class="footer__dot">·</span> Concevoir</p>
+      <p class="footer__tagline">Le développement exécute. La compréhension décide.</p>
+    </div>
+  </div>
+
+  <div class="footer__main">
+    <div class="container footer__cols">
+
+      <div class="footer__col footer__col--brand">
+        <span class="footer__brand">AYTIS</span>
+        <p class="footer__brand-text">Cabinet de conseil et d'AMOA : comprendre, structurer et concevoir des projets informatiques réellement exploitables.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigation secondaire">
+        <span class="footer__col-label">Navigation</span>
+        <a href="/approche" class="footer__link">Approche</a>
+        <a href="/expertises" class="footer__link current">Expertises</a>
+        <a href="/cas-clients" class="footer__link">Cas clients</a>
+        <a href="/fondateur" class="footer__link">Fondateur</a>
+        <a href="/blog" class="footer__link">Blog</a>
+        <a href="/contact" class="footer__link">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Contact</span>
+        <a href="tel:+33621686979" class="footer__link">06 21 68 69 79</a>
+        <a href="mailto:contact@aytis.fr" class="footer__link">contact@aytis.fr</a>
+        <span class="footer__static-text">Île-de-France · sur site ou à distance</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__col-label">Légal</span>
+        <a href="/mentions-legales" class="footer__link">Mentions légales</a>
+        <a href="/politique-confidentialite" class="footer__link">Politique de confidentialité</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__siret">AYTIS — SASU · SIREN 999 311 244 · Montigny-le-Bretonneux</span>
+      <a href="#" class="footer__top-link">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+
+  <span class="footer__watermark" aria-hidden="true">AYTIS</span>
+</footer>
+
+<script>
+(function(A){
+  'use strict';
+
+  /* ── REVEAL ─────────────────────────────────────────────── */
+  A.reveal = function(){
+    var els = document.querySelectorAll('[data-r]');
+    if(!els.length) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }
+      });
+    },{threshold:0.08,rootMargin:'0px 0px -24px 0px'});
+    els.forEach(function(el){ obs.observe(el); });
+  };
+
+  /* ── NAV ────────────────────────────────────────────────── */
+  A.nav = function(){
+    var burger = document.querySelector('.nav__burger');
+    var menu   = document.querySelector('.nav__mobile');
+    var prog   = document.querySelector('.nav__progress');
+    var open   = false;
+    if(burger && menu){
+      burger.addEventListener('click',function(){
+        open = !open;
+        burger.setAttribute('aria-expanded', String(open));burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+        if(open){ menu.hidden = false; document.body.style.overflow = 'hidden'; }
+        else    { menu.hidden = true;  document.body.style.overflow = ''; }
+      });
+      document.addEventListener('keydown',function(e){
+        if(e.key === 'Escape' && open){ open = false; menu.hidden = true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow = ''; }
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click',function(){ open = false; menu.hidden = true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow = ''; });
+      });
+    }
+    if(prog){
+      var ORDER = ['index','approche','expertises','cas-clients','fondateur','contact'];
+      var v = [];
+      try{ v = JSON.parse(sessionStorage.getItem('aytis_v') || '[]'); } catch(e){}
+      if(v.indexOf('expertises') === -1) v.push('expertises');
+      try{ sessionStorage.setItem('aytis_v', JSON.stringify(v)); } catch(e){}
+      var mx = -1;
+      v.forEach(function(k){ var i = ORDER.indexOf(k); if(i > mx) mx = i; });
+      if(mx >= 0) prog.style.width = ((mx + 1) / ORDER.length * 100) + '%';
+    }
+  };
+
+  /* ── TABS EXPERTISES ─────────────────────────────────────── */
+  A.tabs = function(){
+    var tabs   = document.querySelectorAll('.exp-tab');
+    var panels = document.querySelectorAll('.exp-panel');
+    if(!tabs.length) return;
+
+    function setActive(n){
+      tabs.forEach(function(t){
+        var isActive = t.getAttribute('data-tab') === String(n);
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-current', isActive ? 'true' : 'false');
+      });
+    }
+
+    function scrollToAnchor(n){
+      var anchor = document.getElementById('exp-' + n);
+      if(anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(e){
+        e.preventDefault();
+        var n = tab.getAttribute('data-tab');
+        setActive(n);
+        scrollToAnchor(n);
+        try{ history.replaceState(null,'','#exp-' + n); } catch(err){}
+      });
+      tab.addEventListener('keydown', function(e){
+        if(e.key === 'ArrowRight'){
+          var n = parseInt(tab.getAttribute('data-tab'), 10);
+          if(n < 5){ e.preventDefault(); var next = document.querySelector('[data-tab="'+(n+1)+'"]'); if(next){ next.focus(); next.click(); } }
+        }
+        if(e.key === 'ArrowLeft'){
+          var n = parseInt(tab.getAttribute('data-tab'), 10);
+          if(n > 1){ e.preventDefault(); var prev = document.querySelector('[data-tab="'+(n-1)+'"]'); if(prev){ prev.focus(); prev.click(); } }
+        }
+      });
+    });
+
+    /* Handle anchor links from Hero nav */
+    document.querySelectorAll('.hero-ex__nav-item').forEach(function(link){
+      link.addEventListener('click', function(e){
+        e.preventDefault();
+        var href = link.getAttribute('href');
+        var match = href.match(/exp-(\d)/);
+        if(match){
+          setActive(match[1]);
+          scrollToAnchor(match[1]);
+        }
+      });
+    });
+
+    /* Scroll-spy : la section visible met à jour automatiquement l'onglet actif au défilement */
+    if('IntersectionObserver' in window){
+      var spy = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){
+            var n = entry.target.id.replace('exp-panel-', '');
+            setActive(n);
+          }
+        });
+      }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+      panels.forEach(function(p){ spy.observe(p); });
+    }
+
+    /* Au chargement : si un hash est présent, on défile vers la section correspondante */
+    var hash = window.location.hash;
+    if(hash){
+      var match = hash.match(/exp-(\d)/);
+      if(match){
+        setActive(match[1]);
+        setTimeout(function(){ scrollToAnchor(match[1]); }, 50);
+      }
+    }
+  };
+
+  /* ── INIT ───────────────────────────────────────────────── */
+  document.addEventListener('DOMContentLoaded', function(){
+    A.reveal();
+    A.nav();
+    A.tabs();
+  });
+
+})(window.AYTIS = window.AYTIS || {});
+</script>
+<script>
+(function(){
+  var linksWrap = document.querySelector('.nav__links');
+  if(!linksWrap) return;
+  var highlight = linksWrap.querySelector('.nav__highlight');
+  var links = Array.prototype.slice.call(linksWrap.querySelectorAll('.nav__link'));
+  var current = linksWrap.querySelector('.nav__link.current');
+
+  function moveTo(el){
+    if(!el || !highlight) return;
+    highlight.style.left = el.offsetLeft + 'px';
+    highlight.style.width = el.offsetWidth + 'px';
+  }
+  function showCurrentOrHide(){
+    if(current){ moveTo(current); linksWrap.classList.add('is-ready'); }
+    else { linksWrap.classList.remove('is-ready'); }
+  }
+
+  if(links.length){
+    showCurrentOrHide();
+    links.forEach(function(link){
+      link.addEventListener('mouseenter', function(){
+        moveTo(link);
+        linksWrap.classList.add('is-ready');
+      });
+    });
+    linksWrap.addEventListener('mouseleave', showCurrentOrHide);
+    window.addEventListener('resize', showCurrentOrHide);
+  }
+
+})();
+</script>
+<script>
+(function(){
+  var navEl = document.querySelector('.nav');
+  if(!navEl) return;
+  var lastY = window.scrollY, ticking = false;
+  function isMenuOpen(){ return document.body.style.overflow === 'hidden'; }
+  var root = document.documentElement;
+  function onScroll(){
+    var y = window.scrollY;
+    var scrolled = y > 40;
+    navEl.classList.toggle('nav--scrolled', scrolled);
+    root.classList.toggle('is-nav-scrolled', scrolled);
+    if(!isMenuOpen()){
+      var hidden = (y > lastY && y > 140);
+      navEl.classList.toggle('nav--hidden', hidden);
+      /* La barre d'onglets sticky s'appuie sur cet état pour recaler sa position */
+      root.classList.toggle('is-nav-hidden', hidden);
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+})();
+</script>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Gestion des cookies" hidden>
+  <div class="cookie-banner__inner">
+    <div class="cookie-banner__content">
+      <p class="cookie-banner__text">
+        Ce site n'utilise pas de cookies de suivi ni de traceurs publicitaires. 
+        Votre navigateur retient les pages visitées, jusqu'à la fermeture de l'onglet, 
+        et votre clic sur « Compris ». Aucun consentement n'est requis pour cet usage.
+        <a href="/politique-confidentialite#cookies" class="cookie-banner__link">En savoir plus</a>
+      </p>
+    </div>
+    <button class="cookie-banner__close" id="cookie-close" aria-label="Fermer ce message">
+      Compris
+    </button>
+  </div>
+</div>
+
+<style>
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9999;
+  background:var(--dark,#0D0C0A);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding:16px 0;
+  animation:cb-slide .35s cubic-bezier(.4,0,.2,1);
+}
+@keyframes cb-slide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.cookie-banner[hidden]{display:none}
+.cookie-banner__inner{
+  max-width:1280px;margin:0 auto;padding:0 60px;
+  display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+}
+.cookie-banner__content{flex:1;min-width:0}
+.cookie-banner__text{
+  font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.55);margin:0;
+}
+.cookie-banner__link{
+  color:var(--gold,#8C6D3F);text-decoration:underline;text-underline-offset:2px;
+  white-space:nowrap;margin-left:6px;
+}
+.cookie-banner__close{
+  flex-shrink:0;
+  background:transparent;color:rgba(255,255,255,.7);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:4px;padding:8px 20px;
+  font-size:12px;font-family:inherit;font-weight:500;letter-spacing:.04em;
+  cursor:pointer;white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.cookie-banner__close:hover{border-color:var(--gold,#8C6D3F);color:#fff}
+@media(max-width:768px){
+  .cookie-banner__inner{padding:0 24px;gap:16px}
+  .cookie-banner__text{font-size:12px}
+}
+</style>
+
+<script>
+(function(){
+  var KEY = 'aytis_cookie_info';
+  var banner = document.getElementById('cookie-banner');
+  var closeBtn = document.getElementById('cookie-close');
+  if(!banner) return;
+  try {
+    if(localStorage.getItem(KEY) === '1') return;
+  } catch(e) {}
+  banner.removeAttribute('hidden');
+  if(closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      banner.setAttribute('hidden','');
+      try { localStorage.setItem(KEY, '1'); } catch(e) {}
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
+
+  /* ── 1. Barre de progression de lecture ─────────────────── */
+  if(!reduce){
+    var bar = document.createElement('div');
+    bar.className = 'wow-progress';
+    document.body.appendChild(bar);
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(ticking) return; ticking = true;
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* ── 2. Compteurs animés ────────────────────────────────── */
+  var COUNTER_SEL = ['.hero__mn','.diff-stat__num','.cas__meta-chiffre',
+                     '.mission-actuelle__stat-num','.hero-ex__mn'];
+  function animateCounter(el){
+    if(el.dataset.wowDone) return;
+    /* on ne touche qu'au premier nœud texte : les suffixes (%, +, ×) restent intacts */
+    var node = null;
+    for(var i=0;i<el.childNodes.length;i++){
+      if(el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim() !== ''){ node = el.childNodes[i]; break; }
+    }
+    if(!node) return;
+    var raw = node.nodeValue.trim();
+    var m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if(!m) return;
+    el.dataset.wowDone = '1';
+    var pre = m[1], target = parseInt(m[2],10), post = m[3];
+    if(reduce){ return; }
+    var dur = 1400, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      node.nodeValue = pre + Math.round(target * eased) + post;
+      if(p < 1){ window.requestAnimationFrame(step); }
+      else { node.nodeValue = pre + target + post; el.classList.add('wow-counted'); }
+    }
+    node.nodeValue = pre + '0' + post;
+    window.requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll(COUNTER_SEL.join(','));
+  if(counters.length && 'IntersectionObserver' in window){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  /* ── 3. Cartes en relief 3D + halo au curseur ───────────── */
+  var CARD_SEL = ['.cas-dossier','.exp-panel__visual','.engagement-card',
+                  '.modes__card','.clarity-card','.sommaire__item','.autorite-v2__item',
+                  '.synthese__col','.diagnostic__card'];
+  var cards = document.querySelectorAll(CARD_SEL.join(','));
+  cards.forEach(function(card){
+    if(reduce || coarse) return;
+    card.classList.add('wow-tilt');
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.classList.add('is-tilting');
+      var rx = (0.5 - py) * 7;   /* inclinaison volontairement contenue */
+      var ry = (px - 0.5) * 7;
+      card.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(6px)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.classList.remove('is-tilting');
+      card.style.transform = 'perspective(1100px) rotateX(0) rotateY(0) translateZ(0)';
+    });
+  });
+
+  /* ── 4. Projecteur sur les sections sombres ─────────────── */
+  var SPOT_SEL = ['.mv-section','.demarche','.cta-final','.mission-actuelle','.sm05','.hero-f'];
+  document.querySelectorAll(SPOT_SEL.join(',')).forEach(function(sec){
+    if(reduce || coarse) return;
+    sec.classList.add('wow-spot');
+    if(getComputedStyle(sec).position === 'static'){ sec.style.position = 'relative'; }
+    sec.addEventListener('mousemove', function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty('--sx', (e.clientX - r.left)+'px');
+      sec.style.setProperty('--sy', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* ── 5. Fil conducteur du parcours (page Fondateur) ─────── */
+  var jalons = document.querySelectorAll('.jalon');
+  if(jalons.length > 1 && !reduce){
+    var host = jalons[0].parentNode;
+    if(getComputedStyle(host).position === 'static'){ host.style.position = 'relative'; }
+    var spine = document.createElement('div');
+    spine.className = 'wow-spine';
+    var fill = document.createElement('div');
+    fill.className = 'wow-spine__fill';
+    spine.appendChild(fill);
+    host.appendChild(spine);
+    var st = false;
+    window.addEventListener('scroll', function(){
+      if(st) return; st = true;
+      window.requestAnimationFrame(function(){
+        var r = host.getBoundingClientRect();
+        var total = r.height - window.innerHeight*0.4;
+        var done = Math.min(Math.max(-r.top + window.innerHeight*0.6, 0), total);
+        fill.style.height = (total > 0 ? (done/total)*100 : 0) + '%';
+        st = false;
+      });
+    }, {passive:true});
+  }
+
+
+  /* ── 7. Apparition en cascade des éléments révélés ──────── */
+  if('IntersectionObserver' in window){
+    var groups = new WeakMap();
+    var ro = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target;
+        var parent = el.parentNode;
+        var idx = groups.get(el);
+        if(idx === undefined){
+          var sibs = Array.prototype.filter.call(parent.children, function(s){ return s.hasAttribute && s.hasAttribute('data-r'); });
+          idx = sibs.indexOf(el); if(idx < 0) idx = 0;
+          groups.set(el, idx);
+        }
+        setTimeout(function(){ el.classList.add('on'); }, Math.min(idx,6) * 90);
+        ro.unobserve(el);
+      });
+    }, {threshold:0.06, rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('[data-r]').forEach(function(el){ ro.observe(el); });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+</html>
