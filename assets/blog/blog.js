@@ -1,7 +1,6 @@
 (function(){
   'use strict';
   var els = document.querySelectorAll('[data-r]');
-  if(!els.length) return;
   var obs = new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); }
@@ -19,6 +18,7 @@
       if(open){ menu.hidden = false; document.body.style.overflow = 'hidden'; }
       else    { menu.hidden = true;  document.body.style.overflow = ''; }
     });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape' && open){ burger.click(); burger.focus(); } });
     menu.querySelectorAll('a').forEach(function(a){
       a.addEventListener('click',function(){ open=false; menu.hidden=true; burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu'); document.body.style.overflow=''; });
     });
