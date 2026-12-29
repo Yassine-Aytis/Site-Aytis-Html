@@ -1479,6 +1479,35 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 })();
 </script>
 <script>
+/* Menu mobile ouvert : le bandeau d'information s'efface, la page derrière n'est plus atteignable
+   au clavier, et Échap referme le menu. Bandeau visible : le champ actif ne passe jamais dessous. */
+(function(){
+  var menu = document.querySelector('.nav__mobile');
+  var burger = document.querySelector('.nav__burger');
+  var bandeau = document.getElementById('cookie-banner');
+  if(!menu || !burger || !window.MutationObserver) return;
+  function menuChange(){
+    var ouvert = !menu.hidden;
+    document.querySelectorAll('main, .footer').forEach(function(el){ el.inert = ouvert; });
+    if(bandeau) bandeau.style.visibility = ouvert ? 'hidden' : '';
+  }
+  function marge(){
+    document.documentElement.style.scrollPaddingBottom = bandeau && !bandeau.hidden ? (bandeau.offsetHeight + 16) + 'px' : '';
+  }
+  new MutationObserver(menuChange).observe(menu, { attributes: true, attributeFilter: ['hidden'] });
+  if(bandeau) new MutationObserver(marge).observe(bandeau, { attributes: true, attributeFilter: ['hidden'] });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !menu.hidden){ burger.click(); burger.focus(); }
+  }, true);
+  /* Écran élargi, menu ouvert : le bouton disparaît, donc le menu se referme. */
+  window.addEventListener('resize', function(){
+    marge();
+    if(!menu.hidden && getComputedStyle(burger).display === 'none') burger.click();
+  });
+  marge();
+})();
+</script>
+<script>
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   var coarse = window.matchMedia('(pointer:coarse)').matches; /* tactile : pas de 3D ni magnétisme */
