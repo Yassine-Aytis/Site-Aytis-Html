@@ -1,0 +1,34 @@
+# main       → branche « deploiement », lue par le vrai site.
+# essai-blog → branche « essai-site », lue par le site d'essai seulement.
+name: Publication du site
+on:
+  push:
+    branches: [main, essai-blog]
+  workflow_dispatch:
+concurrency:
+  group: publication-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publication:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/essai-blog'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Facultatif : un relecteur obligatoire sur cet environnement impose un second accord avant la mise en ligne.
+    environment: ${{ github.ref == 'refs/heads/main' && 'production' || 'essai' }}
+    env:
+      OPTION: ${{ github.ref == 'refs/heads/main' && ' ' || '--essai' }}
+      CIBLE: ${{ github.ref == 'refs/heads/main' && 'deploiement' || 'essai-site' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+        working-directory: outils/blog
+      - run: node outils/blog/outils/generer.mjs $OPTION
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash outils/blog/publier-branche.sh dist "$CIBLE"
