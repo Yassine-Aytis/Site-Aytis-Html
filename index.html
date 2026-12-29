@@ -1552,6 +1552,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .demarche__detail.is-visible{
   opacity:1;transform:none;pointer-events:auto;
 }
+.demarche__detail-panel{display:contents}
+.demarche__detail-panel[hidden]{display:none}
 .demarche__detail-col{display:flex;flex-direction:column;gap:8px}
 .demarche__detail-col-label{
   font-family:var(--f-m);font-size:10px;font-weight:500;
@@ -2342,7 +2344,78 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       </div><!-- /stations -->
 
       <!-- Panneau de détail interactif -->
-      <div class="demarche__detail" id="demarche-detail" aria-live="polite"></div>
+      <div class="demarche__detail" id="demarche-detail" aria-live="polite">
+        <div class="demarche__detail-panel" data-panel="1">
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">La question sans réponse</span>
+            <p class="demarche__detail-col-text">Chacun porte une vision différente du projet. <strong>Personne ne parle encore du même produit.</strong> Le risque est d'engager des ressources sur une compréhension incorrecte du besoin réel.</p>
+          </div>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">Ce qu'on construit</span>
+            <p class="demarche__detail-col-text"><strong>Vision produit partagée</strong> — ateliers avec les décideurs, formulation de l'objectif réel, identification des contraintes non-négociables.</p>
+          </div>
+          <div class="demarche__detail-col demarche__detail-col--benefice">
+            <span class="demarche__detail-col-label">Ce que ça débloque</span>
+            <p class="demarche__detail-col-text"><strong>On peut aligner les parties prenantes</strong> sur un seul objectif vérifiable avant d'engager budget et équipes — moins de décisions contradictoires, sur une base commune dès le départ.</p>
+          </div>
+        </div>
+        <div class="demarche__detail-panel" data-panel="2" hidden>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">La question sans réponse</span>
+            <p class="demarche__detail-col-text">Pour qui construit-on, exactement ? <strong>Les fonctionnalités sont définies selon la logique du rédacteur</strong>, pas selon les besoins de l'utilisateur réel.</p>
+          </div>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">Ce qu'on construit</span>
+            <p class="demarche__detail-col-text"><strong>Personas et profils d'usage</strong> — identification des utilisateurs réels, de leurs objectifs et de leurs contextes de travail concrets.</p>
+          </div>
+          <div class="demarche__detail-col demarche__detail-col--benefice">
+            <span class="demarche__detail-col-label">Ce que ça débloque</span>
+            <p class="demarche__detail-col-text"><strong>On peut prioriser</strong> ce qui apporte de la valeur à ceux qui utiliseront le produit, pas à ceux qui l'imaginent — chaque développement reste justifié par un besoin terrain réel.</p>
+          </div>
+        </div>
+        <div class="demarche__detail-panel" data-panel="3" hidden>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">La question sans réponse</span>
+            <p class="demarche__detail-col-text">Comment les utilisateurs travaillent-ils réellement ? <strong>Les frictions restent invisibles</strong> jusqu'à la recette — quand il est trop tard pour les corriger sans coût.</p>
+          </div>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">Ce qu'on construit</span>
+            <p class="demarche__detail-col-text"><strong>Parcours utilisateurs documentés</strong> — cartographie étape par étape des usages réels, avec leurs points de rupture et contournements.</p>
+          </div>
+          <div class="demarche__detail-col demarche__detail-col--benefice">
+            <span class="demarche__detail-col-label">Ce que ça débloque</span>
+            <p class="demarche__detail-col-text"><strong>On peut prioriser les frictions</strong> avant de définir les fonctionnalités — les irritants sont traités en amont, pas découverts en production.</p>
+          </div>
+        </div>
+        <div class="demarche__detail-panel" data-panel="4" hidden>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">La question sans réponse</span>
+            <p class="demarche__detail-col-text">Comment organiser le futur produit ? <strong>Chaque partie prenante imagine une architecture différente.</strong> Le développement commence sur des fondations implicites et contradictoires.</p>
+          </div>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">Ce qu'on construit</span>
+            <p class="demarche__detail-col-text"><strong>Story Map fonctionnelle</strong> — organisation des fonctionnalités en blocs de valeur, périmètre du MVP défini, vision commune entre métier et IT.</p>
+          </div>
+          <div class="demarche__detail-col demarche__detail-col--benefice">
+            <span class="demarche__detail-col-label">Ce que ça débloque</span>
+            <p class="demarche__detail-col-text"><strong>On peut arbitrer les priorités</strong> sur une base visible et partagée, pas sous pression — métier et IT partagent la même représentation, les décisions de périmètre deviennent objectives.</p>
+          </div>
+        </div>
+        <div class="demarche__detail-panel" data-panel="5" hidden>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">La question sans réponse</span>
+            <p class="demarche__detail-col-text">Que doivent construire les équipes, exactement ? <strong>Les specs sont des documents à interpréter.</strong> L'équipe décide par défaut. Les résultats divergent des intentions.</p>
+          </div>
+          <div class="demarche__detail-col">
+            <span class="demarche__detail-col-label">Ce qu'on construit</span>
+            <p class="demarche__detail-col-text"><strong>Backlog priorisé</strong> — User Stories non-ambiguës, règles métier documentées, critères d'acceptation vérifiables en recette dès la rédaction.</p>
+          </div>
+          <div class="demarche__detail-col demarche__detail-col--benefice">
+            <span class="demarche__detail-col-label">Ce que ça débloque</span>
+            <p class="demarche__detail-col-text"><strong>On peut démarrer le développement</strong> sans interprétation ni ambiguïté dès le premier sprint — moins de questions en cours de route, recette prévisible.</p>
+          </div>
+        </div>
+      </div>
 
       <!-- Indicateur de clarté -->
       <div class="demarche__clarity" aria-label="Progression de la clarté">
@@ -2781,35 +2854,6 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   /* ── DÉMARCHE — 5 stations interactives ──────────────────── */
   A.demarche = (function(){
 
-    /* Contenu détaillé de chaque station */
-    var STATIONS = {
-      '1': {
-        col1: { label: 'La question sans réponse', text: 'Chacun porte une vision différente du projet. <strong>Personne ne parle encore du même produit.</strong> Le risque est d\'engager des ressources sur une compréhension incorrecte du besoin réel.' },
-        col2: { label: 'Ce qu\'on construit', text: '<strong>Vision produit partagée</strong> — ateliers avec les décideurs, formulation de l\'objectif réel, identification des contraintes non-négociables.' },
-        col3: { label: 'Ce que ça débloque', text: '<strong>On peut aligner les parties prenantes</strong> sur un seul objectif vérifiable avant d\'engager budget et équipes — moins de décisions contradictoires, sur une base commune dès le départ.', cls: 'demarche__detail-col--benefice' }
-      },
-      '2': {
-        col1: { label: 'La question sans réponse', text: 'Pour qui construit-on, exactement ? <strong>Les fonctionnalités sont définies selon la logique du rédacteur</strong>, pas selon les besoins de l\'utilisateur réel.' },
-        col2: { label: 'Ce qu\'on construit', text: '<strong>Personas et profils d\'usage</strong> — identification des utilisateurs réels, de leurs objectifs et de leurs contextes de travail concrets.' },
-        col3: { label: 'Ce que ça débloque', text: '<strong>On peut prioriser</strong> ce qui apporte de la valeur à ceux qui utiliseront le produit, pas à ceux qui l\'imaginent — chaque développement reste justifié par un besoin terrain réel.', cls: 'demarche__detail-col--benefice' }
-      },
-      '3': {
-        col1: { label: 'La question sans réponse', text: 'Comment les utilisateurs travaillent-ils réellement ? <strong>Les frictions restent invisibles</strong> jusqu\'à la recette — quand il est trop tard pour les corriger sans coût.' },
-        col2: { label: 'Ce qu\'on construit', text: '<strong>Parcours utilisateurs documentés</strong> — cartographie étape par étape des usages réels, avec leurs points de rupture et contournements.' },
-        col3: { label: 'Ce que ça débloque', text: '<strong>On peut prioriser les frictions</strong> avant de définir les fonctionnalités — les irritants sont traités en amont, pas découverts en production.', cls: 'demarche__detail-col--benefice' }
-      },
-      '4': {
-        col1: { label: 'La question sans réponse', text: 'Comment organiser le futur produit ? <strong>Chaque partie prenante imagine une architecture différente.</strong> Le développement commence sur des fondations implicites et contradictoires.' },
-        col2: { label: 'Ce qu\'on construit', text: '<strong>Story Map fonctionnelle</strong> — organisation des fonctionnalités en blocs de valeur, périmètre du MVP défini, vision commune entre métier et IT.' },
-        col3: { label: 'Ce que ça débloque', text: '<strong>On peut arbitrer les priorités</strong> sur une base visible et partagée, pas sous pression — métier et IT partagent la même représentation, les décisions de périmètre deviennent objectives.', cls: 'demarche__detail-col--benefice' }
-      },
-      '5': {
-        col1: { label: 'La question sans réponse', text: 'Que doivent construire les équipes, exactement ? <strong>Les specs sont des documents à interpréter.</strong> L\'équipe décide par défaut. Les résultats divergent des intentions.' },
-        col2: { label: 'Ce qu\'on construit', text: '<strong>Backlog priorisé</strong> — User Stories non-ambiguës, règles métier documentées, critères d\'acceptation vérifiables en recette dès la rédaction.' },
-        col3: { label: 'Ce que ça débloque', text: '<strong>On peut démarrer le développement</strong> sans interprétation ni ambiguïté dès le premier sprint — moins de questions en cours de route, recette prévisible.', cls: 'demarche__detail-col--benefice' }
-      }
-    };
-
     /* Niveaux de clarté par station (0–100%) */
     var CLARITY = { '1': '20%', '2': '40%', '3': '58%', '4': '76%', '5': '100%' };
 
@@ -2834,22 +2878,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       });
 
       /* Mettre à jour le panneau de détail */
-      var data = STATIONS[id];
-      if (detail && data) {
-        detail.innerHTML = [
-          '<div class="demarche__detail-col">',
-          '  <span class="demarche__detail-col-label">' + data.col1.label + '</span>',
-          '  <p class="demarche__detail-col-text">' + data.col1.text + '</p>',
-          '</div>',
-          '<div class="demarche__detail-col">',
-          '  <span class="demarche__detail-col-label">' + data.col2.label + '</span>',
-          '  <p class="demarche__detail-col-text">' + data.col2.text + '</p>',
-          '</div>',
-          '<div class="demarche__detail-col ' + (data.col3.cls || '') + '">',
-          '  <span class="demarche__detail-col-label">' + data.col3.label + '</span>',
-          '  <p class="demarche__detail-col-text">' + data.col3.text + '</p>',
-          '</div>'
-        ].join('');
+      if (detail) {
+        detail.querySelectorAll('[data-panel]').forEach(function(p) {
+          p.hidden = p.getAttribute('data-panel') !== id;
+        });
         detail.classList.add('is-visible');
       }
 
