@@ -281,6 +281,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
 .form-card__footer{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .form-card__note{font-size:11px;color:var(--faint)}
+.form-card__status{font-size:15px;line-height:1.6;color:var(--char)}
+.form-card__status:not(:empty){margin-top:20px;padding:14px 18px;border-left:3px solid var(--forest);background:var(--forest-light,#E8F5EE)}
+.form-card__status.is-error:not(:empty){border-color:#A93226;background:#FBEDEB}
 .form-card__legal{font-size:11px;line-height:1.5;color:var(--faint);margin-top:18px}
 
 /* ═══════════════════════════════════════════════════════════
@@ -877,6 +880,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
         <button type="submit" class="btn btn--p">Envoyer ma demande</button>
         <span class="form-card__note">* Champs obligatoires</span>
       </div>
+      <p class="form-card__status" id="form-status" role="status"></p>
       <p class="form-card__legal">Votre demande nous est transmise par notre prestataire d'envoi de formulaires. Vos informations servent uniquement à vous répondre : elles ne sont ni vendues ni utilisées à d'autres fins.</p>
     </form>
   </div>
@@ -1023,6 +1027,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
       var btn = form.querySelector('button[type="submit"]');
       var original = btn.textContent;
+      var statut = document.getElementById('form-status');
+      statut.textContent = '';
+      statut.classList.remove('is-error');
       btn.textContent = 'Envoi en cours…';
       btn.disabled = true;
 
@@ -1033,12 +1040,15 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
       }).then(function(response){
         if(response.ok){
           btn.textContent = 'Demande envoyée';
+          statut.textContent = 'Votre demande a bien été envoyée. Nous vous répondrons sous 48 h ouvrées, à l\'adresse email indiquée.';
           setTimeout(function(){ btn.textContent = original; btn.disabled = false; form.reset(); }, 2600);
         } else {
           throw new Error('Réponse serveur invalide');
         }
       }).catch(function(){
         btn.textContent = 'Échec, réessayez ou écrivez-nous';
+        statut.classList.add('is-error');
+        statut.textContent = 'Votre demande n\'a pas pu être envoyée. Votre saisie est conservée : réessayez, ou écrivez-nous à contact@aytis.fr.';
         btn.disabled = false;
         setTimeout(function(){ btn.textContent = original; }, 3500);
       });
