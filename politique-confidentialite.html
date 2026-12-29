@@ -752,7 +752,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     if(bandeau) bandeau.style.visibility = ouvert ? 'hidden' : '';
   }
   function marge(){
-    document.documentElement.style.scrollPaddingBottom = bandeau && !bandeau.hidden ? (bandeau.offsetHeight + 16) + 'px' : '';
+    var h = bandeau && !bandeau.hidden ? bandeau.offsetHeight : 0;
+    document.documentElement.style.scrollPaddingBottom = h ? (h + 16) + 'px' : '';
+    document.body.style.paddingBottom = h ? h + 'px' : ''; /* la fin de page reste atteignable au-dessus du bandeau */
   }
   new MutationObserver(menuChange).observe(menu, { attributes: true, attributeFilter: ['hidden'] });
   if(bandeau) new MutationObserver(marge).observe(bandeau, { attributes: true, attributeFilter: ['hidden'] });
