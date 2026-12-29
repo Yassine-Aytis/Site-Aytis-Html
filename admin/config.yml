@@ -42,10 +42,11 @@ collections:
       - { name: position, label: Position dans la liste, widget: number, value_type: int, min: 1, required: false, hint: "Facultatif. 1 pour afficher l'article en premier, 2 en deuxième… Sans numéro, l'article se place après, du plus récent au plus ancien." }
       - { name: image, label: Image, widget: image, required: false, accept: ".jpg,.jpeg,.png,.webp", hint: "Facultative. Uniquement une image dont AYTIS a les droits." }
       - { name: image_alt, label: Description de l'image, widget: string, required: false, hint: "Obligatoire si une image est choisie : ce que montre l'image, en une phrase." }
-      - { name: auteur, label: Auteur, widget: string, required: false, hint: "Exemple : Yassine Bourri. Le nom renvoie alors vers la page Fondateur." }
+      - { name: auteur, label: Auteur, widget: string, default: Yassine Bourri, required: false, hint: "Le nom Yassine Bourri renvoie alors vers la page Fondateur." }
       - { name: titre_seo, label: Titre pour les moteurs, widget: string, required: false, hint: "Facultatif. Remplace le titre dans l'onglet et les résultats de recherche." }
       - name: body
         label: Texte
         widget: richtext
+        hint: "Donnez à chaque partie un « Titre 2 » : le sommaire se crée tout seul à partir de trois parties. « Titre 3 » sert aux sous-parties, qui n'y figurent pas."
         buttons: [bold, italic, code, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
         editor_components: [image, code-block, table]

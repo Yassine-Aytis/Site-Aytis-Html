@@ -10,6 +10,10 @@
   CMS.registerPreviewTemplate('articles', function (props) {
     var a = props.data;
     var image = a.image && props.getAsset(a.image);
+    // Même règle que le site : un sommaire dès trois « Titre 2 », sans la partie « Sources ».
+    var parties = (String(a.body || '').replace(/^(```|~~~)[\s\S]*?^\1/gm, '').match(/^##[ \t]+.+$/gm) || [])
+      .map(function (l) { return l.replace(/^##[ \t]+/, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`\\]/g, '').trim(); })
+      .filter(function (t) { return t && t !== 'Sources'; });
     var maj = a.mise_a_jour && a.mise_a_jour !== a.date;
     return html`<article lang="fr">
       ${a.en_ligne === false && html`<p class="blog-demo">Hors ligne : cet article ne sera pas visible sur le site</p>`}
@@ -18,9 +22,15 @@
         <p class="blog-hero__sub">${a.description}</p>
         <p class="blog-hero__meta">Publié le ${dateLisible(a.date)}${maj ? ' · Mis à jour le ' + dateLisible(a.mise_a_jour) : ''}${a.auteur ? ' · Par ' + a.auteur : ''}</p>
       </div></section>
+      <div class=${'blog-article' + (parties.length >= 3 ? ' blog-article--sommaire' : '')}>
+      ${parties.length >= 3 && html`<nav class="blog-sommaire">
+        <p class="blog-sommaire__titre">Dans cet article</p>
+        <ol class="blog-sommaire__liste">${parties.map(function (t) { return html`<li><a>${t}</a></li>`; })}</ol>
+      </nav>`}
       <div class="blog-corps">
         ${image && html`<figure class="blog-corps__visuel"><img src=${image.url} alt=${a.image_alt || ''} /></figure>`}
         ${props.renderField('body')}
+      </div>
       </div>
     </article>`;
   });
